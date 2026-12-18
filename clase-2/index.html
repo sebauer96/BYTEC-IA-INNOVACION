@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BYTEC | Clase 2: Creatividad Aumentada & Ingeniería de Prompts</title>
+    <title>BYTEC | Clase 2: Hablar bien con la IA y ponerla a trabajar</title>
     <link rel="icon" type="image/png" href="../assets/favicon-96x96.png" sizes="96x96">
     <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
     <link rel="shortcut icon" href="../assets/favicon.ico">
@@ -17,7 +17,7 @@
 
     <nav class="nav-bar">
         <a href="../index.html" class="nav-logo">▸ BYTEC</a>
-        <span class="nav-progress" id="navProgress">1 / 25</span>
+        <span class="nav-progress" id="navProgress">1 / 26</span>
         <div class="nav-controls">
             <button class="nav-btn pdf-btn" onclick="downloadPDF()" title="Descargar como PDF" aria-label="Descargar PDF">PDF</button>
             <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)">◂</button>
@@ -31,11 +31,11 @@
         <section class="slide active" data-slide="0">
             <div class="slide-content slide-title-content">
                 <div class="pixel-badge">CLASE 02</div>
-                <h1 class="title-main">Creatividad Aumentada<br><span class="title-accent">& Ingeniería de Prompts</span></h1>
-                <p class="title-sub">Prompts · Técnicas · A.I.D.A. · Factor Humano · Casos Prácticos</p>
+                <h1 class="title-main">Hablar bien con la IA<br><span class="title-accent">y ponerla a trabajar</span></h1>
+                <p class="title-sub">Prompts · Contexto · Memoria · Voz · A.I.D.A. · Presentaciones · Planillas</p>
                 <div class="title-meta">
                     <span class="meta-item">⏱ 90 minutos</span>
-                    <span class="meta-item">🧠 Práctica incluida</span>
+                    <span class="meta-item">💻 Mucha práctica</span>
                     <span class="meta-item">🚀 Nivel: Explorador</span>
                 </div>
                 <div class="title-logo">BYTEC<span class="blink">_</span></div>
@@ -47,842 +47,810 @@
             <div class="slide-content">
                 <h2 class="slide-heading">🎯 Objetivo de Hoy</h2>
                 <div class="objective-card">
-                    <p class="objective-text">Aprender a <strong>comunicarte efectivamente con la IA</strong> para obtener resultados creativos, precisos y útiles. Dominar la ingeniería de prompts y entender cuándo el <strong>toque humano</strong> es irremplazable.</p>
+                    <p class="objective-text">Aprender a <strong>pedirle bien las cosas a la IA</strong> (con contexto, archivos, memoria y hasta hablando) y a <strong>chequear lo que responde</strong>. Después, ponerla a trabajar: un texto que vende, una presentación y una planilla con gráficos.</p>
                 </div>
                 <div class="timeline">
+                    <div class="timeline-item active-timeline">
+                        <span class="timeline-time">15 min</span>
+                        <span class="timeline-label">Prompts, contexto y archivos</span>
+                    </div>
                     <div class="timeline-item">
                         <span class="timeline-time">10 min</span>
-                        <span class="timeline-label">Creatividad Aumentada</span>
-                    </div>
-                    <div class="timeline-item active-timeline">
-                        <span class="timeline-time">20 min</span>
-                        <span class="timeline-label">Ingeniería de Prompts</span>
+                        <span class="timeline-label">Proyectos, memoria y voz</span>
                     </div>
                     <div class="timeline-item">
                         <span class="timeline-time">15 min</span>
-                        <span class="timeline-label">Técnicas Avanzadas</span>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="timeline-time">10 min</span>
-                        <span class="timeline-label">Framework A.I.D.A.</span>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="timeline-time">10 min</span>
-                        <span class="timeline-label">La Regla 80/20</span>
+                        <span class="timeline-label">Chequear lo que responde</span>
                     </div>
                     <div class="timeline-item active-timeline">
-                        <span class="timeline-time">25 min</span>
-                        <span class="timeline-label">Casos Prácticos + Ejercicios</span>
+                        <span class="timeline-time">15 min</span>
+                        <span class="timeline-label">Práctica: textos con A.I.D.A.</span>
+                    </div>
+                    <div class="timeline-item active-timeline">
+                        <span class="timeline-time">15 min</span>
+                        <span class="timeline-label">Práctica: una presentación</span>
+                    </div>
+                    <div class="timeline-item active-timeline">
+                        <span class="timeline-time">20 min</span>
+                        <span class="timeline-label">Práctica: planilla con gráficos + tarea</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 3: EL RETO CREATIVO ==================== -->
+        <!-- ==================== SLIDE 3: GARBAGE IN GARBAGE OUT ==================== -->
         <section class="slide" data-slide="2">
             <div class="slide-content">
-                <h2 class="slide-heading">🧱 El Reto Creativo</h2>
-                <p class="slide-text">Todos nos enfrentamos a los mismos obstáculos al crear contenido. La creatividad no es magia: es un <strong>proceso</strong> que se puede optimizar.</p>
-                <div class="metaphor-box">
-                    <div class="metaphor-item">
-                        <div class="metaphor-icon">😵</div>
-                        <h3>Bloqueo Creativo</h3>
-                        <p>La mente en blanco. Sabés que tenés que escribir, pero <strong>no sale nada</strong>.</p>
-                    </div>
-                    <div class="metaphor-plus">+</div>
-                    <div class="metaphor-item">
-                        <div class="metaphor-icon">⏰</div>
-                        <h3>Tiempo Perdido</h3>
-                        <p>Horas frente a la pantalla para producir un <strong>texto mediocre</strong>.</p>
-                    </div>
-                    <div class="metaphor-plus">+</div>
-                    <div class="metaphor-item">
-                        <div class="metaphor-icon">📄</div>
-                        <h3>Textos Planos</h3>
-                        <p>Resultados <strong>genéricos</strong> que no conectan con nadie.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>💡 <strong>La buena noticia:</strong> Estos problemas no son de talento, son de <em>proceso</em>. Y los procesos se pueden mejorar con las herramientas correctas.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 4: LA SOLUCIÓN TECNOLÓGICA ==================== -->
-        <section class="slide" data-slide="3">
-            <div class="slide-content">
-                <h2 class="slide-heading">🤖 La Solución: IA como Asistente 24/7</h2>
-                <p class="slide-text">La inteligencia artificial no viene a <strong>reemplazarte</strong>. Viene a ser tu copiloto creativo, disponible a cualquier hora, sin cansarse y sin juzgarte.</p>
+                <h2 class="slide-heading">🗑️ Lo que entra, sale</h2>
+                <p class="slide-text">La regla más importante de todas: <strong>la respuesta es tan buena como tu pedido</strong>. En inglés lo dicen así: <em>garbage in, garbage out</em> (si entra basura, sale basura).</p>
                 <div class="comparison-box">
                     <div class="comparison-side">
-                        <h3 class="comparison-title old">Sin IA</h3>
-                        <div class="comparison-visual">😰</div>
-                        <p style="margin-top: 12px; font-size: 13px;">Página en blanco → Frustración → Texto genérico → Horas desperdiciadas</p>
-                    </div>
-                    <div class="comparison-arrow">vs</div>
-                    <div class="comparison-side">
-                        <h3 class="comparison-title new">Con IA</h3>
-                        <div class="comparison-visual">🚀</div>
-                        <p style="margin-top: 12px; font-size: 13px;">Prompt claro → Borrador al instante → Edición humana → Resultado excelente</p>
-                    </div>
-                </div>
-                <div class="info-cards">
-                    <div class="info-card">
-                        <h4>¿Qué hace la IA?</h4>
-                        <ul>
-                            <li>Automatiza el "trabajo sucio" inicial</li>
-                            <li>Procesa grandes volúmenes de texto</li>
-                            <li>Genera variaciones y opciones rápido</li>
-                            <li>Nunca tiene bloqueo creativo</li>
-                        </ul>
-                    </div>
-                    <div class="info-card">
-                        <h4>¿Qué hacés vos?</h4>
-                        <ul>
-                            <li>Sos el <strong>"editor jefe"</strong></li>
-                            <li>Definís la dirección y el tono</li>
-                            <li>Aportás experiencia y autenticidad</li>
-                            <li>Das el toque final que la IA no puede</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 5: GARBAGE IN GARBAGE OUT ==================== -->
-        <section class="slide" data-slide="4">
-            <div class="slide-content">
-                <h2 class="slide-heading">🗑️ Garbage In, Garbage Out</h2>
-                <p class="slide-text">El principio lógico más importante de la IA: <strong>la calidad de la respuesta es directamente proporcional a la calidad de tu instrucción</strong>.</p>
-                <div class="comparison-box">
-                    <div class="comparison-side">
-                        <h3 class="comparison-title old">Prompt Malo ❌</h3>
+                        <h3 class="comparison-title old">Pedido vago ❌</h3>
                         <div class="code-block small">
 <pre><code>"Escribime algo sobre marketing"</code></pre>
                         </div>
-                        <p style="margin-top: 12px; font-size: 13px;">Resultado: Un texto genérico de 500 palabras que podrías encontrar en cualquier blog. Sin personalidad, sin enfoque.</p>
+                        <p style="margin-top: 12px; font-size: 13px;">Resultado: un texto genérico que podrías encontrar en cualquier blog. Sin personalidad, sin enfoque.</p>
                     </div>
                     <div class="comparison-arrow">vs</div>
                     <div class="comparison-side">
-                        <h3 class="comparison-title new">Prompt Bueno ✅</h3>
+                        <h3 class="comparison-title new">Pedido claro ✅</h3>
                         <div class="code-block small">
-<pre><code>"Actuá como un experto en
-marketing digital. Escribí
-3 hooks para Instagram sobre
-café artesanal, tono informal,
-máximo 15 palabras cada uno."</code></pre>
+<pre><code>"Actuá como experto en redes.
+Escribí 3 frases de arranque
+para un posteo de Instagram
+sobre café de especialidad.
+Tono informal, máximo 15
+palabras cada una."</code></pre>
                         </div>
-                        <p style="margin-top: 12px; font-size: 13px;">Resultado: 3 frases precisas, en el tono correcto, listas para usar.</p>
+                        <p style="margin-top: 12px; font-size: 13px;">Resultado: 3 frases precisas, en el tono justo, listas para usar.</p>
                     </div>
                 </div>
                 <div class="highlight-box">
-                    <p>🎯 <strong>Regla de oro:</strong> Si tu prompt es vago, la respuesta será vaga. Si tu prompt es específico, la respuesta será específica. <em>Siempre.</em></p>
+                    <p>🎯 <strong>Regla de oro:</strong> hablale como a un compañero nuevo que es muy capaz pero <em>no sabe nada de vos ni de tu situación</em>. Todo lo que no le digas, lo va a adivinar.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 6: LOS 4 PILARES ==================== -->
-        <section class="slide" data-slide="5">
+        <!-- ==================== SLIDE 4: LOS 4 PILARES ==================== -->
+        <section class="slide" data-slide="3">
             <div class="slide-content">
-                <h2 class="slide-heading">🏛️ Los 4 Pilares de un Super-Prompt</h2>
-                <p class="slide-text">Todo prompt profesional se construye con estos <strong>4 componentes</strong>. Mientras más pilares uses, mejor será el resultado:</p>
+                <h2 class="slide-heading">🏛️ Los 4 Pilares de un Buen Prompt</h2>
+                <p class="slide-text">No hace falta usar los cuatro siempre, pero <strong>cuantos más uses, mejor sale</strong>. Una forma fácil de acordarte: <strong>R-C-I-O</strong>.</p>
                 <div class="step-cards">
                     <div class="step-card">
                         <span class="step-num">R</span>
                         <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 13px; margin-bottom: 6px;">ROL</h4>
-                        <p>Asigná una <strong>identidad</strong> a la IA. ¿Quién debe "ser"?</p>
-                        <p style="margin-top: 8px; font-size: 12px; color: var(--muted-text);">Ej: "Sos un nutricionista deportivo con 15 años de experiencia"</p>
+                        <p>¿Quién tiene que <strong>"ser"</strong> la IA?</p>
+                        <p style="margin-top: 8px; font-size: 12px; color: var(--muted-text);">"Sos una nutricionista con 15 años de experiencia."</p>
                     </div>
                     <div class="step-card">
                         <span class="step-num">C</span>
                         <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 13px; margin-bottom: 6px;">CONTEXTO</h4>
-                        <p>Definí el <strong>escenario</strong> y el público objetivo.</p>
-                        <p style="margin-top: 8px; font-size: 12px; color: var(--muted-text);">Ej: "Para una audiencia de jóvenes de 18-25 años en Argentina"</p>
+                        <p>¿Para quién es y en qué <strong>situación</strong>?</p>
+                        <p style="margin-top: 8px; font-size: 12px; color: var(--muted-text);">"Es para mi papá, de 70 años, que tiene que bajar la sal."</p>
                     </div>
                     <div class="step-card">
                         <span class="step-num">I</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 13px; margin-bottom: 6px;">INPUT</h4>
-                        <p>Proveé <strong>datos duros</strong> para evitar que invente.</p>
-                        <p style="margin-top: 8px; font-size: 12px; color: var(--muted-text);">Ej: "Basate en estos datos: proteína 25g, carbohidratos 40g..."</p>
+                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 13px; margin-bottom: 6px;">INFORMACIÓN</h4>
+                        <p>Los <strong>datos concretos</strong>, para que no invente.</p>
+                        <p style="margin-top: 8px; font-size: 12px; color: var(--muted-text);">"No come pescado, cocina él solo y tiene poco tiempo."</p>
                     </div>
                     <div class="step-card">
                         <span class="step-num">O</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 13px; margin-bottom: 6px;">OUTPUT</h4>
-                        <p>Determiná el <strong>formato exacto</strong> de la salida.</p>
-                        <p style="margin-top: 8px; font-size: 12px; color: var(--muted-text);">Ej: "Formato: tabla con 3 columnas: comida, calorías, horario"</p>
+                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 13px; margin-bottom: 6px;">OBJETIVO Y FORMATO</h4>
+                        <p>Qué querés y <strong>cómo lo querés</strong>.</p>
+                        <p style="margin-top: 8px; font-size: 12px; color: var(--muted-text);">"Un menú de 5 días en una tabla: día, almuerzo, cena."</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 7: EJEMPLO SUPER-PROMPT ==================== -->
-        <section class="slide" data-slide="6">
+        <!-- ==================== SLIDE 5: EJEMPLO ==================== -->
+        <section class="slide" data-slide="4">
             <div class="slide-content">
-                <h2 class="slide-heading">📝 Ejemplo: Super-Prompt Completo</h2>
-                <p class="slide-text">Veamos cómo se arma un prompt profesional usando los <strong>4 pilares</strong> juntos:</p>
+                <h2 class="slide-heading">📝 Ejemplo: un Prompt Completo</h2>
+                <p class="slide-text">Así se ven los <strong>4 pilares</strong> juntos. No hace falta escribir las etiquetas: alcanza con que esté todo.</p>
                 <div class="code-block">
-<pre><code><strong>ROL:</strong>     "Actuá como un community manager experto
-          en gastronomía y redes sociales."
+<pre><code><strong>ROL:</strong>          "Actuá como un community manager experto
+               en gastronomía."
 
-<strong>CONTEXTO:</strong> "Estoy lanzando una cafetería artesanal en
-          Buenos Aires. Mi público es gente de 25-40 años
-          que valora la experiencia, no solo el café."
+<strong>CONTEXTO:</strong>     "Estoy abriendo una cafetería en Castelar.
+               Mi público tiene entre 25 y 40 años y busca
+               un lugar lindo para quedarse, no solo café."
 
-<strong>INPUT:</strong>   "Nuestros productos estrella son: café de
-          especialidad de Colombia, medialunas caseras,
-          y brunch los domingos."
+<strong>INFORMACIÓN:</strong>  "Lo más fuerte: café de especialidad,
+               medialunas caseras y brunch los domingos."
 
-<strong>OUTPUT:</strong>  "Generame un calendario de contenido para
-          Instagram de 1 semana (lunes a domingo).
-          Formato: tabla con columnas: Día, Tipo de post,
-          Caption, Hashtags sugeridos. Tono: cercano
-          y aspiracional."</code></pre>
+<strong>OBJETIVO:</strong>     "Armame un calendario de Instagram para una
+               semana. Formato: tabla con Día, Tipo de
+               posteo, Texto y Hashtags. Tono cercano."</code></pre>
                 </div>
                 <div class="highlight-box">
-                    <p>⚡ <strong>Resultado:</strong> En lugar de un texto genérico, vas a recibir una tabla organizada, con 7 posts específicos para tu negocio, listos para adaptar y publicar.</p>
+                    <p>⚡ <strong>Resultado:</strong> en vez de un texto genérico, una tabla con 7 posteos pensados para tu negocio, listos para ajustar y publicar.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 8: EJERCICIO SUPER-PROMPT ==================== -->
+        <!-- ==================== SLIDE 6: TRUCOS ==================== -->
+        <section class="slide" data-slide="5">
+            <div class="slide-content">
+                <h2 class="slide-heading">🧰 Trucos que Suman</h2>
+                <p class="slide-text">Con los pilares ya estás muy bien. Estos trucos te ahorran idas y vueltas:</p>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <span class="tip-icon">🔁</span>
+                        <h4>Corregí, no borres</h4>
+                        <p>Seguí en el mismo chat: <em>"más corto"</em>, <em>"más informal"</em>, <em>"sacá el último párrafo"</em>.</p>
+                    </div>
+                    <div class="tip-card">
+                        <span class="tip-icon">🚫</span>
+                        <h4>Decí lo que NO querés</h4>
+                        <p><em>"Sin emojis, sin frases hechas, sin exagerar, máximo 100 palabras."</em></p>
+                    </div>
+                    <div class="tip-card">
+                        <span class="tip-icon">🎙️</span>
+                        <h4>Que te pregunte</h4>
+                        <p><em>"Antes de responder, haceme de a una las preguntas que necesites."</em> Ideal para tu CV o una bio.</p>
+                    </div>
+                    <div class="tip-card">
+                        <span class="tip-icon">📋</span>
+                        <h4>Pedí el formato</h4>
+                        <p>Tabla, lista, mail, guion, mensaje de WhatsApp… Si no lo pedís, elige ella.</p>
+                    </div>
+                    <div class="tip-card">
+                        <span class="tip-icon">🧠</span>
+                        <h4>Paso a paso</h4>
+                        <p>Para cuentas o decisiones: <em>"Pensalo paso a paso y mostrame cómo llegaste."</em></p>
+                    </div>
+                    <div class="tip-card">
+                        <span class="tip-icon">🎲</span>
+                        <h4>Pedí opciones</h4>
+                        <p><em>"Dame 3 versiones bien distintas."</em> Después elegís o mezclás lo mejor de cada una.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 7: EJERCICIO PROMPT ==================== -->
+        <section class="slide" data-slide="6">
+            <div class="slide-content">
+                <h2 class="slide-heading">💻 Ejercicio: Armá tu Prompt</h2>
+                <div class="exercise-time-badge">⏱ 5 minutos</div>
+                <p class="slide-text">Elegí algo <strong>real</strong> que tengas que resolver esta semana (un mail, un regalo, un menú, un posteo) y armá el pedido con los 4 pilares:</p>
+                <div class="practice-checklist">
+                    <div class="check-item">🎭 <strong>ROL:</strong> ¿qué experto necesitás? (vendedor, chef, abogado, profe…)</div>
+                    <div class="check-item">🌍 <strong>CONTEXTO:</strong> ¿para quién es? ¿en qué situación?</div>
+                    <div class="check-item">📊 <strong>INFORMACIÓN:</strong> ¿qué datos concretos le podés dar? (nombres, números, fechas)</div>
+                    <div class="check-item">📋 <strong>OBJETIVO Y FORMATO:</strong> ¿qué querés recibir y cómo? (tabla, lista, mail…)</div>
+                </div>
+                <div class="highlight-box">
+                    <p>🔬 <strong>Probá esto:</strong> mandá primero la versión corta ("escribime un mail para…") y después la completa. Compará las dos respuestas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 8: CONTEXTO Y ARCHIVOS ==================== -->
         <section class="slide" data-slide="7">
             <div class="slide-content">
-                <h2 class="slide-heading">💻 Ejercicio: Armá Tu Super-Prompt</h2>
-                <p class="slide-text">Tu turno. Elegí <strong>un tema que te interese</strong> (tu trabajo, un hobby, un proyecto) y construí un prompt con los 4 pilares:</p>
-                <div class="practice-checklist">
-                    <div class="check-item">🎭 <strong>ROL:</strong> ¿Qué experto necesitás? (ej: diseñador, coach, copywriter, chef...)</div>
-                    <div class="check-item">🌍 <strong>CONTEXTO:</strong> ¿Para quién es? ¿En qué situación? ¿Qué mercado o plataforma?</div>
-                    <div class="check-item">📊 <strong>INPUT:</strong> ¿Qué datos concretos le podés dar? (nombres, números, hechos)</div>
-                    <div class="check-item">📋 <strong>OUTPUT:</strong> ¿Qué formato querés? (lista, tabla, guion, email, post...)</div>
+                <h2 class="slide-heading">📎 Darle Contexto y Archivos</h2>
+                <p class="slide-text">Con el clip 📎 (o el botón <strong>+</strong>) le podés dar material para que trabaje <strong>sobre lo tuyo</strong> en vez de inventar:</p>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <span class="tip-icon">📄</span>
+                        <h4>PDF y documentos</h4>
+                        <p><em>"Resumime este contrato en 5 puntos y marcame lo que me tendría que preocupar."</em></p>
+                    </div>
+                    <div class="tip-card">
+                        <span class="tip-icon">📸</span>
+                        <h4>Fotos y capturas</h4>
+                        <p>Un ticket, un cartel, un error en la pantalla, la etiqueta de un remedio.</p>
+                    </div>
+                    <div class="tip-card">
+                        <span class="tip-icon">📊</span>
+                        <h4>Planillas</h4>
+                        <p>Excel o CSV para analizar y graficar. Lo vemos en la práctica de hoy.</p>
+                    </div>
+                </div>
+                <div class="code-block small">
+<pre><code><strong>Truco para que no invente:</strong>
+"Te adjunto el reglamento del consorcio. Respondé usando
+SOLO este documento y decime en qué artículo está.
+Si no lo dice, decime 'no figura en el documento'."</code></pre>
+                </div>
+                <div class="warning-box">
+                    <p>🔒 <strong>Antes de subir algo:</strong> nada de contraseñas, números de tarjeta, DNI ni datos de clientes. Tapá o borrá lo sensible (lo vimos en la clase 1).</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 9: CLONAR ESTILO ==================== -->
+        <section class="slide" data-slide="8">
+            <div class="slide-content">
+                <h2 class="slide-heading">🪞 Cloná un Estilo: la Técnica del Espejo</h2>
+                <p class="slide-text">En vez de <em>describir</em> el tono que querés, <strong>mostráselo</strong>. La IA copia el largo de las oraciones, las palabras y el ritmo.</p>
+                <div class="code-block">
+<pre><code><strong>Prompt:</strong>
+"Este es un texto escrito por mí. Analizá cómo escribo
+(tono, largo de las frases, palabras que uso) y escribí
+un texto nuevo sobre [TEMA] que suene igual a mí:
+
+[Pegá acá 2 o 3 párrafos tuyos]"</code></pre>
+                </div>
+                <div class="two-col">
+                    <div class="col">
+                        <h3>¿Para qué sirve?</h3>
+                        <ul class="styled-list">
+                            <li>Que los textos suenen a vos y no a robot</li>
+                            <li>Mantener la misma voz en todas las redes de tu marca</li>
+                            <li>Adaptar un estilo que te gusta a otro tema</li>
+                        </ul>
+                    </div>
+                    <div class="col">
+                        <h3>Ajuste fino con adjetivos</h3>
+                        <ul class="styled-list">
+                            <li><strong>Formal:</strong> "serio, con datos, sin emojis"</li>
+                            <li><strong>Cercano:</strong> "como un amigo en un asado"</li>
+                            <li><strong>Divertido:</strong> "con humor, pero claro"</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 10: PROYECTOS ==================== -->
+        <section class="slide" data-slide="9">
+            <div class="slide-content">
+                <h2 class="slide-heading">🗂️ Proyectos: una Carpeta para Cada Tema</h2>
+                <p class="slide-text">Un proyecto es como una <strong>carpeta con memoria propia</strong>: le cargás una vez las instrucciones y los archivos, y todos los chats que abras adentro ya los conocen.</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <span class="feature-icon">📌</span>
+                        <h4>Instrucciones fijas</h4>
+                        <p>Cómo querés que responda siempre en ese tema.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">📚</span>
+                        <h4>Archivos de base</h4>
+                        <p>Tu lista de precios, el menú, el programa de la materia.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">💬</span>
+                        <h4>Chats ordenados</h4>
+                        <p>Todo lo del tema junto, sin perderse entre cien charlas.</p>
+                    </div>
+                </div>
+                <div class="code-block small">
+<pre><code><strong>Ejemplo de instrucciones de un proyecto "Mi emprendimiento":</strong>
+"Vendo velas artesanales por Instagram en zona oeste.
+Te adjunto la lista de precios y productos. Respondé
+siempre en tono cálido y cercano, con voseo, y nunca
+inventes precios: usá solo los de la lista."</code></pre>
+                </div>
+                <div class="highlight-box">
+                    <p>💡 En <strong>ChatGPT</strong> y <strong>Claude</strong> se llaman <strong>Proyectos</strong> (en ChatGPT están también en el plan gratis, con un límite de archivos). En <strong>Gemini</strong>, lo más parecido son los <strong>Gems</strong>: asistentes con tus instrucciones y archivos.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 11: MEMORIA ==================== -->
+        <section class="slide" data-slide="10">
+            <div class="slide-content">
+                <h2 class="slide-heading">🧠 Memoria: lo que la IA Recuerda de Vos</h2>
+                <p class="slide-text">Los asistentes más usados pueden <strong>recordar datos tuyos entre un chat y otro</strong>: a qué te dedicás, qué te gusta, cómo preferís las respuestas.</p>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h4>👍 Para qué sirve</h4>
+                        <ul>
+                            <li>No repetir siempre quién sos y qué hacés</li>
+                            <li>Respuestas más a tu medida</li>
+                            <li>Le podés pedir: <em>"Acordate de que soy vegetariano"</em></li>
+                            <li>Y preguntarle: <em>"¿Qué recordás de mí?"</em></li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>🧽 Cómo verla y borrarla</h4>
+                        <ul>
+                            <li>Entrá a <strong>Configuración</strong> → <strong>Personalización</strong> o <strong>Memoria</strong> (el nombre cambia según la app)</li>
+                            <li>Ahí ves lo que recuerda y podés borrar un dato, borrar todo o apagarla</li>
+                            <li>Para algo que no querés que quede, usá el <strong>chat temporal</strong> o <strong>incógnito</strong></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="warning-box">
+                    <p>⚠️ <strong>Ojo:</strong> borrar un chat <strong>no siempre borra</strong> lo que la IA recordó de ese chat. Si contaste algo que no querías, borralo también desde la sección de memoria.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 12: MODO VOZ ==================== -->
+        <section class="slide" data-slide="11">
+            <div class="slide-content">
+                <h2 class="slide-heading">🗣️ Modo Voz: Hablar con la IA en Vivo</h2>
+                <p class="slide-text">Tocás el ícono de la onda de sonido y <strong>conversás como por teléfono</strong>: te responde con voz, en el momento, y la podés interrumpir. Lo tienen ChatGPT, Claude y Gemini (en Gemini se llama <strong>Gemini Live</strong> y está en la app del celular).</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <span class="feature-icon">🎤</span>
+                        <h4>Practicar</h4>
+                        <p>Un idioma, una entrevista de trabajo, una charla difícil.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">💭</span>
+                        <h4>Pensar en voz alta</h4>
+                        <p>Ordenar ideas mientras caminás o manejás.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🍳</span>
+                        <h4>Manos ocupadas</h4>
+                        <p>Que te guíe paso a paso mientras cocinás o arreglás algo.</p>
+                    </div>
+                </div>
+                <div class="code-block small">
+<pre><code><strong>Probalo ahora (3 minutos):</strong>
+"Hacé de entrevistador para un trabajo de [PUESTO].
+Haceme 3 preguntas de a una, esperá mi respuesta, y al
+final decime qué respondí bien y qué puedo mejorar."</code></pre>
+                </div>
+                <div class="highlight-box">
+                    <p>💡 <strong>Tip:</strong> al terminar la charla, pedile <em>"Resumime por escrito lo que hablamos"</em>. Así te queda todo anotado en el chat.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 13: CHEQUEAR ==================== -->
+        <section class="slide" data-slide="12">
+            <div class="slide-content">
+                <h2 class="slide-heading">🔍 Chequeá lo que Responde</h2>
+                <p class="slide-text">La IA a veces <strong>inventa con total seguridad</strong>: datos, libros, citas o links que no existen. Se llaman <strong>alucinaciones</strong>, y no avisa cuando las tiene.</p>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h4>🚩 Desconfiá más de…</h4>
+                        <ul>
+                            <li>Cifras, porcentajes y precios</li>
+                            <li>Citas textuales ("como dijo…")</li>
+                            <li>Nombres de libros, leyes o estudios</li>
+                            <li>Links y fuentes que no abriste</li>
+                            <li>Noticias y datos recientes</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>✅ Cómo chequear</h4>
+                        <ul>
+                            <li>Pedí las <strong>fuentes</strong> y abrilas: que existan y digan eso</li>
+                            <li>Para temas actuales, activá la <strong>búsqueda web</strong></li>
+                            <li><strong>Contrastá</strong> con otra IA o con un buscador</li>
+                            <li>Preguntale: <em>"¿Qué parte de tu respuesta es menos segura?"</em></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>🎯 <strong>Regla simple:</strong> si lo vas a <strong>publicar, mandar o decidir algo</strong> con esa respuesta (salud, plata, trámites), verificalo antes. Siempre.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 14: EJERCICIO ALUCINACIONES ==================== -->
+        <section class="slide" data-slide="13">
+            <div class="slide-content">
+                <h2 class="slide-heading">💻 Ejercicio: Cazá la Alucinación</h2>
+                <div class="exercise-time-badge">⏱ 5 minutos</div>
+                <p class="slide-text">Vamos a hacerle un pedido donde <strong>es fácil que invente</strong>, y a ver si la agarramos:</p>
+                <div class="code-block">
+<pre><code><strong>Paso 1, pedile:</strong>
+"Recomendame 5 libros sobre la historia de Castelar,
+con autor, año y editorial."
+
+<strong>Paso 2, buscá cada libro</strong> en Google o en una librería online.
+
+<strong>Paso 3, repreguntale:</strong>
+"¿Estás seguro de que existen? Dame una fuente de cada uno."</code></pre>
+                </div>
+                <div class="highlight-box">
+                    <p>🗣️ <strong>Para comentar:</strong> ¿cuántos existían de verdad? ¿Cambió la respuesta cuando le pediste fuentes o activaste la búsqueda web? Probá lo mismo con tu barrio, tu club o tu profesión.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 15: REGLA 80/20 ==================== -->
+        <section class="slide" data-slide="14">
+            <div class="slide-content">
+                <h2 class="slide-heading">🧑‍🎨 La Regla 80/20: Vos sos el Editor</h2>
+                <p class="slide-text">La IA hace el trabajo pesado; vos ponés el criterio. <strong>Nunca copies y pegues sin leer.</strong></p>
+                <div class="rule-8020">
+                    <div class="rule-ia">
+                        <span class="rule-percent">80%</span>
+                        <span class="rule-label">IA</span>
+                        <p>El borrador, la estructura, las variantes, el resumen, los datos ordenados.</p>
+                    </div>
+                    <div class="rule-human">
+                        <span class="rule-percent">20%</span>
+                        <span class="rule-label">VOS</span>
+                        <p>Chequear, cortar, sumar tu experiencia y el toque final.</p>
+                    </div>
                 </div>
                 <div class="info-cards">
                     <div class="info-card">
-                        <h4>Tip: Sé ridículamente específico</h4>
-                        <p>En vez de "escribí un email", pedí: "escribí un email de 150 palabras, tono formal pero cálido, con un CTA claro al final". Cuantos más detalles, menos ida y vuelta.</p>
+                        <h4>Al revisar, fijate…</h4>
+                        <ul>
+                            <li>¿Los datos son ciertos? (lo que vimos recién)</li>
+                            <li>¿Suena a vos o suena a folleto?</li>
+                            <li>¿Le falta una anécdota o un ejemplo tuyo?</li>
+                        </ul>
                     </div>
                     <div class="info-card">
-                        <h4>Tip: Iterá el prompt</h4>
-                        <p>Si el resultado no es perfecto, <strong>no borres todo</strong>. Ajustá: "Ahora hacelo más corto", "Cambiá el tono a informal", "Agregá datos de X". La IA recuerda el contexto.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 9: TÉCNICA DEL ESPEJO ==================== -->
-        <section class="slide" data-slide="8">
-            <div class="slide-content">
-                <h2 class="slide-heading">🪞 La Técnica del "Espejo" (Clonación de Estilo)</h2>
-                <p class="slide-text">En lugar de <em>describir</em> un estilo con palabras, <strong>mostráselo directamente</strong>. La IA analiza los patrones lingüísticos y los replica.</p>
-                <div class="code-block">
-<pre><code><strong>Prompt:</strong>
-"Analizá el estilo de escritura de este texto y luego
-escribí un texto nuevo sobre [TEMA] usando exactamente
-el mismo tono, ritmo y estructura:
-
-[Pegá acá un párrafo de ejemplo del estilo que querés]"</code></pre>
-                </div>
-                <div class="two-col">
-                    <div class="col">
-                        <h3>¿Cuándo usarla?</h3>
-                        <ul class="styled-list">
-                            <li>Para mantener consistencia de marca</li>
-                            <li>Para imitar el estilo de un autor</li>
-                            <li>Para adaptar un tono editorial</li>
-                            <li>Para replicar tu propia voz</li>
-                        </ul>
-                    </div>
-                    <div class="col">
-                        <h3>¿Qué analiza la IA?</h3>
-                        <ul class="styled-list">
-                            <li>Largo de las oraciones</li>
-                            <li>Vocabulario y nivel de formalidad</li>
-                            <li>Uso de metáforas y recursos</li>
-                            <li>Estructura de los párrafos</li>
+                        <h4>Frases de robot para sacar</h4>
+                        <ul>
+                            <li>"Cabe destacar", "en el ámbito de"</li>
+                            <li>"Resulta fundamental", "sin lugar a dudas"</li>
+                            <li>"En definitiva", "es importante señalar"</li>
                         </ul>
                     </div>
                 </div>
-                <div class="highlight-box">
-                    <p>🎯 <strong>Clave:</strong> Mientras más largo y representativo sea el texto de ejemplo, mejor será la clonación. Un párrafo funciona; una página completa es aún mejor.</p>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 16: PARTE 2 ==================== -->
+        <section class="slide" data-slide="15">
+            <div class="slide-content slide-title-content">
+                <div class="pixel-badge">PARTE 2</div>
+                <h2 class="title-main">Ponerla a <span style="color: var(--orange);">trabajar</span></h2>
+                <p class="slide-text">Tres tareas que aparecen en cualquier trabajo. Las vas a hacer vos, en tu compu o en tu celular.</p>
+                <div class="part-cards">
+                    <div class="part-card">
+                        <span class="feature-icon">✍️</span>
+                        <h3>Textos que venden</h3>
+                        <p>Un posteo, un mail o una descripción con la fórmula A.I.D.A.</p>
+                        <span class="part-time">⏱ 15 MIN</span>
+                    </div>
+                    <div class="part-card">
+                        <span class="feature-icon">🖥️</span>
+                        <h3>Una presentación</h3>
+                        <p>De la idea (o un PDF) a diapositivas que podés descargar.</p>
+                        <span class="part-time">⏱ 15 MIN</span>
+                    </div>
+                    <div class="part-card">
+                        <span class="feature-icon">📈</span>
+                        <h3>Planilla con gráficos</h3>
+                        <p>Subir datos, sacar conclusiones, graficar y entender fórmulas.</p>
+                        <span class="part-time">⏱ 20 MIN</span>
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 10: PARAMETRIZACIÓN DE PERSONALIDAD ==================== -->
-        <section class="slide" data-slide="9">
+        <!-- ==================== SLIDE 17: AIDA ==================== -->
+        <section class="slide" data-slide="16">
             <div class="slide-content">
-                <h2 class="slide-heading">🎛️ Parametrización de la Personalidad</h2>
-                <p class="slide-text">Podés "programar" la <strong>voz de la IA</strong> usando adjetivos claros. Es como ajustar los controles de un ecualizador, pero para el tono.</p>
-                <div class="personality-grid">
-                    <div class="personality-card">
-                        <span class="personality-emoji">🏢</span>
-                        <h4>Corporativa</h4>
-                        <p>"Respondé de manera profesional, seria, con datos y sin emojis."</p>
-                    </div>
-                    <div class="personality-card">
-                        <span class="personality-emoji">💥</span>
-                        <h4>Disruptiva</h4>
-                        <p>"Sé provocador, desafía lo establecido, usá un tono rebelde y directo."</p>
-                    </div>
-                    <div class="personality-card">
-                        <span class="personality-emoji">💚</span>
-                        <h4>Empática</h4>
-                        <p>"Hablá con calidez, validá emociones, sé comprensivo y accesible."</p>
-                    </div>
-                    <div class="personality-card">
-                        <span class="personality-emoji">😂</span>
-                        <h4>Humorística</h4>
-                        <p>"Usá humor, ironía y referencias pop. Que sea divertido de leer."</p>
-                    </div>
-                </div>
-                <div class="code-block">
-<pre><code><strong>Ejemplo de prompt:</strong>
-"Sos un asesor financiero que explica como si fuera un
-amigo en un asado. Tono: cercano, argentino, con humor
-sutil pero información precisa. Explicame qué es un
-plazo fijo y por qué conviene o no en inflación alta."</code></pre>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 11: EJERCICIO CLONACIÓN ==================== -->
-        <section class="slide" data-slide="10">
-            <div class="slide-content">
-                <h2 class="slide-heading">💻 Ejercicio: Cloná un Estilo</h2>
-                <p class="slide-text">Vamos a practicar las dos técnicas juntas. Seguí estos pasos:</p>
-                <div class="step-cards">
-                    <div class="step-card">
-                        <span class="step-num">1</span>
-                        <p>Buscá un <strong>texto que te guste</strong> de una web, blog, red social o libro.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">2</span>
-                        <p>Copiá un <strong>fragmento</strong> representativo del estilo (2-3 párrafos).</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">3</span>
-                        <p>Usá la <strong>técnica del espejo</strong> para pedirle a la IA que escriba sobre otro tema con ese estilo.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">4</span>
-                        <p>Agregá <strong>adjetivos de personalidad</strong> para ajustar el tono (más formal, más juguetón, etc.).</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🔬 <strong>Desafío extra:</strong> Pedile a la IA que escriba el <strong>mismo texto</strong> en 3 personalidades distintas (corporativa, empática, humorística) y compará los resultados.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 12: CHAIN OF THOUGHT ==================== -->
-        <section class="slide" data-slide="11">
-            <div class="slide-content">
-                <h2 class="slide-heading">🔗 Técnica Extra: Chain of Thought</h2>
-                <p class="slide-text">Cuando necesitás que la IA <strong>razone paso a paso</strong> en lugar de dar una respuesta directa, usá "Chain of Thought" (Cadena de Pensamiento).</p>
-                <div class="two-col">
-                    <div class="col">
-                        <h3>Sin Chain of Thought ❌</h3>
-                        <div class="code-block small">
-<pre><code>"¿Cuánto cuesta un viaje a
-Europa para 2 personas?"</code></pre>
-                        </div>
-                        <p class="slide-text">Da un número genérico sin justificación.</p>
-                    </div>
-                    <div class="col">
-                        <h3>Con Chain of Thought ✅</h3>
-                        <div class="code-block small">
-<pre><code>"Necesito calcular el costo de
-un viaje a Europa para 2
-personas. Pensá paso a paso:
-vuelos, alojamiento, comida,
-transporte y extras. Detallá
-cada categoría."</code></pre>
-                        </div>
-                        <p class="slide-text">Desglosa cada componente con lógica.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🧠 <strong>Frase mágica:</strong> Agregá <em>"Pensá paso a paso"</em> o <em>"Razoná antes de responder"</em> a tus prompts complejos. La calidad de razonamiento mejora dramáticamente.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 13: TEMPERATURA ==================== -->
-        <section class="slide" data-slide="12">
-            <div class="slide-content">
-                <h2 class="slide-heading">🌡️ Técnica Extra: Temperatura y Creatividad</h2>
-                <p class="slide-text">La "temperatura" controla <strong>cuán creativa o predecible</strong> es la respuesta de la IA. Aunque no siempre podés ajustarla directamente, podés simularla con tus prompts.</p>
-                <div class="temperature-scale">
-                    <div class="temp-item temp-low">
-                        <span class="temp-value">BAJA</span>
-                        <span class="temp-label">Predecible · Factual · Segura</span>
-                        <p>Ideal para datos, traducciones, resúmenes y respuestas que deben ser exactas.</p>
-                    </div>
-                    <div class="temp-item temp-mid">
-                        <span class="temp-value">MEDIA</span>
-                        <span class="temp-label">Balanceada · Versátil</span>
-                        <p>Ideal para la mayoría de tareas: emails, contenido, explicaciones.</p>
-                    </div>
-                    <div class="temp-item temp-high">
-                        <span class="temp-value">ALTA</span>
-                        <span class="temp-label">Creativa · Impredecible · Loca</span>
-                        <p>Ideal para brainstorming, poesía, ideas disruptivas, nombres de marca.</p>
-                    </div>
-                </div>
-                <div class="code-block">
-<pre><code><strong>Para simular temperatura baja:</strong>
-"Dame la respuesta más precisa y conservadora posible.
-No agregues opiniones ni florituras."
-
-<strong>Para simular temperatura alta:</strong>
-"Sé lo más creativo y original que puedas. Sorprendeme.
-Pensá fuera de la caja, incluso si suena raro."</code></pre>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 14: FRAMEWORK AIDA ==================== -->
-        <section class="slide" data-slide="13">
-            <div class="slide-content">
-                <h2 class="slide-heading">📐 Framework A.I.D.A.</h2>
-                <p class="slide-text">Un modelo clásico de comunicación persuasiva que podés usar como <strong>estructura de tus prompts</strong> o pedirle a la IA que lo aplique:</p>
+                <h2 class="slide-heading">📐 La Fórmula A.I.D.A.</h2>
+                <p class="slide-text">Una receta clásica de la publicidad para escribir textos que <strong>convencen</strong>. Se la podés pedir a la IA con nombre y apellido:</p>
                 <div class="aida-grid">
                     <div class="aida-card">
                         <span class="aida-letter">A</span>
                         <div>
                             <h4>Atención</h4>
-                            <p>Un <strong>gancho inicial</strong> para captar la mirada rápidamente. La primera línea es la más importante.</p>
-                            <span class="aida-example">"¿Sabías que el 80% de los textos se abandonan en la primera línea?"</span>
+                            <p>Un <strong>gancho</strong> en la primera línea. Si no frena el dedo, no lee el resto.</p>
+                            <span class="aida-example">"¿Tu planta se muere aunque la riegues todos los días?"</span>
                         </div>
                     </div>
                     <div class="aida-card">
                         <span class="aida-letter">I</span>
                         <div>
                             <h4>Interés</h4>
-                            <p><strong>Planteá y validá</strong> el problema central. Que el lector diga "esto me pasa a mí".</p>
-                            <span class="aida-example">"Escribir contenido que enganche es el mayor desafío para emprendedores..."</span>
+                            <p>Planteá el <strong>problema</strong>. Que el lector piense "esto me pasa a mí".</p>
+                            <span class="aida-example">"El error más común es justamente ese: regar de más."</span>
                         </div>
                     </div>
                     <div class="aida-card">
                         <span class="aida-letter">D</span>
                         <div>
                             <h4>Deseo</h4>
-                            <p>Mostrá <strong>cómo la solución</strong> resuelve ese problema. Pintá el escenario ideal.</p>
-                            <span class="aida-example">"Imaginá tener un asistente que genere 10 ideas de contenido en 30 segundos..."</span>
+                            <p>Mostrá cómo <strong>tu solución</strong> lo resuelve. Pintá el después.</p>
+                            <span class="aida-example">"Nuestras macetas con reserva de agua riegan justo lo que la planta necesita."</span>
                         </div>
                     </div>
                     <div class="aida-card">
                         <span class="aida-letter">A</span>
                         <div>
                             <h4>Acción</h4>
-                            <p>Indicá claramente cuál es el <strong>siguiente paso</strong>. El CTA (Call to Action).</p>
-                            <span class="aida-example">"Probá este prompt ahora mismo y contanos el resultado..."</span>
+                            <p>Decí clarito <strong>qué hacer ahora</strong>: escribir, comprar, reservar.</p>
+                            <span class="aida-example">"Escribinos por WhatsApp y te asesoramos gratis."</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 15: EJERCICIO AIDA ==================== -->
-        <section class="slide" data-slide="14">
-            <div class="slide-content">
-                <h2 class="slide-heading">💻 Ejercicio: Escribí con A.I.D.A.</h2>
-                <p class="slide-text">Usá este prompt para que la IA te genere contenido estructurado con A.I.D.A.:</p>
-                <div class="code-block">
-<pre><code>"Escribí un texto persuasivo para [TU PRODUCTO/SERVICIO]
-usando el framework A.I.D.A. (Atención, Interés, Deseo,
-Acción). El texto es para [PLATAFORMA: Instagram/email/web].
-
-Mi público objetivo es [DESCRIPCIÓN].
-El tono debe ser [ADJETIVOS: cercano, profesional, etc.].
-
-Marcá claramente cada sección del framework."</code></pre>
-                </div>
-                <div class="practice-checklist">
-                    <div class="check-item">📱 <strong>Opción A:</strong> Un post de Instagram para tu negocio o marca personal.</div>
-                    <div class="check-item">📧 <strong>Opción B:</strong> Un email de venta para un servicio que ofrezcas.</div>
-                    <div class="check-item">🌐 <strong>Opción C:</strong> Un texto para la landing page de un producto inventado.</div>
-                </div>
-                <div class="highlight-box">
-                    <p>💡 <strong>Tip pro:</strong> Pedile a la IA que genere <strong>3 versiones</strong> del mismo AIDA con tonos distintos. Elegí la mejor y combiná elementos de las tres.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 16: EL FACTOR HUMANO ==================== -->
-        <section class="slide" data-slide="15">
-            <div class="slide-content">
-                <h2 class="slide-heading">🧑‍🎨 El Factor Humano: La Regla 80/20</h2>
-                <p class="slide-text">En un flujo de trabajo optimizado, la IA y el humano tienen roles muy claros. <strong>Ninguno reemplaza al otro.</strong></p>
-                <div class="rule-8020">
-                    <div class="rule-ia">
-                        <span class="rule-percent">80%</span>
-                        <span class="rule-label">IA</span>
-                        <p>Genera la estructura, el borrador, las variaciones, los datos procesados y la base del contenido.</p>
-                    </div>
-                    <div class="rule-human">
-                        <span class="rule-percent">20%</span>
-                        <span class="rule-label">Humano</span>
-                        <p>Aporta precisión, autenticidad, anécdotas, perspectiva única y el toque final que conecta.</p>
-                    </div>
-                </div>
-                <div class="info-cards">
-                    <div class="info-card">
-                        <h4>Lo que la IA hace bien</h4>
-                        <ul>
-                            <li>Generar ideas rápidamente</li>
-                            <li>Estructurar información</li>
-                            <li>Producir variaciones de texto</li>
-                            <li>Resumir contenido extenso</li>
-                        </ul>
-                    </div>
-                    <div class="info-card">
-                        <h4>Lo que SOLO el humano puede</h4>
-                        <ul>
-                            <li>Agregar experiencias vividas</li>
-                            <li>Detectar sutilezas culturales</li>
-                            <li>Dar una opinión con criterio</li>
-                            <li>Conectar emocionalmente</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 17: CONTROL DE CALIDAD ==================== -->
-        <section class="slide" data-slide="16">
-            <div class="slide-content">
-                <h2 class="slide-heading">🔍 Control de Calidad (Curaduría)</h2>
-                <p class="slide-text">La IA es poderosa, pero <strong>no infalible</strong>. Tu rol como curador es esencial. Nunca copies y pegues sin revisar.</p>
-                <div class="step-cards">
-                    <div class="step-card">
-                        <span class="step-num">⚠️</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">ALUCINACIONES</h4>
-                        <p>Los modelos pueden <strong>inventar datos</strong> que suenan reales pero son falsos. Siempre verificá hechos y cifras.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">🤖</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">LENGUAJE ROBÓTICO</h4>
-                        <p>Detectá y eliminá frases artificiales: "en este sentido", "cabe destacar", "es importante señalar".</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">✨</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">TU ESENCIA</h4>
-                        <p>Añadí <strong>anécdotas</strong>, perspectivas únicas y experiencias personales que la IA no puede generar.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">🎯</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">FACT-CHECKING</h4>
-                        <p>Si la IA cita una estadística, <strong>verificala</strong>. Buscá la fuente original antes de publicar.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🚨 <strong>Palabras robóticas a eliminar:</strong> "en el ámbito de", "resulta fundamental", "en definitiva", "cabe mencionar", "es menester", "sin lugar a dudas". Si las ves, reescribí como hablarías vos.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 18: CASO 1 - TRADUCCIÓN SENSORIAL ==================== -->
+        <!-- ==================== SLIDE 18: EJERCICIO AIDA ==================== -->
         <section class="slide" data-slide="17">
             <div class="slide-content">
-                <h2 class="slide-heading">🎨 Caso 1: Traducción Sensorial</h2>
-                <p class="slide-text">Transformá características técnicas en descripciones emocionales que apelen a los <strong>5 sentidos</strong>:</p>
+                <h2 class="slide-heading">💻 Ejercicio: Escribí con A.I.D.A.</h2>
+                <div class="exercise-time-badge">⏱ 15 minutos</div>
+                <p class="slide-text">Completá los corchetes con algo tuyo (o inventado) y mandáselo a la IA. Después elegí la mejor versión y aplicá el <strong>80/20</strong>: sacá las frases de robot y sumá un detalle que solo vos sabés.</p>
                 <div class="code-block">
-<pre><code><strong>Prompt:</strong>
-"Tengo estas especificaciones técnicas de un producto:
-- Auriculares inalámbricos
-- 40 horas de batería
-- Cancelación activa de ruido
-- Peso: 250g
-- Driver de 40mm
+<pre><code>"Escribí un texto persuasivo para <strong>[TU PRODUCTO O SERVICIO]</strong>
+usando la fórmula A.I.D.A. (Atención, Interés, Deseo,
+Acción). Es para <strong>[Instagram / un mail / una web]</strong>.
 
-Transformá cada característica en una descripción sensorial
-y emocional que el cliente pueda SENTIR. No quiero datos
-fríos: quiero que imagine la experiencia de usarlos."</code></pre>
+Mi público: <strong>[QUIÉNES SON]</strong>.
+Tono: <strong>[cercano, profesional, divertido…]</strong>.
+Marcá cada parte de la fórmula y dame 3 versiones."</code></pre>
                 </div>
-                <div class="two-col">
-                    <div class="col">
-                        <h3>Antes (Técnico) 😴</h3>
-                        <p class="slide-text">"40 horas de batería. Cancelación activa de ruido. Driver de 40mm."</p>
-                    </div>
-                    <div class="col">
-                        <h3>Después (Sensorial) ✨</h3>
-                        <p class="slide-text">"Tu playlist te acompaña por 3 días sin enchufe. El mundo se apaga y solo queda tu música. Cada nota, como si el artista estuviera en tu oído."</p>
-                    </div>
+                <div class="practice-checklist">
+                    <div class="check-item">📱 <strong>Opción A:</strong> un posteo de Instagram para tu negocio o marca personal.</div>
+                    <div class="check-item">📧 <strong>Opción B:</strong> un mail para ofrecer un servicio que hacés.</div>
+                    <div class="check-item">🛒 <strong>Opción C:</strong> la descripción de un producto para Mercado Libre.</div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 19: CASO 2 - EL ENTREVISTADOR ==================== -->
+        <!-- ==================== SLIDE 19: PRESENTACIONES ==================== -->
         <section class="slide" data-slide="18">
             <div class="slide-content">
-                <h2 class="slide-heading">🎙️ Caso 2: Ingeniería Inversa (El Entrevistador)</h2>
-                <p class="slide-text">Invertí la dinámica: en vez de darle instrucciones a la IA, <strong>pedile que te haga preguntas</strong>. Luego, con tus respuestas, ella redacta.</p>
-                <div class="code-block">
-<pre><code><strong>Prompt:</strong>
-"Quiero escribir mi bio profesional para LinkedIn pero no
-sé qué poner. Tomá el rol de un periodista y haceme 10
-preguntas para extraer lo más interesante de mi carrera.
-Preguntame una por una y esperá mi respuesta antes de
-seguir con la siguiente."</code></pre>
-                </div>
-                <div class="step-cards" style="grid-template-columns: repeat(3, 1fr);">
-                    <div class="step-card">
-                        <span class="step-num">1</span>
-                        <p>La IA te pregunta sobre tu carrera, logros y personalidad.</p>
+                <h2 class="slide-heading">🖥️ Presentaciones con IA: ¿Con qué?</h2>
+                <p class="slide-text">Hoy varias herramientas arman las diapositivas por vos y te dejan <strong>descargarlas</strong> para seguir editando. Las más usadas, a diciembre de 2026:</p>
+                <div class="tools-grid">
+                    <div class="tool-card featured">
+                        <div class="tool-head"><span class="tool-emoji">🟣</span><h4>Gamma</h4></div>
+                        <div class="tool-tags"><span class="tool-tag pro">GRATIS CON LÍMITES</span><span class="tool-tag">POWERPOINT · PDF</span></div>
+                        <p>Especializada en presentaciones: escribís el tema o pegás un texto y arma todo con diseño. La versión gratis agrega su marca de agua.</p>
                     </div>
-                    <div class="step-card">
-                        <span class="step-num">2</span>
-                        <p>Vos respondés con tus propias palabras, sin pensar en redacción.</p>
+                    <div class="tool-card">
+                        <div class="tool-head"><span class="tool-emoji">🔷</span><h4>Gemini</h4></div>
+                        <div class="tool-tags"><span class="tool-tag">GOOGLE SLIDES · PDF</span></div>
+                        <p>En la web, elegí <strong>Canvas</strong> y pedile "creá una presentación". Después: <strong>Compartir y exportar</strong> → Presentaciones de Google.</p>
                     </div>
-                    <div class="step-card">
-                        <span class="step-num">3</span>
-                        <p>La IA toma todas las respuestas y redacta una bio pulida y auténtica.</p>
+                    <div class="tool-card">
+                        <div class="tool-head"><span class="tool-emoji">🟠</span><h4>Claude</h4></div>
+                        <div class="tool-tags"><span class="tool-tag pro">TAMBIÉN GRATIS</span><span class="tool-tag">ARCHIVO .PPTX</span></div>
+                        <p>Le pedís la presentación y te devuelve un <strong>archivo de PowerPoint</strong> para descargar. Lo mismo con Excel, Word o PDF.</p>
+                    </div>
+                    <div class="tool-card">
+                        <div class="tool-head"><span class="tool-emoji">🟢</span><h4>ChatGPT</h4></div>
+                        <div class="tool-tags"><span class="tool-tag">PLANES PAGOS</span><span class="tool-tag">POWERPOINT · PDF · SLIDES</span></div>
+                        <p>Tiene su propio editor de diapositivas: las armás, las corregís pidiendo cambios y las exportás.</p>
                     </div>
                 </div>
                 <div class="highlight-box">
-                    <p>💡 <strong>¿Por qué funciona?</strong> Porque la información auténtica sale más natural cuando <em>respondés preguntas</em> que cuando intentás escribir de cero. La IA hace el trabajo de organizar y pulir.</p>
+                    <p>💡 Los menús cambian seguido. Si no encontrás el botón, pedíselo directo: <em>"Armame una presentación descargable en PowerPoint"</em>.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 20: CASO 3 - EL BOMBERO ==================== -->
+        <!-- ==================== SLIDE 20: FLUJO PRESENTACION ==================== -->
         <section class="slide" data-slide="19">
             <div class="slide-content">
-                <h2 class="slide-heading">🧯 Caso 3: Filtro de Objetividad (El Bombero)</h2>
-                <p class="slide-text">Usá la IA para procesar mensajes hostiles o críticas, eliminando tu <strong>sesgo emocional</strong>:</p>
-                <div class="code-block">
-<pre><code><strong>Prompt:</strong>
-"Recibí este mensaje hostil de un cliente enojado:
-
-'Su servicio es pésimo, me cobraron doble y nadie responde.
-Voy a hacer una denuncia y contarle a todos lo terrible
-que son.'
-
-Analizá el mensaje, identificá las quejas legítimas y
-generame una respuesta profesional, empática y orientada
-a la solución. Sin defensividad, sin sarcasmo. Máximo
-100 palabras."</code></pre>
+                <h2 class="slide-heading">🛤️ De la Idea a la Presentación</h2>
+                <p class="slide-text">Sirve para cualquier herramienta. El secreto: <strong>primero el contenido, después el diseño</strong>.</p>
+                <div class="numbered-steps">
+                    <div class="num-step">
+                        <span class="num-step-number">1</span>
+                        <h4>Juntá el material</h4>
+                        <p>Tus apuntes, un PDF, una web o una lista de ideas. Sin material, rellena con generalidades.</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">2</span>
+                        <h4>Pedí el esquema</h4>
+                        <p>Primero solo los títulos de cada diapositiva. Corregí el orden antes de seguir.</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">3</span>
+                        <h4>Generá las diapos</h4>
+                        <p>Pedí poco texto por diapositiva, una idea por pantalla y el estilo que querés.</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">4</span>
+                        <h4>Revisá y descargá</h4>
+                        <p>Chequeá datos e imágenes, ajustá a mano y exportá a PowerPoint, Slides o PDF.</p>
+                    </div>
                 </div>
-                <div class="info-cards">
-                    <div class="info-card">
-                        <h4>¿Qué hace la IA?</h4>
-                        <ul>
-                            <li>Filtra la hostilidad del tono</li>
-                            <li>Identifica los problemas reales</li>
-                            <li>Genera una respuesta equilibrada</li>
-                            <li>Mantiene el profesionalismo</li>
-                        </ul>
-                    </div>
-                    <div class="info-card">
-                        <h4>¿Cuándo usarlo?</h4>
-                        <ul>
-                            <li>Reseñas negativas en Google/Redes</li>
-                            <li>Emails de clientes furiosos</li>
-                            <li>Comentarios hostiles en redes</li>
-                            <li>Conflictos laborales por escrito</li>
-                        </ul>
-                    </div>
+                <div class="code-block small">
+<pre><code><strong>Prompt para el paso 2:</strong>
+"Con este material, proponeme el esquema de una presentación
+de 6 diapositivas para <strong>[PÚBLICO]</strong>. Solo el título de cada una
+y una línea de qué va. Todavía no la armes."</code></pre>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 21: CASO 4 - DIETA DE PALABRAS ==================== -->
+        <!-- ==================== SLIDE 21: EJERCICIO PRESENTACION ==================== -->
         <section class="slide" data-slide="20">
             <div class="slide-content">
-                <h2 class="slide-heading">✂️ Caso 4: La Dieta de Palabras</h2>
-                <p class="slide-text">Enseñá a la IA a <strong>auditar y reescribir sus propios textos</strong>, eliminando la grasa innecesaria:</p>
-                <div class="code-block">
-<pre><code><strong>Prompt:</strong>
-"Reescribí el siguiente texto aplicando estas reglas:
-1. Eliminá todos los adjetivos innecesarios
-2. Acortá cada oración a máximo 15 palabras
-3. Reemplazá palabras complicadas por versiones simples
-4. Hacelo sonar como una conversación, no como un ensayo
-5. Reducí el texto total un 40%
-
-Texto original:
-[Pegá tu texto acá]"</code></pre>
+                <h2 class="slide-heading">💻 Ejercicio: Tu Presentación en 15 Minutos</h2>
+                <div class="exercise-time-badge">⏱ 15 minutos</div>
+                <p class="slide-text">Elegí un tema y seguí los 4 pasos. La meta: <strong>salir con el archivo descargado</strong>.</p>
+                <div class="practice-checklist">
+                    <div class="check-item">🏪 <strong>Opción A:</strong> presentá tu emprendimiento, tu oficio o tu hobby en 6 diapositivas.</div>
+                    <div class="check-item">📄 <strong>Opción B:</strong> subí un PDF (un informe, un manual, un apunte) y convertilo en una presentación.</div>
+                    <div class="check-item">✈️ <strong>Opción C:</strong> el plan de un viaje o un evento familiar para mostrárselo a los demás.</div>
                 </div>
-                <div class="two-col">
-                    <div class="col">
-                        <h3>Antes (inflado) 😵‍💫</h3>
-                        <div class="code-block small">
-<pre><code>"En el dinámico y sumamente
-competitivo mundo del marketing
-digital actual, resulta
-absolutamente fundamental
-implementar estrategias
-innovadoras y disruptivas..."</code></pre>
-                        </div>
-                    </div>
-                    <div class="col">
-                        <h3>Después (limpio) ✨</h3>
-                        <div class="code-block small">
-<pre><code>"El marketing digital es
-competitivo. Para destacar,
-necesitás estrategias que
-funcionen, no palabras bonitas."</code></pre>
-                        </div>
-                    </div>
+                <div class="code-block small">
+<pre><code><strong>Paso 3, cuando el esquema te cierre:</strong>
+"Perfecto. Ahora armala: máximo 30 palabras por diapositiva,
+estilo <strong>[sobrio / colorido / moderno]</strong>, con una imagen o ícono
+en cada una. Que la pueda descargar en PowerPoint."</code></pre>
+                </div>
+                <div class="highlight-box">
+                    <p>🎯 <strong>Antes de dar por terminado:</strong> abrí el archivo, leé cada diapositiva y corregí al menos una cosa a mano. Es tu presentación, no la de la IA.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 22: CASO 5 - AUTOMATIZACIÓN DE ESTRUCTURAS ==================== -->
+        <!-- ==================== SLIDE 22: IA ANALISTA ==================== -->
         <section class="slide" data-slide="21">
             <div class="slide-content">
-                <h2 class="slide-heading">📊 Caso 5: Automatización de Estructuras</h2>
-                <p class="slide-text">Usá la IA para generar <strong>tablas, matrices y plantillas</strong> que estandaricen tu trabajo:</p>
+                <h2 class="slide-heading">📊 La IA como Analista de Datos</h2>
+                <p class="slide-text">Gastos, ventas, notas, inscriptos… Antes necesitabas saber Excel avanzado. Ahora subís la planilla y preguntás <strong>en castellano</strong>: <em>"¿En qué mes gasté más?"</em></p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <span class="feature-icon">🔍</span>
+                        <h4>Encontrar patrones</h4>
+                        <p>"¿Qué producto se vende más? ¿Hay algo raro?"</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">📈</span>
+                        <h4>Hacer gráficos</h4>
+                        <p>Barras, torta o líneas, en segundos.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">📝</span>
+                        <h4>Explicar fórmulas</h4>
+                        <p>Te da la fórmula y te la explica parte por parte.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🧹</span>
+                        <h4>Ordenar datos</h4>
+                        <p>Unifica nombres y fechas, saca duplicados.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🧾</span>
+                        <h4>Resumir</h4>
+                        <p>500 filas convertidas en 5 conclusiones claras.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">💾</span>
+                        <h4>Devolverte el archivo</h4>
+                        <p>Algunas apps te devuelven un Excel listo para descargar.</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>📥 <strong>3 formas de darle los datos:</strong> subir el archivo (Excel o CSV) con el clip 📎, copiar la tabla y pegarla en el chat, o sacarle una <strong>foto</strong> a una tabla en papel. Con fotos, revisá que haya leído bien los números.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 23: GRAFICOS ==================== -->
+        <section class="slide" data-slide="22">
+            <div class="slide-content">
+                <h2 class="slide-heading">📈 De Números a Gráficos</h2>
+                <p class="slide-text">Una tabla te obliga a leer; un gráfico te cuenta la historia <strong>de un vistazo</strong>. Mismos datos, dos formas de verlos:</p>
+                <div class="chart-demo">
+                    <div class="chart-panel">
+                        <div class="chart-panel-title">Gastos del semestre (ficticios)</div>
+                        <table class="data-table">
+                            <thead>
+                                <tr><th>Categoría</th><th class="num">Total</th><th class="num">%</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>Comida</td><td class="num">$ 420.000</td><td class="num highlight-cell">42%</td></tr>
+                                <tr><td>Servicios</td><td class="num">$ 260.000</td><td class="num">26%</td></tr>
+                                <tr><td>Transporte</td><td class="num">$ 180.000</td><td class="num">18%</td></tr>
+                                <tr><td>Salidas</td><td class="num">$ 140.000</td><td class="num">14%</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="chart-panel">
+                        <div class="chart-panel-title">El mismo dato, en barras</div>
+                        <div class="bar-chart">
+                            <div class="bar-row"><span>Comida</span><span class="bar-track"><span class="bar-fill top" style="width: 100%;"></span></span><span class="bar-value">42%</span></div>
+                            <div class="bar-row"><span>Servicios</span><span class="bar-track"><span class="bar-fill" style="width: 62%;"></span></span><span class="bar-value">26%</span></div>
+                            <div class="bar-row"><span>Transporte</span><span class="bar-track"><span class="bar-fill" style="width: 43%;"></span></span><span class="bar-value">18%</span></div>
+                            <div class="bar-row"><span>Salidas</span><span class="bar-track"><span class="bar-fill" style="width: 33%;"></span></span><span class="bar-value">14%</span></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="code-block small">
+<pre><code><strong>Barras</strong> para comparar:  "Haceme un gráfico de barras con el total por categoría"
+<strong>Torta</strong> para porcentajes: "Mostrame qué parte del total es cada categoría"
+<strong>Líneas</strong> para el tiempo:  "Graficá cómo cambiaron mis gastos mes a mes"</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 24: FORMULAS ==================== -->
+        <section class="slide" data-slide="23">
+            <div class="slide-content">
+                <h2 class="slide-heading">🔢 Fórmulas de Excel sin Saber Excel</h2>
+                <p class="slide-text">Describí lo que necesitás con tus palabras y pedí que te <strong>explique cada parte</strong>. Así la próxima vez la escribís vos.</p>
                 <div class="code-block">
-<pre><code><strong>Prompt:</strong>
-"Creá una tabla/matriz de planificación de contenido
-para un mes completo con las siguientes columnas:
+<pre><code><strong>Vos:</strong>  "En la columna B tengo la categoría y en la C el monto.
+       Quiero sumar solo lo que gasté en Comida."
 
-| Semana | Tema | Formato | Plataforma | CTA | Estado |
+<strong>IA:</strong>   =SUMAR.SI(B:B;"Comida";C:C)
 
-El nicho es [TU NICHO]. Generá 4 semanas con 3
-publicaciones cada una. Variá los formatos entre
-carrusel, reel, historia y post estático."</code></pre>
+       B:B       → dónde buscar (la columna de categorías)
+       "Comida"  → qué buscar
+       C:C       → qué sumar cuando lo encuentra</code></pre>
                 </div>
                 <div class="info-cards">
                     <div class="info-card">
-                        <h4>Ideas para automatizar</h4>
+                        <h4>Pedidos que podés hacer</h4>
                         <ul>
-                            <li>Calendarios de contenido mensuales</li>
-                            <li>Matrices de decisión (pros y contras)</li>
-                            <li>Esquemas de emails secuenciales</li>
-                            <li>Briefs creativos estandarizados</li>
+                            <li>"¿Cómo cuento cuántas veces dice 'Pagado'?"</li>
+                            <li>"Que ponga 'Alto' si el monto supera 100.000"</li>
+                            <li>"Explicámela como si tuviera 10 años"</li>
                         </ul>
                     </div>
                     <div class="info-card">
-                        <h4>Formatos que podés pedir</h4>
+                        <h4>⚠️ Avisale tu versión</h4>
                         <ul>
-                            <li>Tablas con columnas específicas</li>
-                            <li>Listas numeradas y jerárquicas</li>
-                            <li>CSV para importar a Excel</li>
-                            <li>JSON para programadores</li>
+                            <li>Si tu Excel está en castellano, decíselo: las fórmulas cambian de nombre (<code>SUMAR.SI</code> en vez de <code>SUMIF</code>)</li>
+                            <li>Y en Argentina se separan con <strong>punto y coma</strong> (;)</li>
                         </ul>
                     </div>
                 </div>
-                <div class="highlight-box">
-                    <p>⚡ <strong>Power tip:</strong> Pedile que genere las tablas en formato <strong>Markdown</strong> si trabajás con herramientas como Notion, o en formato <strong>CSV</strong> si necesitás importar a una planilla.</p>
-                </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 23: PROMPT NEGATIVO ==================== -->
-        <section class="slide" data-slide="22">
-            <div class="slide-content">
-                <h2 class="slide-heading">🚫 Técnica Extra: El Prompt Negativo</h2>
-                <p class="slide-text">A veces es más efectivo decirle a la IA lo que <strong>NO querés</strong> que lo que sí querés:</p>
-                <div class="code-block">
-<pre><code><strong>Prompt con restricciones:</strong>
-"Escribí un texto de venta para un curso de fotografía.
-
-NO uses:
-- Frases como 'aprende a tu ritmo' o 'de cero a experto'
-- Emojis
-- Más de 3 oraciones por párrafo
-- Superlativos exagerados ('el mejor', 'increíble')
-- Testimonios inventados
-
-SÍ usá:
-- Datos concretos
-- Preguntas directas al lector
-- Un tono como si hablaras con un amigo
-- Máximo 150 palabras"</code></pre>
-                </div>
-                <div class="highlight-box">
-                    <p>🎯 <strong>¿Por qué funciona?</strong> Porque las restricciones claras <em>eliminan lo genérico</em>. Cuando le prohibís los clichés, la IA se ve forzada a ser original. Es como poesía con reglas: la limitación impulsa la creatividad.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 24: EJERCICIOS ==================== -->
-        <section class="slide" data-slide="23">
-            <div class="slide-content">
-                <h2 class="slide-heading">🏋️ Ejercicios para Practicar</h2>
-                <p class="slide-text">Practicá cada técnica directamente en ChatGPT, Claude o tu IA favorita:</p>
-                <div class="exercises-list">
-                    <div class="exercise-card">
-                        <span class="exercise-num">01</span>
-                        <div>
-                            <h4>Super-Prompt con 4 Pilares</h4>
-                            <p>Elegí un tema de tu vida real y armá un prompt usando Rol, Contexto, Input y Output.</p>
-                        </div>
-                        <span class="difficulty easy">Fácil</span>
-                    </div>
-                    <div class="exercise-card">
-                        <span class="exercise-num">02</span>
-                        <div>
-                            <h4>Clonación de Estilo</h4>
-                            <p>Tomá un fragmento de tu blog/marca favorita y pedile a la IA que escriba sobre otro tema con ese mismo estilo.</p>
-                        </div>
-                        <span class="difficulty easy">Fácil</span>
-                    </div>
-                    <div class="exercise-card">
-                        <span class="exercise-num">03</span>
-                        <div>
-                            <h4>El Entrevistador</h4>
-                            <p>Pedile a la IA que te entreviste para escribir tu bio de LinkedIn. Respondé las preguntas y pedile que redacte.</p>
-                        </div>
-                        <span class="difficulty medium">Medio</span>
-                    </div>
-                    <div class="exercise-card">
-                        <span class="exercise-num">04</span>
-                        <div>
-                            <h4>Filtro de Objetividad</h4>
-                            <p>Inventá (o usá) una queja real y pedile a la IA que genere una respuesta profesional y empática.</p>
-                        </div>
-                        <span class="difficulty medium">Medio</span>
-                    </div>
-                    <div class="exercise-card">
-                        <span class="exercise-num">05</span>
-                        <div>
-                            <h4>Traducción Sensorial</h4>
-                            <p>Tomá las specs de un producto (celular, auto, comida) y convertilo en una descripción emocional.</p>
-                        </div>
-                        <span class="difficulty medium">Medio</span>
-                    </div>
-                    <div class="exercise-card">
-                        <span class="exercise-num">06</span>
-                        <div>
-                            <h4>Desafío A.I.D.A. Completo</h4>
-                            <p>Creá una pieza de contenido persuasivo con A.I.D.A. para un producto/servicio real. Generá 3 versiones con tonos distintos.</p>
-                        </div>
-                        <span class="difficulty hard">Desafío</span>
-                    </div>
-                    <div class="exercise-card">
-                        <span class="exercise-num">07</span>
-                        <div>
-                            <h4>Desafío: La Dieta de Palabras</h4>
-                            <p>Agarrá un texto que hayas escrito y pedile a la IA que lo reduzca un 40% sin perder el mensaje.</p>
-                        </div>
-                        <span class="difficulty hard">Desafío</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 25: CIERRE ==================== -->
+        <!-- ==================== SLIDE 25: EJERCICIO PLANILLA ==================== -->
         <section class="slide" data-slide="24">
+            <div class="slide-content">
+                <h2 class="slide-heading">💻 Ejercicio: tu Planilla con Gráficos</h2>
+                <div class="exercise-time-badge">⏱ 20 minutos</div>
+                <p class="slide-text">Usá tus datos (gastos, ventas, notas) o pedile que invente unos de ejemplo:</p>
+                <div class="code-block small">
+<pre><code><strong>Si no tenés datos:</strong>
+"Generá una tabla con gastos mensuales ficticios de enero a
+junio. Categorías: Comida, Transporte, Salidas y Servicios.
+Números realistas para una familia de Buenos Aires."</code></pre>
+                </div>
+                <div class="numbered-steps">
+                    <div class="num-step">
+                        <span class="num-step-number">1</span>
+                        <h4>Preguntá</h4>
+                        <p>"¿Cuál fue el mes más caro?" "¿Hay algún patrón?" "Dame 3 ideas para gastar menos."</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">2</span>
+                        <h4>Graficá</h4>
+                        <p>Un gráfico de barras y uno de torta. Pedí cambios: título, colores, orden.</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">3</span>
+                        <h4>Fórmula</h4>
+                        <p>Pedí una fórmula para el total por categoría y que te la explique.</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">4</span>
+                        <h4>Llevátelo</h4>
+                        <p>"Devolvémelo como Excel con el gráfico." Si tu app no puede, copiá la tabla a Excel o Google Sheets.</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>🕵️ <strong>Chequeo final:</strong> hacé una suma vos (con la calculadora o en la planilla) y compará con lo que dijo la IA. ¿Coincide?</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 26: TAREA Y CIERRE ==================== -->
+        <section class="slide" data-slide="25">
             <div class="slide-content slide-title-content">
                 <h2 class="slide-heading">📝 Tarea Semanal</h2>
                 <div class="homework-card">
-                    <h3>Tu Primer Sistema de Prompts</h3>
-                    <p>Creá un <strong>documento con 5 prompts reutilizables</strong> para tu trabajo o vida personal. Cada prompt debe:</p>
+                    <h3>Tu Kit de Trabajo con IA</h3>
+                    <p>Elegí un tema real tuyo (trabajo, emprendimiento, estudio o casa) y armá:</p>
                     <ul>
-                        <li>Usar al menos <strong>3 de los 4 pilares</strong> (Rol, Contexto, Input, Output)</li>
-                        <li>Resolver un <strong>problema real</strong> que tengas (emails, contenido, organización, etc.)</li>
-                        <li>Incluir <strong>instrucciones de formato</strong> específicas</li>
-                        <li>Haber sido <strong>testeado y ajustado</strong> al menos 2 veces</li>
-                        <li>Tener una versión "antes" y "después" mostrando la <strong>mejora iterativa</strong></li>
+                        <li>Un <strong>proyecto</strong> (o un Gem) con instrucciones fijas y al menos un archivo de base</li>
+                        <li>Un <strong>texto con A.I.D.A.</strong> revisado con el 80/20, listo para usar</li>
+                        <li>Una <strong>presentación</strong> de 5 o 6 diapositivas, descargada y corregida a mano</li>
+                        <li>Una <strong>planilla con un gráfico</strong> y una fórmula que puedas explicar (y anotá si cazaste alguna alucinación)</li>
                     </ul>
                 </div>
-                <div class="closing-message">
-                    <div class="pixel-badge">CLASE 02 COMPLETADA</div>
-                    <p>De escribir prompts genéricos → a construir instrucciones profesionales. ¡La IA ahora trabaja para vos!</p>
-                    <div class="title-logo">BYTEC<span class="blink">_</span></div>
+                <div class="next-class">
+                    <span class="next-class-label">PRÓXIMA CLASE · 03</span>
+                    <h3>🎨 Diseño Visual con IA</h3>
+                    <p>Imágenes para redes, estilos, logos, edición de tus fotos, el mismo personaje en varias imágenes y de una imagen a un modelo 3D.</p>
+                </div>
+                <div class="closing-message" style="margin-top: 24px;">
+                    <div class="pixel-badge" style="margin-bottom: 0;">CLASE 02 COMPLETADA</div>
                 </div>
             </div>
         </section>

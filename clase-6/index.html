@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BYTEC | Clase 6: Agentes de IA</title>
+    <title>BYTEC | Clase 6: Agentes II</title>
     <link rel="icon" type="image/png" href="../assets/favicon-96x96.png" sizes="96x96">
     <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
     <link rel="shortcut icon" href="../assets/favicon.ico">
@@ -17,7 +17,7 @@
 
     <nav class="nav-bar">
         <a href="../index.html" class="nav-logo">▸ BYTEC</a>
-        <span class="nav-progress" id="navProgress">1 / 28</span>
+        <span class="nav-progress" id="navProgress">1 / 27</span>
         <div class="nav-controls">
             <button class="nav-btn pdf-btn" onclick="downloadPDF()" title="Descargar como PDF" aria-label="Descargar PDF">PDF</button>
             <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)">◂</button>
@@ -31,12 +31,12 @@
         <section class="slide active" data-slide="0">
             <div class="slide-content slide-title-content">
                 <div class="pixel-badge">CLASE 06</div>
-                <h1 class="title-main">Agentes de IA<br><span class="title-accent">Tus Empleados Digitales</span></h1>
-                <p class="title-sub">Claude Code · Cowork · OpenClaw · Hermes · Codex</p>
+                <h1 class="title-main">Agentes II<br><span class="title-accent">Armá el tuyo</span></h1>
+                <p class="title-sub">Tu agente · Automatizaciones · Una web hecha por un agente · Proyecto final</p>
                 <div class="title-meta">
                     <span class="meta-item">⏱ 90 minutos</span>
-                    <span class="meta-item">🤖 100% Práctica</span>
-                    <span class="meta-item">🚀 Nivel: Operador</span>
+                    <span class="meta-item">🛠️ Clase taller</span>
+                    <span class="meta-item">🎓 Cierre del curso</span>
                 </div>
                 <div class="title-logo">BYTEC<span class="blink">_</span></div>
             </div>
@@ -47,28 +47,28 @@
             <div class="slide-content">
                 <h2 class="slide-heading">🎯 Objetivo de Hoy</h2>
                 <div class="objective-card">
-                    <p class="objective-text">Conocer los <strong>agentes de IA</strong>: el siguiente nivel después de los chatbots. Vamos a entender qué son, cómo funcionan y cuáles son los más importantes en 2026 (Claude Code, Cowork, OpenClaw, Hermes y más). Hoy la IA deja de ser una herramienta para convertirse en <strong>tu equipo digital</strong>.</p>
+                    <p class="objective-text">La clase pasada usamos agentes. Hoy <strong>armás el tuyo</strong>: un agente configurado para una tarea que repetís, una automatización que trabaja sola y una página web hecha por un agente. Al final, <strong>cada uno presenta su agente</strong> y cerramos el curso.</p>
                 </div>
                 <div class="timeline">
                     <div class="timeline-item">
-                        <span class="timeline-time">10 min</span>
-                        <span class="timeline-label">¿Qué es un agente de IA?</span>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="timeline-time">10 min</span>
-                        <span class="timeline-label">Cómo funcionan los agentes</span>
-                    </div>
-                    <div class="timeline-item active-timeline">
-                        <span class="timeline-time">35 min</span>
-                        <span class="timeline-label">Los agentes top de 2026</span>
+                        <span class="timeline-time">5 min</span>
+                        <span class="timeline-label">Repaso de Agentes I</span>
                     </div>
                     <div class="timeline-item active-timeline">
                         <span class="timeline-time">25 min</span>
-                        <span class="timeline-label">Ejercicios prácticos</span>
+                        <span class="timeline-label">Armá tu agente</span>
                     </div>
                     <div class="timeline-item">
-                        <span class="timeline-time">5 min</span>
-                        <span class="timeline-label">¿Cuál elegir? + Ética</span>
+                        <span class="timeline-time">15 min</span>
+                        <span class="timeline-label">Automatizaciones sin código</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-time">15 min</span>
+                        <span class="timeline-label">Una web hecha por un agente</span>
+                    </div>
+                    <div class="timeline-item active-timeline">
+                        <span class="timeline-time">25 min</span>
+                        <span class="timeline-label">Proyecto final: presentaciones</span>
                     </div>
                     <div class="timeline-item">
                         <span class="timeline-time">5 min</span>
@@ -78,813 +78,812 @@
             </div>
         </section>
 
-        <!-- ==================== SLIDE 3: QUÉ ES UN AGENTE ==================== -->
+        <!-- ==================== SLIDE 3: REPASO AGENTES I ==================== -->
         <section class="slide" data-slide="2">
             <div class="slide-content">
-                <h2 class="slide-heading">🤖 ¿Qué es un Agente de IA?</h2>
-                <p class="slide-text">Un agente de IA es <strong>una IA que actúa por sí misma</strong>. No solo responde preguntas: usa herramientas, ejecuta tareas, toma decisiones y se mueve solo hacia un objetivo.</p>
-                <div class="comparison-box">
-                    <div class="comparison-side">
-                        <h3 class="comparison-title old">Chatbot tradicional 💬</h3>
-                        <p style="margin-top: 12px; font-size: 13px;">Le hacés una pregunta, te responde. Le pedís otra cosa, te responde. <strong>Vos hacés todo el trabajo</strong> de copiar, pegar, ejecutar.</p>
-                    </div>
-                    <div class="comparison-arrow">vs</div>
-                    <div class="comparison-side">
-                        <h3 class="comparison-title new">Agente de IA 🤖</h3>
-                        <p style="margin-top: 12px; font-size: 13px;">Le decís el objetivo y se encarga: <strong>navega, hace clic, escribe, manda mensajes, edita archivos</strong> y vuelve cuando terminó.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>⚡ <strong>Ejemplo simple:</strong> Un chatbot te dice "<em>Para reservar el vuelo, andá a la web, completá los datos, pagá...</em>". Un agente <strong>directamente reserva el vuelo</strong> por vos mientras vos hacés otra cosa.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 4: METÁFORA EMPLEADO DIGITAL ==================== -->
-        <section class="slide" data-slide="3">
-            <div class="slide-content">
-                <h2 class="slide-heading">👨‍💼 La Metáfora del Empleado Digital</h2>
-                <p class="slide-text">Pensá un agente como <strong>un empleado virtual</strong> al que contratás. Le explicás qué hacer, le das herramientas, y trabaja solo.</p>
-                <div class="metaphor-box">
-                    <div class="metaphor-item">
-                        <div class="metaphor-icon">🎯</div>
-                        <h3>Le das un objetivo</h3>
-                        <p>"Resumí mis correos del día y hacé una lista de pendientes"</p>
-                    </div>
-                    <div class="metaphor-plus">▸</div>
-                    <div class="metaphor-item">
-                        <div class="metaphor-icon">🛠️</div>
-                        <h3>Tiene herramientas</h3>
-                        <p>Puede leer Gmail, escribir notas, buscar en internet, mandar mensajes</p>
-                    </div>
-                    <div class="metaphor-plus">▸</div>
-                    <div class="metaphor-item">
-                        <div class="metaphor-icon">✅</div>
-                        <h3>Hace el trabajo</h3>
-                        <p>Vos te tomás un café y volvés cuando ya terminó toda la tarea</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>💡 <strong>Antes:</strong> Le pedías a ChatGPT que te ayude con un texto. <strong>Ahora:</strong> Un agente te organiza la agenda, te responde mails, te arma presentaciones, te prepara informes... <strong>solo</strong>.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 5: CÓMO FUNCIONAN ==================== -->
-        <section class="slide" data-slide="4">
-            <div class="slide-content">
-                <h2 class="slide-heading">🔄 ¿Cómo Funciona un Agente?</h2>
-                <p class="slide-text">Todos los agentes funcionan con el mismo <strong>ciclo de 4 pasos</strong>, repitiéndolo hasta que terminan la tarea:</p>
-                <div class="agent-loop">
-                    <div class="loop-step">
-                        <div class="loop-icon">🧠</div>
-                        <h4>1. PIENSA</h4>
-                        <p>Analiza qué hay que hacer</p>
-                    </div>
-                    <div class="loop-arrow">▸</div>
-                    <div class="loop-step">
-                        <div class="loop-icon">⚡</div>
-                        <h4>2. ACTÚA</h4>
-                        <p>Usa una herramienta (clic, escribir...)</p>
-                    </div>
-                    <div class="loop-arrow">▸</div>
-                    <div class="loop-step">
-                        <div class="loop-icon">👁️</div>
-                        <h4>3. OBSERVA</h4>
-                        <p>Mira qué pasó como resultado</p>
-                    </div>
-                    <div class="loop-arrow">▸</div>
-                    <div class="loop-step">
-                        <div class="loop-icon">🔁</div>
-                        <h4>4. DECIDE</h4>
-                        <p>¿Sigue? ¿Cambia? ¿Terminó?</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🎯 <strong>Es como vos navegando una web:</strong> mirás la pantalla (observa), pensás dónde hacer clic (piensa), hacés clic (actúa) y mirás el resultado para decidir el próximo paso. La IA hace exactamente lo mismo, pero <strong>mucho más rápido</strong>.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 6: TIPOS DE AGENTES ==================== -->
-        <section class="slide" data-slide="5">
-            <div class="slide-content">
-                <h2 class="slide-heading">🗂️ Tipos de Agentes en 2026</h2>
-                <p class="slide-text">No hay un solo tipo. Cada agente está pensado para un escenario distinto. Estos son los <strong>4 grupos principales</strong>:</p>
-                <div class="features-grid">
+                <h2 class="slide-heading">🔁 Repaso: Agentes I</h2>
+                <p class="slide-text">En la clase 5 vimos qué puede hacer un agente. Hoy damos el paso siguiente: <strong>dejar de pedirle cosas sueltas y armar uno a tu medida</strong>.</p>
+                <div class="features-grid two">
                     <div class="feature-card">
-                        <span class="feature-icon">💻</span>
-                        <h4>Agentes de Código</h4>
-                        <p>Diseñados para programar y modificar archivos. Ej: <strong>Claude Code, Codex, Cursor</strong></p>
-                    </div>
-                    <div class="feature-card">
-                        <span class="feature-icon">💼</span>
-                        <h4>Agentes de Trabajo</h4>
-                        <p>Para profesionales no técnicos: informes, planillas, mails. Ej: <strong>Claude Cowork</strong></p>
-                    </div>
-                    <div class="feature-card">
-                        <span class="feature-icon">📱</span>
-                        <h4>Agentes Personales</h4>
-                        <p>Viven en WhatsApp, Telegram, Slack. Ej: <strong>OpenClaw, NanoClaw</strong></p>
-                    </div>
-                    <div class="feature-card">
-                        <span class="feature-icon">🧬</span>
-                        <h4>Auto-aprendizaje</h4>
-                        <p>Aprenden de cada tarea y mejoran con el tiempo. Ej: <strong>Hermes Agent</strong></p>
+                        <span class="feature-icon">🤖</span>
+                        <h4>Agente vs chat</h4>
+                        <p>El chat responde; el agente recibe un objetivo y <strong>hace los pasos</strong> hasta terminar.</p>
                     </div>
                     <div class="feature-card">
                         <span class="feature-icon">🌐</span>
-                        <h4>Navegadores Web</h4>
-                        <p>Controlan el navegador como si fueras vos. Ej: <strong>Devin, Computer Use</strong></p>
+                        <h4>Agentes que navegan</h4>
+                        <p>Entran a páginas, completan formularios y buscan información por vos.</p>
                     </div>
                     <div class="feature-card">
-                        <span class="feature-icon">🔒</span>
-                        <h4>Seguros / Sealed</h4>
-                        <p>Para datos sensibles, sin conexión externa. Ej: <strong>NanoClaw</strong></p>
+                        <span class="feature-icon">🔌</span>
+                        <h4>Conectores</h4>
+                        <p>Le diste acceso a tu mail, tu calendario y tu Drive para que trabaje con tus cosas.</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🛡️</span>
+                        <h4>Permisos y seguridad</h4>
+                        <p>Solo el acceso que necesita, y vos aprobás antes de que mande, compre o borre.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 7: CLAUDE CODE ==================== -->
-        <section class="slide" data-slide="6">
+        <!-- ==================== SLIDE 4: LAS 4 PIEZAS ==================== -->
+        <section class="slide" data-slide="3">
             <div class="slide-content">
-                <h2 class="slide-heading">💻 Claude Code: El Rey del Código</h2>
-                <div class="agent-card-big">
-                    <div class="agent-header">
-                        <span class="agent-emoji">⚡</span>
-                        <div class="agent-info">
-                            <h3>Claude Code</h3>
-                            <p class="agent-tagline">"Hacéme indispensable en tu trabajo"</p>
-                        </div>
-                    </div>
-                    <div class="agent-meta">
-                        <span class="agent-meta-tag">Anthropic</span>
-                        <span class="agent-meta-tag pro">$20-200/mes</span>
-                        <span class="agent-meta-tag">Opus 4.7</span>
-                        <span class="agent-meta-tag">Terminal · IDE · Web</span>
-                    </div>
-                    <p class="agent-desc">El agente líder en tareas de código. Vive en tu terminal, en VS Code o en la web (claude.ai/code). Lee tu proyecto entero, modifica archivos, ejecuta comandos y maneja Git. <strong>87.6% en SWE-bench Verified</strong> — el mejor benchmark del mundo.</p>
-                    <div class="agent-best-for"><strong>Ideal para:</strong> Programadores, gente que quiere entender su código, automatizar tareas técnicas o aprender a programar usando IA. <strong>También sirve para:</strong> análisis de datos, edición de videos por línea de comandos, o investigación.</div>
-                </div>
-                <div class="highlight-box">
-                    <p>💡 <strong>Dato curioso:</strong> Anthropic renombró su SDK de "Claude Code SDK" a "Claude Agent SDK" porque la gente lo usa para mil cosas además de código: video, datos, notas, todo.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 8: CLAUDE COWORK ==================== -->
-        <section class="slide" data-slide="7">
-            <div class="slide-content">
-                <h2 class="slide-heading">💼 Claude Cowork: La IA que Trabaja con Vos</h2>
-                <div class="agent-card-big">
-                    <div class="agent-header">
-                        <span class="agent-emoji">🤝</span>
-                        <div class="agent-info">
-                            <h3>Claude Cowork</h3>
-                            <p class="agent-tagline">"Tu compañero de oficina virtual"</p>
-                        </div>
-                    </div>
-                    <div class="agent-meta">
-                        <span class="agent-meta-tag">Anthropic</span>
-                        <span class="agent-meta-tag pro">Claude Pro</span>
-                        <span class="agent-meta-tag">Mac · Windows</span>
-                        <span class="agent-meta-tag">Sin terminal</span>
-                    </div>
-                    <p class="agent-desc">El agente para profesionales que <strong>no son programadores</strong>. Vive dentro de la app Claude Desktop. Se conecta a Google Drive, Gmail, Excel, DocuSign y otras herramientas que ya usás. Hace tareas programadas y ejecuta workflows completos sin que tengas que hacer nada.</p>
-                    <div class="agent-best-for"><strong>Ideal para:</strong> Contadores, abogados, administrativos, jefes de área, profesionales en general. Si trabajás con planillas, informes y mails todo el día, este es para vos.</div>
-                </div>
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <span class="feature-icon">📧</span>
-                        <h4>Lee y responde mails</h4>
-                        <p>Conecta tu Gmail y responde correos rutinarios automáticamente</p>
-                    </div>
-                    <div class="feature-card">
-                        <span class="feature-icon">📊</span>
-                        <h4>Genera reportes</h4>
-                        <p>Toma datos de tus planillas y arma informes ejecutivos</p>
-                    </div>
-                    <div class="feature-card">
-                        <span class="feature-icon">📅</span>
-                        <h4>Tareas programadas</h4>
-                        <p>"Cada lunes, mandame un resumen del calendario de la semana"</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 9: OPENCLAW ==================== -->
-        <section class="slide" data-slide="8">
-            <div class="slide-content">
-                <h2 class="slide-heading">📱 OpenClaw: El Agente que Vive en tu WhatsApp</h2>
-                <div class="agent-card-big">
-                    <div class="agent-header">
-                        <span class="agent-emoji">🦾</span>
-                        <div class="agent-info">
-                            <h3>OpenClaw</h3>
-                            <p class="agent-tagline">"Convertite en la capa de automatización de tu vida"</p>
-                        </div>
-                    </div>
-                    <div class="agent-meta">
-                        <span class="agent-meta-tag pro">Open Source (MIT)</span>
-                        <span class="agent-meta-tag pro">345K+ ⭐ GitHub</span>
-                        <span class="agent-meta-tag">Multi-canal</span>
-                        <span class="agent-meta-tag warning">Self-hosted</span>
-                    </div>
-                    <p class="agent-desc">El agente más viral de 2026 (creado por Peter Steinberger). Funciona en <strong>25+ canales</strong>: WhatsApp, Telegram, Slack, Discord, Signal y más. Es como tener un asistente personal disponible en cualquier app que ya usás. Tiene una <strong>tienda de "skills" (ClawHub)</strong> con miles de habilidades creadas por la comunidad.</p>
-                    <div class="agent-best-for"><strong>Ideal para:</strong> Personas que viven en el celular, quieren automatizar la vida diaria (recordatorios, listas de compras, búsquedas, traducciones), o necesitan una IA personal que esté donde están ellos.</div>
-                </div>
-                <div class="info-cards">
-                    <div class="info-card">
-                        <h4>Lo que podés hacer</h4>
-                        <ul>
-                            <li>Pedirle por WhatsApp que te recuerde algo a las 3pm</li>
-                            <li>Que te resuma un PDF que le mandás por Telegram</li>
-                            <li>Que te traduzca un mensaje en cualquier idioma</li>
-                            <li>Que te busque info y te mande la respuesta a Discord</li>
-                        </ul>
-                    </div>
-                    <div class="info-card">
-                        <h4>Atención: requiere setup</h4>
-                        <ul>
-                            <li>Hay que instalarlo en una computadora o servidor</li>
-                            <li>Es gratis pero pagás el modelo de IA aparte</li>
-                            <li>~$20-32/mes en costos de API total</li>
-                            <li>Podés elegir qué modelo de IA usar (Claude, GPT, etc.)</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 10: HERMES AGENT ==================== -->
-        <section class="slide" data-slide="9">
-            <div class="slide-content">
-                <h2 class="slide-heading">🧬 Hermes Agent: El que Aprende de Vos</h2>
-                <div class="agent-card-big">
-                    <div class="agent-header">
-                        <span class="agent-emoji">🌱</span>
-                        <div class="agent-info">
-                            <h3>Hermes Agent</h3>
-                            <p class="agent-tagline">"El agente que crece con vos"</p>
-                        </div>
-                    </div>
-                    <div class="agent-meta">
-                        <span class="agent-meta-tag pro">Open Source (Apache 2.0)</span>
-                        <span class="agent-meta-tag pro">Multi-modelo</span>
-                        <span class="agent-meta-tag">Nous Research</span>
-                        <span class="agent-meta-tag">Memoria infinita</span>
-                    </div>
-                    <p class="agent-desc">Lo más innovador de 2026. Hermes <strong>aprende de cada interacción</strong>: cuando resolvés un problema con él, lo guarda como una "skill" que puede reutilizar. Mientras más lo usás, <strong>más rápido y preciso se vuelve</strong>. Tiene memoria persistente que construye un modelo de quién sos vos a lo largo del tiempo.</p>
-                    <div class="agent-best-for"><strong>Ideal para:</strong> Personas que hacen tareas repetitivas, investigadores, estudiantes que estudian un tema durante meses, o cualquiera que quiera una IA que <strong>se vaya personalizando</strong> automáticamente.</div>
-                </div>
+                <h2 class="slide-heading">🧩 Las 4 Piezas de tu Agente</h2>
                 <div class="comparison-box">
                     <div class="comparison-side">
-                        <h3 class="comparison-title old">Otros agentes 🤖</h3>
-                        <p style="margin-top: 12px; font-size: 13px;">Cada conversación empieza de cero. Si le explicaste algo ayer, hoy se lo tenés que volver a explicar.</p>
+                        <h3 class="comparison-title old">Chat suelto 💬</h3>
+                        <p style="margin-top: 12px; font-size: 13px;">Cada vez le explicás todo de nuevo: quién sos, qué querés, cómo lo querés.</p>
                     </div>
                     <div class="comparison-arrow">vs</div>
                     <div class="comparison-side">
-                        <h3 class="comparison-title new">Hermes 🧬</h3>
-                        <p style="margin-top: 12px; font-size: 13px;">Recuerda tus preferencias, las soluciones que ya encontró, tu forma de hablar. <strong>Mejora 40% en tareas repetidas</strong> (verificado en ICLR).</p>
+                        <h3 class="comparison-title new">Tu agente 🤖</h3>
+                        <p style="margin-top: 12px; font-size: 13px;">Lo configurás <strong>una vez</strong> y ya sabe qué hacer cada vez que lo usás.</p>
                     </div>
                 </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 11: CODEX ==================== -->
-        <section class="slide" data-slide="10">
-            <div class="slide-content">
-                <h2 class="slide-heading">⚙️ Codex: El Agente de OpenAI</h2>
-                <div class="agent-card-big">
-                    <div class="agent-header">
-                        <span class="agent-emoji">🤖</span>
-                        <div class="agent-info">
-                            <h3>Codex (OpenAI)</h3>
-                            <p class="agent-tagline">"El superapp de OpenAI"</p>
-                        </div>
-                    </div>
-                    <div class="agent-meta">
-                        <span class="agent-meta-tag">OpenAI</span>
-                        <span class="agent-meta-tag pro">Incluido en ChatGPT Plus</span>
-                        <span class="agent-meta-tag">GPT-5.4</span>
-                        <span class="agent-meta-tag">3M usuarios/semana</span>
-                    </div>
-                    <p class="agent-desc">El agente de OpenAI para tareas técnicas. Funciona en la nube, terminal y app de Mac. En abril 2026 se convirtió en un "<strong>superapp</strong>": puede controlar tu computadora, navegar webs, generar imágenes y crear máquinas remotas para ejecutar tareas largas.</p>
-                    <div class="agent-best-for"><strong>Ideal para:</strong> Si ya tenés ChatGPT Plus o Pro, <strong>ya viene incluido</strong>. Sirve para tareas en la nube, asincrónicas (le decís qué hacer y volvés más tarde a buscar el resultado).</div>
-                </div>
-                <div class="highlight-box">
-                    <p>💡 <strong>Dato:</strong> Pasó de casi cero usuarios a <strong>3 millones por semana</strong> en solo 5 meses. La adopción más rápida de un agente de IA en la historia.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 12: OTROS AGENTES ==================== -->
-        <section class="slide" data-slide="11">
-            <div class="slide-content">
-                <h2 class="slide-heading">🌌 Otros Agentes que Tenés que Conocer</h2>
-                <p class="slide-text">El ecosistema de agentes en 2026 es enorme. Estos son los otros nombres importantes que vas a escuchar:</p>
-                <div class="tools-grid">
-                    <div class="tool-card">
-                        <span class="tool-emoji">🎨</span>
-                        <h4>Cursor</h4>
-                        <div class="tool-tags">
-                            <span class="tool-tag">$16/mes</span>
-                            <span class="tool-tag pro">IDE visual</span>
-                        </div>
-                        <p>Editor de código con IA integrada. Ideal si preferís pantallas visuales antes que terminal. <strong>$50B de valuación</strong>.</p>
-                    </div>
-                    <div class="tool-card">
-                        <span class="tool-emoji">💎</span>
-                        <h4>Gemini CLI</h4>
-                        <div class="tool-tags">
-                            <span class="tool-tag pro">Gratis</span>
-                            <span class="tool-tag">1M tokens</span>
-                        </div>
-                        <p>El agente de Google. <strong>Totalmente gratis</strong> con cuenta de Google. Bueno para empezar sin gastar nada.</p>
-                    </div>
-                    <div class="tool-card">
-                        <span class="tool-emoji">🚀</span>
-                        <h4>Devin</h4>
-                        <div class="tool-tags">
-                            <span class="tool-tag">$20/mes + uso</span>
-                            <span class="tool-tag warning">Muy autónomo</span>
-                        </div>
-                        <p>El "ingeniero IA" autónomo. Le asignás una tarea como en un Trello y la resuelve solo, mandando un PR.</p>
-                    </div>
-                    <div class="tool-card">
-                        <span class="tool-emoji">🔒</span>
-                        <h4>NanoClaw</h4>
-                        <div class="tool-tags">
-                            <span class="tool-tag pro">Sealed container</span>
-                            <span class="tool-tag pro">Open Source</span>
-                        </div>
-                        <p>Versión segura de OpenClaw. <strong>No envía datos afuera</strong> sin tu permiso. Para datos sensibles.</p>
-                    </div>
-                    <div class="tool-card">
-                        <span class="tool-emoji">🐙</span>
-                        <h4>GitHub Copilot</h4>
-                        <div class="tool-tags">
-                            <span class="tool-tag pro">$10/mes</span>
-                            <span class="tool-tag">15M devs</span>
-                        </div>
-                        <p>El más usado del mundo. Se integra a tu editor y autocompleta código. Buena puerta de entrada.</p>
-                    </div>
-                    <div class="tool-card">
-                        <span class="tool-emoji">🔓</span>
-                        <h4>OpenCode</h4>
-                        <div class="tool-tags">
-                            <span class="tool-tag pro">Open Source</span>
-                            <span class="tool-tag">75+ modelos</span>
-                        </div>
-                        <p>Agente de código open source. Soporta <strong>cualquier modelo</strong> (Claude, GPT, Llama local, etc.).</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 13: TABLA COMPARATIVA ==================== -->
-        <section class="slide" data-slide="12">
-            <div class="slide-content">
-                <h2 class="slide-heading">📊 Comparativa Rápida de los Top 5</h2>
-                <p class="slide-text">Tabla resumen para que sepas <strong>cuál mirar primero</strong> según lo que necesitás:</p>
-                <table class="agents-table">
-                    <thead>
-                        <tr>
-                            <th>Agente</th>
-                            <th>Mejor para</th>
-                            <th>Plataforma</th>
-                            <th>Precio</th>
-                            <th>Aprende</th>
-                            <th>Open Source</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <td class="agent-name">Claude Code</td>
-                            <td>Programar / técnico</td>
-                            <td>Terminal · IDE</td>
-                            <td>$20-200/mes</td>
-                            <td class="check-no">No</td>
-                            <td class="check-no">No</td>
-                        </tr>
-                        <tr>
-                            <td class="agent-name">Claude Cowork</td>
-                            <td>Profesional no-técnico</td>
-                            <td>App Desktop</td>
-                            <td>Claude Pro</td>
-                            <td class="check-no">No</td>
-                            <td class="check-no">No</td>
-                        </tr>
-                        <tr>
-                            <td class="agent-name">OpenClaw</td>
-                            <td>WhatsApp · Telegram · Slack</td>
-                            <td>25+ apps</td>
-                            <td>~$20-32/mes</td>
-                            <td class="check-no">Memoria local</td>
-                            <td class="check-yes">Sí (MIT)</td>
-                        </tr>
-                        <tr>
-                            <td class="agent-name">Hermes Agent</td>
-                            <td>Tareas que se repiten</td>
-                            <td>Terminal · Multi</td>
-                            <td>$5-20/mes</td>
-                            <td class="check-yes">¡Sí!</td>
-                            <td class="check-yes">Sí (Apache)</td>
-                        </tr>
-                        <tr>
-                            <td class="agent-name">Codex</td>
-                            <td>Tareas en la nube</td>
-                            <td>Web · Mac · CLI</td>
-                            <td>Incluido en ChatGPT</td>
-                            <td class="check-partial">Memoria</td>
-                            <td class="check-partial">CLI sí</td>
-                        </tr>
-                    </tbody>
-                </table>
-                <div class="highlight-box">
-                    <p>🎯 <strong>Tip:</strong> Los profesionales avanzados <strong>combinan dos agentes</strong>: por ejemplo Claude Code (para tareas técnicas) + OpenClaw (para tareas personales). No te cases con uno solo.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 14: EJERCICIO 1 ==================== -->
-        <section class="slide" data-slide="13">
-            <div class="slide-content">
-                <h2 class="slide-heading">💻 Ejercicio 1: Tu Primer Agente con Claude Cowork</h2>
-                <div class="exercise-time-badge">⏱ 15 minutos</div>
-                <span class="level-badge level-1">NIVEL 1 - INICIAL</span>
-                <p class="slide-text"><strong>Objetivo:</strong> Probar tu primer agente real en un entorno amigable y sin terminal. <strong>Herramienta:</strong> Claude Desktop (descargable gratis).</p>
-                <div class="step-cards" style="grid-template-columns: repeat(4, 1fr);">
-                    <div class="step-card">
-                        <span class="step-num">1</span>
-                        <p>Descargá <strong>Claude Desktop</strong> desde <code>claude.ai/download</code> (Mac o Windows).</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">2</span>
-                        <p>Iniciá sesión y activá <strong>"Cowork"</strong> en la configuración.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">3</span>
-                        <p>Pedile que <strong>te ayude con una tarea real</strong> (ver ejemplos abajo).</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">4</span>
-                        <p><strong>Mirá cómo trabaja</strong>: te va a ir mostrando lo que hace paso a paso.</p>
-                    </div>
-                </div>
-                <div class="code-block">
-<pre><code><strong>Pedidos para probar (elegí uno):</strong>
-
-"Armame una agenda semanal de estudio para aprender
-guitarra, 30 minutos al día"
-
-"Buscá en internet 5 recetas vegetarianas fáciles
-y armame una lista de ingredientes única"
-
-"Investigá qué necesito para visitar Japón:
-documentos, vacunas, mejor época, presupuesto.
-Resumime todo en una tabla"</code></pre>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 15: EJERCICIO 2 ==================== -->
-        <section class="slide" data-slide="14">
-            <div class="slide-content">
-                <h2 class="slide-heading">💻 Ejercicio 2: Vibe Coding con Claude Code</h2>
-                <div class="exercise-time-badge">⏱ 20 minutos</div>
-                <span class="level-badge level-2">NIVEL 2 - INTERMEDIO</span>
-                <p class="slide-text"><strong>Objetivo:</strong> Crear algo real con Claude Code <strong>sin saber programar</strong>. Esto se llama "vibe coding": le decís lo que querés y la IA lo hace.</p>
                 <div class="numbered-steps">
                     <div class="num-step">
                         <span class="num-step-number">01</span>
-                        <h4>Acceso web</h4>
-                        <p>Andá a <code>claude.ai/code</code></p>
+                        <h4>Instrucciones</h4>
+                        <p>Quién es, qué hace, en qué pasos, cómo entrega y qué no hace</p>
                     </div>
                     <div class="num-step">
                         <span class="num-step-number">02</span>
-                        <h4>Pedido claro</h4>
-                        <p>Describí qué querés en castellano</p>
+                        <h4>Archivos</h4>
+                        <p>Tu lista de precios, ejemplos, preguntas frecuentes</p>
                     </div>
                     <div class="num-step">
                         <span class="num-step-number">03</span>
-                        <h4>Mirá el proceso</h4>
-                        <p>El agente piensa, crea, prueba</p>
+                        <h4>Conectores</h4>
+                        <p>Las apps que puede usar: Drive, Gmail, Calendar</p>
                     </div>
                     <div class="num-step">
                         <span class="num-step-number">04</span>
-                        <h4>Iterá</h4>
-                        <p>Pedile cambios o mejoras</p>
+                        <h4>Cuándo trabaja</h4>
+                        <p>Cuando lo llamás, a una hora fija o cuando pasa algo</p>
                     </div>
                 </div>
-                <div class="practice-checklist">
-                    <div class="check-item">🎮 <strong>Opción A:</strong> "Hacéme un juego del ahorcado en HTML que pueda abrir en mi navegador"</div>
-                    <div class="check-item">📝 <strong>Opción B:</strong> "Creá una calculadora de propinas con diseño moderno y modo oscuro"</div>
-                    <div class="check-item">🎨 <strong>Opción C:</strong> "Armame un generador de paletas de colores aleatorias para diseño"</div>
-                    <div class="check-item">⏰ <strong>Opción D:</strong> "Creá un timer pomodoro (25 min trabajo, 5 min descanso) con notificaciones"</div>
-                </div>
                 <div class="highlight-box">
-                    <p>🎯 <strong>Lo mágico:</strong> Vas a ver al agente pensar en voz alta, escribir el código, probarlo, encontrar errores y corregirlos. <strong>Sin que toques nada.</strong></p>
+                    <p>💡 <strong>Pensalo así:</strong> es el manual que le darías a un empleado nuevo. Cuanto más claro el manual, mejor trabaja.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 16: EJERCICIO 3 ==================== -->
-        <section class="slide" data-slide="15">
+        <!-- ==================== SLIDE 5: VOCABULARIO ==================== -->
+        <section class="slide" data-slide="4">
             <div class="slide-content">
-                <h2 class="slide-heading">💻 Ejercicio 3: Agente de Investigación</h2>
-                <div class="exercise-time-badge">⏱ 15 minutos</div>
-                <span class="level-badge level-1">NIVEL 1 - INICIAL</span>
-                <p class="slide-text">Los agentes son <strong>excelentes investigadores</strong>: pueden buscar, leer múltiples fuentes y resumir. Vamos a aprovecharlo.</p>
-                <div class="code-block">
-<pre><code><strong>Prompt para usar en cualquier agente (Claude, ChatGPT, Gemini):</strong>
-
-"Actuá como mi agente de investigación.
-
-Tema: [TU TEMA, ej: las mejores universidades públicas
-de Argentina / qué auto eléctrico me conviene comprar /
-cómo funciona la economía circular]
-
-Tareas:
-1. Buscá información en al menos 5 fuentes diferentes
-2. Comparalas entre sí
-3. Identificá los puntos en común y las diferencias
-4. Hacéme un resumen en formato tabla
-5. Dame tu recomendación basada en evidencia
-6. Citá las fuentes al final"</code></pre>
+                <h2 class="slide-heading">🧠 Proyectos, Skills y Memoria</h2>
+                <p class="slide-text">Cada asistente le pone nombres distintos, pero hoy casi todos tienen estas <strong>4 herramientas</strong> para armar tu agente:</p>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h4>📁 Proyecto</h4>
+                        <p>Un espacio de trabajo con <strong>instrucciones, archivos y chats juntos</strong>. Ideal para un tema que dura: tu emprendimiento, una mudanza, un curso.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🎓 Skill (habilidad)</h4>
+                        <p>Una <strong>receta reutilizable</strong> para una tarea puntual. El asistente la usa cuando hace falta, o la llamás vos. Ideal para "armar un presupuesto" o "escribir un posteo".</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>💾 Memoria</h4>
+                        <p>Lo que el asistente recuerda de vos entre chats: tus gustos, tu trabajo, cómo te gusta que te hable (lo vimos en la clase 2).</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🔌 Conectores</h4>
+                        <p>El acceso a tus apps: mail, calendario, Drive (lo vimos en la clase 5).</p>
+                    </div>
                 </div>
-                <div class="step-cards" style="grid-template-columns: repeat(2, 1fr);">
+                <div class="highlight-box">
+                    <p>💡 <strong>El secreto:</strong> los que más aprovechan la IA son los que <strong>invierten media hora en configurarla bien</strong>. Después, el agente trabaja igual de bien durante meses.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 6: DÓNDE SE ARMA HOY ==================== -->
+        <section class="slide" data-slide="5">
+            <div class="slide-content">
+                <h2 class="slide-heading">🛠️ Dónde se Arma Hoy (Diciembre 2026)</h2>
+                <p class="slide-text">En los 3 asistentes más usados ya podés armar tu agente <strong>sin programar</strong>:</p>
+                <div class="tools-grid three">
+                    <div class="tool-card">
+                        <span class="tool-emoji">🟢</span>
+                        <h4>ChatGPT</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">Proyectos: todos los planes</span>
+                            <span class="tool-tag warning">GPTs: retirados</span>
+                        </div>
+                        <p>Creá un <strong>Proyecto</strong> con instrucciones, archivos (en el plan gratis, hasta 5) y apps conectadas. Los GPTs personalizados se retiraron en diciembre: los reemplazan los <strong>plugins y skills</strong>, que por ahora se crean en los planes de empresa.</p>
+                    </div>
+                    <div class="tool-card">
+                        <span class="tool-emoji">💎</span>
+                        <h4>Gemini</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">Skills</span>
+                            <span class="tool-tag">Planes Google AI</span>
+                        </div>
+                        <p>Los <strong>Gems se convirtieron en skills</strong> (desde noviembre, en cuentas personales; los tuyos se pasan solos). Le das nombre, instrucciones y archivos, y la llamás escribiendo <code>/</code> en cualquier chat.</p>
+                    </div>
+                    <div class="tool-card">
+                        <span class="tool-emoji">🟠</span>
+                        <h4>Claude</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">Proyectos: todos los planes</span>
+                            <span class="tool-tag pro">Skills</span>
+                        </div>
+                        <p><strong>Proyectos</strong> con instrucciones y archivos (gratis, hasta 5 proyectos) y <strong>skills</strong> para tareas puntuales. Podés pedirle a Claude que te ayude a escribir la skill.</p>
+                    </div>
+                </div>
+                <div class="warning-box">
+                    <p>⚠️ <strong>Los nombres cambian rápido:</strong> en pocas semanas desaparecieron los GPTs y los Gems. La receta no cambia: <strong>instrucciones + archivos + conectores</strong> sirve en cualquier asistente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 7: PASO 1 ELEGÍ LA TAREA ==================== -->
+        <section class="slide" data-slide="6">
+            <div class="slide-content">
+                <h2 class="slide-heading">🔎 Paso 1: Elegí una Tarea que Repetís</h2>
+                <p class="slide-text">No arranques por "un agente que haga todo". Arrancá por <strong>una tarea chica que hacés seguido</strong>. Algunas ideas:</p>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <span class="feature-icon">💬</span>
+                        <h4>Responder consultas</h4>
+                        <p>Precios, horarios y envíos, con borrador listo para mandar</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🧾</span>
+                        <h4>Armar presupuestos</h4>
+                        <p>Con tu lista de precios y siempre el mismo formato</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">📸</span>
+                        <h4>Posteos para redes</h4>
+                        <p>Con tu tono, tus hashtags y tus productos</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🍲</span>
+                        <h4>Menú de la semana</h4>
+                        <p>Con lo que hay en la heladera y la lista del súper</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">📝</span>
+                        <h4>Resumir reuniones</h4>
+                        <p>De un audio o unas notas a una lista de pendientes</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">📚</span>
+                        <h4>Estudiar</h4>
+                        <p>Preguntas de repaso a partir de tus apuntes</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>✅ <strong>Es buena candidata si:</strong> se repite seguido, sigue más o menos los mismos pasos y, si sale mal, lo notás y lo corregís vos. <strong>Si se lo podés explicar en una hoja a un empleado nuevo, se lo podés explicar a un agente.</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 8: PASO 2 INSTRUCCIONES ==================== -->
+        <section class="slide" data-slide="7">
+            <div class="slide-content">
+                <h2 class="slide-heading">📜 Paso 2: Las Instrucciones</h2>
+                <p class="slide-text">Las instrucciones son el corazón de tu agente. Tienen <strong>5 partes</strong>, como un buen prompt (clase 2), pero escrito para siempre:</p>
+                <div class="numbered-steps five">
+                    <div class="num-step">
+                        <span class="num-step-number">01</span>
+                        <h4>Rol</h4>
+                        <p>Quién es: "Sos el asistente de mi pastelería"</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">02</span>
+                        <h4>Objetivo</h4>
+                        <p>Qué resultado entrega: "un presupuesto listo para mandar"</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">03</span>
+                        <h4>Pasos</h4>
+                        <p>En qué orden trabaja: leer, buscar, preguntar, armar</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">04</span>
+                        <h4>Formato</h4>
+                        <p>Cómo lo entrega: largo, tono, tabla, mensaje de WhatsApp</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">05</span>
+                        <h4>Límites</h4>
+                        <p>Qué no hace nunca: inventar precios, mandar sin tu OK</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>🎯 <strong>Los límites son lo que más se olvida</strong> y lo que más problemas evita. Un buen límite: <em>"Si no encontrás el dato en mis archivos, no lo inventes: preguntame"</em>.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 9: PLANTILLA ==================== -->
+        <section class="slide" data-slide="8">
+            <div class="slide-content">
+                <h2 class="slide-heading">📋 Plantilla de Instrucciones</h2>
+                <p class="slide-text">Copiala, completá los <strong>[CORCHETES]</strong> y pegala en las instrucciones de tu proyecto o skill:</p>
+                <div class="code-block">
+<pre><code><strong>ROL:</strong> Sos [quién: ej. el asistente de atención de mi
+emprendimiento de tortas "Dulce Castelar"].
+
+<strong>OBJETIVO:</strong> Tu trabajo es [qué resultado: ej. responder
+consultas de clientes con precio, sabores y fechas disponibles].
+
+<strong>PASOS:</strong>
+1. Leé el pedido y detectá qué necesita la persona.
+2. Buscá la respuesta en los archivos que te di.
+3. Si falta un dato importante, preguntame antes de seguir.
+4. Armá la respuesta en el formato de abajo.
+
+<strong>FORMATO:</strong> [cómo lo querés: ej. mensaje de WhatsApp,
+máximo 5 líneas, tono cálido, de vos, con un emoji].
+
+<strong>LÍMITES:</strong>
+- No inventes precios, fechas ni datos que no estén en mis archivos.
+- No mandes nada: dejame siempre un borrador para revisar.
+- [Tu regla: ej. nunca prometas entregas en menos de 48 h].</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 10: EJEMPLO COMPLETO ==================== -->
+        <section class="slide" data-slide="9">
+            <div class="slide-content">
+                <h2 class="slide-heading">🧪 Ejemplo: Mi Asistente de Posteos</h2>
+                <div class="two-col">
+                    <div class="code-block small">
+<pre><code><strong>ROL:</strong> Sos el community manager de
+"Luz de Barrio", velas artesanales.
+
+<strong>OBJETIVO:</strong> Con la foto de un producto,
+escribí un posteo para Instagram.
+
+<strong>PASOS:</strong>
+1. Mirá la foto y buscá el producto
+   en mi lista de precios.
+2. Escribí 3 opciones de texto.
+3. Sumá 5 hashtags de mi lista.
+
+<strong>FORMATO:</strong> Máximo 4 líneas, cálido,
+cerrá con "Pedí por WhatsApp".
+
+<strong>LÍMITES:</strong> Nunca cambies precios.
+Sin palabras en inglés.</code></pre>
+                    </div>
+                    <div>
+                        <div class="info-card" style="margin-bottom: 12px;">
+                            <h4>📎 Archivos que le di</h4>
+                            <ul>
+                                <li>Lista de precios (planilla)</li>
+                                <li>5 posteos que funcionaron bien</li>
+                                <li>Lista de hashtags que uso</li>
+                            </ul>
+                        </div>
+                        <div class="info-card" style="margin-bottom: 12px;">
+                            <h4>🔌 Conector</h4>
+                            <ul>
+                                <li>Drive: la carpeta con las fotos de productos</li>
+                            </ul>
+                        </div>
+                        <div class="info-card">
+                            <h4>▶️ Cómo lo uso</h4>
+                            <ul>
+                                <li>Subo la foto y escribo "posteo"</li>
+                                <li>Elijo una de las 3 opciones y publico yo</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 11: PASO 3 ARCHIVOS Y PRUEBA ==================== -->
+        <section class="slide" data-slide="10">
+            <div class="slide-content">
+                <h2 class="slide-heading">📎 Paso 3: Archivos, Conectores y Prueba</h2>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h4>📎 Archivos de referencia</h4>
+                        <ul>
+                            <li>Tu lista de precios o de productos</li>
+                            <li>Preguntas frecuentes con sus respuestas</li>
+                            <li><strong>Ejemplos de cómo te sale bien</strong> (lo que más ayuda)</li>
+                            <li>Nada de contraseñas ni datos sensibles de otros</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>🔌 Conectores</h4>
+                        <ul>
+                            <li>Solo las apps que la tarea necesita</li>
+                            <li>Mejor que <strong>lea</strong> antes que que <strong>mande</strong></li>
+                            <li>Si un archivo cambia seguido, conectalo desde Drive en vez de subirlo</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="step-cards three">
                     <div class="step-card">
                         <span class="step-num">1</span>
-                        <p>Elegí un tema que te interese de verdad. Algo donde necesites tomar una decisión.</p>
+                        <p><strong>Probalo con 3 casos reales</strong>: uno fácil, uno raro y uno donde falte información.</p>
                     </div>
                     <div class="step-card">
                         <span class="step-num">2</span>
-                        <p>Pegá el prompt en tu agente preferido y <strong>observá cómo investiga solo</strong>.</p>
+                        <p>Si se equivoca, <strong>corregí las instrucciones</strong>, no solo el chat: así no repite el error.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">3</span>
+                        <p>Volvé a probar. A la tercera vuelta, <strong>ya trabaja como querés</strong>.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 17: EJERCICIO 4 PERSONALIZACIÓN ==================== -->
-        <section class="slide" data-slide="16">
+        <!-- ==================== SLIDE 12: EJERCICIO 1 ==================== -->
+        <section class="slide" data-slide="11">
             <div class="slide-content">
-                <h2 class="slide-heading">💻 Ejercicio 4: Personalizá tu Agente</h2>
+                <h2 class="slide-heading">💻 Ejercicio 1: Armá tu Agente</h2>
                 <div class="exercise-time-badge">⏱ 15 minutos</div>
-                <span class="level-badge level-2">NIVEL 2 - INTERMEDIO</span>
-                <p class="slide-text">Los agentes <strong>se vuelven mejores cuando los personalizás</strong>. Vamos a darle a tu IA un "manual de cómo trabajar con vos".</p>
-                <div class="code-block">
-<pre><code><strong>Pedile a Claude o ChatGPT que cree tu manual personal:</strong>
-
-"Quiero crear un documento de configuración personal
-para que cualquier agente de IA me conozca.
-
-Hacéme las preguntas necesarias para armar:
-- Cómo me llamo y a qué me dedico
-- Mis preferencias (cómo me gusta que me hablen,
-  formales/informales, idioma, longitud de respuestas)
-- Mis intereses principales y áreas en las que trabajo
-- Mis valores y lo que NO quiero que hagas
-- Herramientas que ya uso (Google Drive, Notion, etc.)
-- Mi zona horaria y horario habitual
-
-Después armá el documento en formato markdown
-para que pueda copiarlo y pegarlo en cualquier
-conversación nueva."</code></pre>
+                <p class="slide-text"><strong>Objetivo:</strong> salir de la clase con un agente que funcione para una tarea tuya. <strong>Este agente es tu proyecto final.</strong></p>
+                <div class="step-cards">
+                    <div class="step-card">
+                        <span class="step-num">1</span>
+                        <p>Elegí <strong>una tarea que repetís</strong> (ideas en el paso 1).</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">2</span>
+                        <p>Creá un <strong>proyecto</strong> (ChatGPT o Claude) o una <strong>skill</strong> (Gemini o Claude).</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">3</span>
+                        <p>Completá la <strong>plantilla</strong> y pegala en las instrucciones.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">4</span>
+                        <p>Subí <strong>1 a 3 archivos</strong> de referencia.</p>
+                    </div>
+                </div>
+                <div class="practice-checklist">
+                    <div class="check-item">🧪 <strong>Probalo con 3 casos reales</strong> y anotá en qué falló.</div>
+                    <div class="check-item">✏️ <strong>Corregí las instrucciones</strong> con lo que anotaste y volvé a probar.</div>
+                    <div class="check-item">🤝 <strong>Mostráselo al de al lado:</strong> que le pida algo sin que vos le expliques nada.</div>
                 </div>
                 <div class="highlight-box">
-                    <p>💡 <strong>Tip Pro:</strong> Guardá ese documento en notas. La próxima vez que abras una conversación nueva con cualquier IA, pegalo al inicio. La calidad de las respuestas <strong>mejora dramáticamente</strong>.</p>
+                    <p>💡 <strong>¿No se te ocurre la tarea?</strong> Pedile a tu asistente: <em>"Hacéme 5 preguntas sobre mi semana y proponeme 3 tareas que podría delegarle a un agente"</em>.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 18: MCP - EL ESTÁNDAR ==================== -->
-        <section class="slide" data-slide="17">
+        <!-- ==================== SLIDE 13: TIPS ==================== -->
+        <section class="slide" data-slide="12">
             <div class="slide-content">
-                <h2 class="slide-heading">🔌 MCP: El Estándar que Conecta Todo</h2>
-                <p class="slide-text">MCP (Model Context Protocol) es como el <strong>USB de la IA</strong>: un estándar que permite que cualquier agente se conecte a cualquier servicio (Gmail, Notion, GitHub, tu base de datos...) sin reinventar la rueda.</p>
-                <div class="metaphor-box">
-                    <div class="metaphor-item">
-                        <div class="metaphor-icon">🔌</div>
-                        <h3>El "USB" de la IA</h3>
-                        <p>Un solo conector para todos los agentes y todos los servicios.</p>
-                    </div>
-                    <div class="metaphor-plus">▸</div>
-                    <div class="metaphor-item">
-                        <div class="metaphor-icon">🛠️</div>
-                        <h3>Plug & Play</h3>
-                        <p>Conectás Notion una vez y cualquier agente que soporte MCP puede usarlo.</p>
-                    </div>
-                    <div class="metaphor-plus">▸</div>
-                    <div class="metaphor-item">
-                        <div class="metaphor-icon">🌐</div>
-                        <h3>Estándar abierto</h3>
-                        <p>Lo creó Anthropic pero todos lo adoptaron: OpenAI, Google, etc.</p>
-                    </div>
-                </div>
-                <div class="info-cards">
-                    <div class="info-card">
-                        <h4>¿Por qué te importa?</h4>
-                        <ul>
-                            <li>Tu agente puede leer tu Drive sin desarrollo</li>
-                            <li>Puede mandar mensajes en Slack con un click</li>
-                            <li>Puede actualizar tu base de datos de Notion</li>
-                            <li>Hay <strong>cientos de "MCPs"</strong> ya hechos para descargar</li>
-                        </ul>
-                    </div>
-                    <div class="info-card">
-                        <h4>Cómo se usa</h4>
-                        <ul>
-                            <li>Buscás un MCP en MCPMarket.com o similar</li>
-                            <li>Lo agregás a tu agente con un par de clicks</li>
-                            <li>Listo: el agente ya puede usar ese servicio</li>
-                            <li>Sin código, sin configuración compleja</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 19: SKILLS Y MEMORIA ==================== -->
-        <section class="slide" data-slide="18">
-            <div class="slide-content">
-                <h2 class="slide-heading">🧠 Skills, Memoria y Configuración</h2>
-                <p class="slide-text">Los agentes modernos tienen <strong>3 conceptos clave</strong> que los hacen mejorar con el uso:</p>
-                <div class="features-grid">
-                    <div class="feature-card">
-                        <span class="feature-icon">🎓</span>
-                        <h4>Skills</h4>
-                        <p>Habilidades específicas que el agente puede aprender. Como "expertise" puntual: editar fotos, traducir, programar en Python.</p>
-                    </div>
-                    <div class="feature-card">
-                        <span class="feature-icon">💾</span>
-                        <h4>Memoria</h4>
-                        <p>Lo que el agente recuerda de vos entre sesiones: preferencias, trabajos anteriores, contexto.</p>
-                    </div>
-                    <div class="feature-card">
-                        <span class="feature-icon">📜</span>
-                        <h4>Reglas (.md)</h4>
-                        <p>Archivos como <code>CLAUDE.md</code> o <code>SOUL.md</code> donde le explicás <strong>cómo trabajar con vos</strong>.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>💡 <strong>El secreto pro:</strong> Los que sacan más provecho de los agentes son los que <strong>invierten 30 minutos en configurarlos bien</strong>. Después de eso, el agente trabaja perfecto durante meses.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 20: CUÁL ELEGIR ==================== -->
-        <section class="slide" data-slide="19">
-            <div class="slide-content">
-                <h2 class="slide-heading">🤔 ¿Cuál Agente Elegir?</h2>
-                <p class="slide-text">Guía rápida según tu perfil. <strong>No hay un "mejor agente"</strong>, hay uno mejor para vos:</p>
-                <div class="options-grid">
-                    <div class="option-card">
-                        <span class="option-emoji">👶</span>
-                        <span class="option-label">Si recién empezás</span>
-                        <h4>Claude Cowork o ChatGPT</h4>
-                        <p class="option-sub">Sin instalación, sin terminal</p>
-                        <p>Empezá por el agente más amigable. Sin curva de aprendizaje técnica.</p>
-                    </div>
-                    <div class="option-card">
-                        <span class="option-emoji">📱</span>
-                        <span class="option-label">Si vivís en el celular</span>
-                        <h4>OpenClaw</h4>
-                        <p class="option-sub">Tu IA donde sea que estés</p>
-                        <p>Ideal si querés tu agente en WhatsApp, Telegram o Slack.</p>
-                    </div>
-                    <div class="option-card">
-                        <span class="option-emoji">💻</span>
-                        <span class="option-label">Si te gusta programar</span>
-                        <h4>Claude Code o Codex</h4>
-                        <p class="option-sub">Los más potentes técnicamente</p>
-                        <p>El mejor experiencia para tareas técnicas, código y automatización profunda.</p>
-                    </div>
-                    <div class="option-card">
-                        <span class="option-emoji">🔄</span>
-                        <span class="option-label">Si hacés tareas repetidas</span>
-                        <h4>Hermes Agent</h4>
-                        <p class="option-sub">Aprende de vos, mejora con el uso</p>
-                        <p>Si trabajás meses con el mismo proyecto, este se vuelve tu mejor aliado.</p>
-                    </div>
-                    <div class="option-card">
-                        <span class="option-emoji">💰</span>
-                        <span class="option-label">Si querés gratis</span>
-                        <h4>Gemini CLI</h4>
-                        <p class="option-sub">100% gratis con Google</p>
-                        <p>El más generoso en el plan free. Ideal para experimentar sin gastar.</p>
-                    </div>
-                    <div class="option-card">
-                        <span class="option-emoji">🔒</span>
-                        <span class="option-label">Si manejás datos sensibles</span>
-                        <h4>NanoClaw</h4>
-                        <p class="option-sub">Sin enviar datos a la nube</p>
-                        <p>Para profesionales con datos confidenciales (médicos, legales, etc.).</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 21: ÉTICA ==================== -->
-        <section class="slide" data-slide="20">
-            <div class="slide-content">
-                <h2 class="slide-heading">⚖️ Ética y Responsabilidad con Agentes</h2>
-                <p class="slide-text">Los agentes son <strong>más poderosos que los chatbots</strong>: pueden ejecutar acciones reales en el mundo. Eso requiere reglas claras:</p>
-                <div class="ethics-box">
-                    <h4>🚫 Las 5 Reglas de Oro</h4>
-                    <ul>
-                        <li><strong>Nunca des contraseñas reales</strong> a un agente sin verificar la herramienta. Usá apps de confianza y revisá los permisos.</li>
-                        <li><strong>Revisá lo que hace</strong> antes de aprobarlo. La mayoría de los agentes piden confirmación antes de acciones importantes (mandar mails, gastar plata, borrar archivos).</li>
-                        <li><strong>No le des acceso a tus cuentas bancarias</strong> a menos que sea una herramienta oficial y verificada del banco.</li>
-                        <li><strong>Sé transparente:</strong> si un mail lo escribió el agente, no inventes que lo hiciste vos. La gente cada vez detecta más estos casos.</li>
-                        <li><strong>Cuidado con los datos sensibles:</strong> los agentes pueden enviar información a servidores de terceros. Para datos privados, usá agentes locales (NanoClaw, modelos en tu computadora).</li>
-                    </ul>
-                </div>
-                <div class="highlight-box">
-                    <p>💡 <strong>Regla simple:</strong> Si no le darías esa tarea a un becario nuevo en su primer día, tampoco se la des a un agente sin supervisión.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 22: TIPS PRO ==================== -->
-        <section class="slide" data-slide="21">
-            <div class="slide-content">
-                <h2 class="slide-heading">⚡ Tips Pro para Trabajar con Agentes</h2>
-                <p class="slide-text">Lo que aprendiste con prompts de chatbots <strong>también aplica acá</strong>, pero con algunas diferencias clave:</p>
+                <h2 class="slide-heading">⚡ Tips para que tu Agente Funcione</h2>
+                <p class="slide-text">Lo que aprendiste de prompts <strong>sigue valiendo</strong>, con algunas reglas propias de los agentes:</p>
                 <div class="tips-grid">
                     <div class="tip-card">
                         <span class="tip-icon">🎯</span>
                         <h4>Objetivo claro</h4>
-                        <p>No le digas "ayudame con X". Decile <em>"el resultado final que quiero es Y"</em>.</p>
+                        <p>No "ayudame con X". Decile <em>"el resultado final que quiero es Y"</em>.</p>
                     </div>
                     <div class="tip-card">
                         <span class="tip-icon">📋</span>
                         <h4>Pasos en orden</h4>
-                        <p>Si la tarea es compleja, dale <em>"primero hacé A, después B, después C"</em>.</p>
+                        <p>Si la tarea es larga: <em>"primero A, después B, después C"</em>.</p>
                     </div>
                     <div class="tip-card">
                         <span class="tip-icon">🚦</span>
                         <h4>Puntos de control</h4>
-                        <p><em>"Pará y mostrame antes de mandar el mail"</em>. No le des autoridad total al toque.</p>
+                        <p><em>"Pará y mostrame antes de mandar el mail"</em>. No le des autoridad total de entrada.</p>
                     </div>
                     <div class="tip-card">
-                        <span class="tip-icon">🔄</span>
-                        <h4>Iterá rápido</h4>
-                        <p>El primer intento rara vez sale perfecto. Pedí ajustes: <em>"hacelo más corto"</em>.</p>
+                        <span class="tip-icon">📎</span>
+                        <h4>Mostrá ejemplos</h4>
+                        <p>Un ejemplo de cómo te sale bien vale más que diez adjetivos.</p>
                     </div>
                     <div class="tip-card">
-                        <span class="tip-icon">💾</span>
-                        <h4>Guardá los buenos</h4>
-                        <p>Cuando un prompt te dé un gran resultado, anotalo. Vas a reutilizarlo mil veces.</p>
+                        <span class="tip-icon">✏️</span>
+                        <h4>Arreglá la raíz</h4>
+                        <p>Si se equivoca, mejorá las instrucciones. Así no repite el error mañana.</p>
                     </div>
                     <div class="tip-card">
                         <span class="tip-icon">⏸️</span>
                         <h4>Sabé pararlo</h4>
-                        <p>Si va por mal camino, frenalo y reformulá. No esperes que termine si está perdido.</p>
+                        <p>Si va por mal camino, frenalo y reformulá. No esperes a que termine.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 23: EJERCICIOS EXTRA ==================== -->
+        <!-- ==================== SLIDE 14: QUÉ ES UNA AUTOMATIZACIÓN ==================== -->
+        <section class="slide" data-slide="13">
+            <div class="slide-content">
+                <h2 class="slide-heading">⚙️ Automatizaciones: Que Trabaje Sola</h2>
+                <p class="slide-text">Hasta ahora, el agente trabaja cuando vos le escribís. Una <strong>automatización</strong> arranca sola cuando pasa algo:</p>
+                <div class="metaphor-box">
+                    <div class="metaphor-item">
+                        <div class="metaphor-icon">⏰</div>
+                        <h3>Disparador</h3>
+                        <p>"Todos los lunes a las 8" · "Llega un mail con la palabra presupuesto" · "Alguien completa un formulario"</p>
+                    </div>
+                    <div class="metaphor-plus">▸</div>
+                    <div class="metaphor-item">
+                        <div class="metaphor-icon">⚙️</div>
+                        <h3>Pasos</h3>
+                        <p>Lee, resume, completa una planilla, arma un borrador</p>
+                    </div>
+                    <div class="metaphor-plus">▸</div>
+                    <div class="metaphor-item">
+                        <div class="metaphor-icon">📬</div>
+                        <h3>Resultado</h3>
+                        <p>Te llega un aviso, queda guardado o espera tu aprobación</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>💡 <strong>Automatización vs agente:</strong> la automatización sigue <strong>siempre el mismo camino</strong>; el agente <strong>decide</strong> qué hacer. Lo más útil es combinarlos: la automatización avisa y el agente piensa.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 15: TAREAS PROGRAMADAS ==================== -->
+        <section class="slide" data-slide="14">
+            <div class="slide-content">
+                <h2 class="slide-heading">📅 Lo Más Fácil: Tareas Programadas</h2>
+                <p class="slide-text">Tu asistente ya puede hacer algo <strong>todos los días a la misma hora</strong>, sin ninguna herramienta extra. Se lo pedís en castellano:</p>
+                <div class="tools-grid three">
+                    <div class="tool-card">
+                        <span class="tool-emoji">🟢</span>
+                        <h4>ChatGPT</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">También en el plan gratis</span>
+                        </div>
+                        <p>Pedíselo en el chat o andá a <strong>Programadas → Nueva tarea</strong>. En el plan gratis, como mucho una vez por día. En los pagos, además, tareas que arrancan cuando llega un mail.</p>
+                    </div>
+                    <div class="tool-card">
+                        <span class="tool-emoji">💎</span>
+                        <h4>Gemini</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag">Según el plan</span>
+                        </div>
+                        <p><strong>Acciones programadas:</strong> decile "todos los días a las 8…" y queda agendado. Las ves y pausás desde la configuración.</p>
+                    </div>
+                    <div class="tool-card">
+                        <span class="tool-emoji">🟠</span>
+                        <h4>Claude</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag">Planes pagos</span>
+                            <span class="tool-tag pro">Con la compu apagada</span>
+                        </div>
+                        <p>Contale qué y cada cuánto, o andá a <strong>Programadas → Nueva tarea</strong>. Corre en la nube aunque tu computadora esté apagada.</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>🎯 <strong>Ideas:</strong> resumen de noticias de tu rubro cada mañana · tus reuniones del día · los mails sin responder de la semana · un recordatorio de pagos el día 1.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 16: EJERCICIO 2 ==================== -->
+        <section class="slide" data-slide="15">
+            <div class="slide-content">
+                <h2 class="slide-heading">💻 Ejercicio 2: Tu Resumen Diario</h2>
+                <div class="exercise-time-badge">⏱ 5 minutos</div>
+                <p class="slide-text"><strong>Objetivo:</strong> dejar programada tu primera tarea. Mañana a la mañana, la IA ya trabaja para vos.</p>
+                <div class="code-block">
+<pre><code><strong>CUÁNDO:</strong> De lunes a viernes, a las 8:00.
+
+<strong>QUÉ:</strong> Armame un resumen de mi día con:
+- Las 5 noticias más importantes de [tu rubro o tema].
+- El pronóstico del tiempo en [tu ciudad].
+- [Si conectaste tu calendario] Mis reuniones de hoy.
+
+<strong>FORMATO:</strong> Corto, que se lea en 1 minuto desde el celular.
+Con el link de cada noticia.</code></pre>
+                </div>
+                <div class="step-cards three">
+                    <div class="step-card">
+                        <span class="step-num">1</span>
+                        <p>Completá los corchetes y pegalo en tu asistente.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">2</span>
+                        <p>Confirmá el horario que te propone y revisá que quedó en <strong>Programadas</strong>.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">3</span>
+                        <p>Mañana leelo y <strong>ajustalo</strong>: más corto, otros temas, otro horario.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 17: ZAPIER MAKE N8N ==================== -->
+        <section class="slide" data-slide="16">
+            <div class="slide-content">
+                <h2 class="slide-heading">🔗 Para Conectar Apps: Zapier, Make y n8n</h2>
+                <p class="slide-text">Cuando querés que <strong>varias apps trabajen juntas</strong> (un formulario, una planilla, tu mail, WhatsApp), entran estas herramientas. Funcionan como piezas de Lego: elegís un disparador y vas encadenando pasos.</p>
+                <div class="tools-grid three">
+                    <div class="tool-card featured">
+                        <span class="tool-emoji">⚡</span>
+                        <h4>Zapier</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">El más fácil</span>
+                            <span class="tool-tag">Miles de apps</span>
+                        </div>
+                        <p>Ideal para empezar. Además de automatizaciones, tiene <strong>agentes de IA</strong> que trabajan con tus apps aunque no estés.</p>
+                    </div>
+                    <div class="tool-card">
+                        <span class="tool-emoji">🟣</span>
+                        <h4>Make</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">Muy visual</span>
+                            <span class="tool-tag">Agentes de IA</span>
+                        </div>
+                        <p>Armás el recorrido en un <strong>lienzo con globitos y flechas</strong>. Sus agentes de IA están en todos los planes.</p>
+                    </div>
+                    <div class="tool-card">
+                        <span class="tool-emoji">🔧</span>
+                        <h4>n8n</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">Código abierto</span>
+                            <span class="tool-tag warning">Más técnico</span>
+                        </div>
+                        <p>El más potente. Se puede usar en la nube o <strong>instalar gratis</strong> en tu compu, y permite pedir tu aprobación antes de cada acción.</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>💡 <strong>No hace falta saber cómo se arma:</strong> describile la automatización a tu asistente y pedile que te guíe paso a paso en la herramienta. Las tres se pueden probar sin pagar, con límites.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 18: EJEMPLO EMPRENDIMIENTO ==================== -->
+        <section class="slide" data-slide="17">
+            <div class="slide-content">
+                <h2 class="slide-heading">🎂 Ejemplo Completo: Pedidos de Tortas</h2>
+                <p class="slide-text">"Dulce Castelar" recibe pedidos por un formulario. Antes, cada pedido eran 15 minutos de copiar y pegar. <strong>Ahora la automatización hace esto sola:</strong></p>
+                <div class="numbered-steps five">
+                    <div class="num-step">
+                        <span class="num-step-number">01</span>
+                        <span class="flow-step-label">DISPARADOR</span>
+                        <h4>Llega un pedido</h4>
+                        <p>Un cliente completa el formulario de Google</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">02</span>
+                        <span class="flow-step-label">IA</span>
+                        <h4>Lee y ordena</h4>
+                        <p>Saca sabor, tamaño, fecha y contacto, y calcula el precio con la lista</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">03</span>
+                        <span class="flow-step-label">PLANILLA</span>
+                        <h4>Lo anota</h4>
+                        <p>Agrega una fila en la planilla de pedidos</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">04</span>
+                        <span class="flow-step-label">CALENDARIO</span>
+                        <h4>Lo agenda</h4>
+                        <p>Crea el evento el día de la entrega</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">05</span>
+                        <span class="flow-step-label">BORRADOR</span>
+                        <h4>Prepara la respuesta</h4>
+                        <p>Arma el mensaje de confirmación para el cliente</p>
+                    </div>
+                </div>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h4>🚦 Punto de control</h4>
+                        <p>El mensaje al cliente <strong>no sale solo</strong>: le llega a la dueña para aprobar. Si la IA calculó mal un precio, lo ve antes de que llegue al cliente.</p>
+                    </div>
+                    <div class="info-card">
+                        <h4>🛠️ Cómo se arma</h4>
+                        <p>En Zapier o Make: disparador "nueva respuesta del formulario", un paso de IA con instrucciones y la lista de precios, y después planilla, calendario y Gmail. Primero, <strong>probalo con un pedido de mentira</strong>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 19: WEB CON UN AGENTE ==================== -->
+        <section class="slide" data-slide="18">
+            <div class="slide-content">
+                <h2 class="slide-heading">🌐 Una Página Web Hecha por un Agente</h2>
+                <p class="slide-text">Una página simple ya no necesita programador: <strong>la describís, el agente la arma y la publicás</strong> con un link para compartir.</p>
+                <div class="tools-grid">
+                    <div class="tool-card featured">
+                        <span class="tool-emoji">💜</span>
+                        <h4>Lovable</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">Publicar: gratis</span>
+                            <span class="tool-tag">Dominio propio: pago</span>
+                        </div>
+                        <p>Le describís la página y la arma. Con <strong>Publicar</strong> te da un link del tipo <code>tunombre.lovable.app</code>.</p>
+                    </div>
+                    <div class="tool-card featured">
+                        <span class="tool-emoji">⚡</span>
+                        <h4>Bolt</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">Plan gratis</span>
+                            <span class="tool-tag">Genera y publica</span>
+                        </div>
+                        <p>Parecido a Lovable: escribís lo que querés, ves la página en vivo, pedís cambios y la publicás.</p>
+                    </div>
+                    <div class="tool-card">
+                        <span class="tool-emoji">🟠</span>
+                        <h4>Claude</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">Desde el chat</span>
+                        </div>
+                        <p>Te arma la página como un <strong>artefacto</strong> al lado del chat, y con <strong>Publicar</strong> o <strong>Compartir</strong> te da un link público.</p>
+                    </div>
+                    <div class="tool-card">
+                        <span class="tool-emoji">💎</span>
+                        <h4>Gemini Canvas</h4>
+                        <div class="tool-tags">
+                            <span class="tool-tag pro">Desde el chat</span>
+                        </div>
+                        <p>Pedí la página en <strong>Canvas</strong> y compartila con <strong>Compartir</strong>. El link se abre dentro de Gemini.</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>💡 <strong>¿Necesitás tienda, dominio propio y mail con tu marca?</strong> Ahí conviene un constructor de sitios clásico (como Wix o Hostinger), que también traen IA para arrancar.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 20: ANATOMÍA PEDIDO WEB ==================== -->
+        <section class="slide" data-slide="19">
+            <div class="slide-content">
+                <h2 class="slide-heading">🔬 Anatomía de un Buen Pedido de Web</h2>
+                <p class="slide-text">Para que el agente arme una buena página, tu pedido necesita <strong>5 ingredientes</strong>:</p>
+                <div class="numbered-steps five">
+                    <div class="num-step">
+                        <span class="num-step-number">01</span>
+                        <h4>Propósito</h4>
+                        <p>Para qué es: landing, CV, invitación</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">02</span>
+                        <h4>Contenido</h4>
+                        <p>Tus textos, datos y fotos reales</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">03</span>
+                        <h4>Estilo</h4>
+                        <p>Colores y sensación: cálido, elegante, divertido</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">04</span>
+                        <h4>Acción</h4>
+                        <p>Qué tiene que hacer el que entra: escribirte, confirmar</p>
+                    </div>
+                    <div class="num-step">
+                        <span class="num-step-number">05</span>
+                        <h4>Detalles</h4>
+                        <p>Que se vea bien en el celular, idioma, qué no inventar</p>
+                    </div>
+                </div>
+                <div class="code-block small">
+<pre><code><strong>PROPÓSITO:</strong> Una página de una sola sección para mi emprendimiento
+de velas artesanales "Luz de Barrio".
+<strong>CONTENIDO:</strong> Quiénes somos (2 líneas), 6 productos con foto, nombre
+y precio, y cómo comprar (envíos en zona oeste). Te paso textos y fotos.
+<strong>ESTILO:</strong> Cálido y artesanal, colores crema y terracota.
+<strong>ACCIÓN:</strong> Un botón grande de "Pedí por WhatsApp".
+<strong>DETALLES:</strong> Que se vea perfecto en el celular. Usá mis textos tal
+cual; si falta algo, dejá [COMPLETAR] en vez de inventar.</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 21: EJERCICIO 3 ==================== -->
+        <section class="slide" data-slide="20">
+            <div class="slide-content">
+                <h2 class="slide-heading">💻 Ejercicio 3: Tu Página en 10 Minutos</h2>
+                <div class="exercise-time-badge">⏱ 10 minutos</div>
+                <p class="slide-text"><strong>Objetivo:</strong> publicar una página simple y compartir el link. Si querés, que sea la página de tu agente o de tu emprendimiento.</p>
+                <div class="step-cards">
+                    <div class="step-card">
+                        <span class="step-num">1</span>
+                        <p>Elegí una herramienta: <strong>Lovable, Bolt, Claude o Gemini Canvas</strong>.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">2</span>
+                        <p>Escribí tu pedido con los <strong>5 ingredientes</strong>.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">3</span>
+                        <p>Pedí <strong>3 cambios</strong>: <em>"botón más grande"</em>, <em>"colores más claros"</em>, <em>"sumá un mapa"</em>.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">4</span>
+                        <p><strong>Publicala</strong> y mandale el link a alguien del grupo para que la abra en el celular.</p>
+                    </div>
+                </div>
+                <div class="practice-checklist">
+                    <div class="check-item">🛍️ <strong>Opción A:</strong> landing de tu emprendimiento con botón de WhatsApp</div>
+                    <div class="check-item">👤 <strong>Opción B:</strong> tu CV online, con tus trabajos y cómo contactarte</div>
+                    <div class="check-item">🎉 <strong>Opción C:</strong> invitación a un cumpleaños con cuenta regresiva, mapa y "confirmá asistencia"</div>
+                </div>
+                <div class="warning-box">
+                    <p>⚠️ <strong>Lo que publicás lo ve cualquiera:</strong> no pongas tu DNI, la dirección de tu casa ni datos de otras personas. Para un CV, alcanza con un mail de contacto.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 22: PROYECTO FINAL ==================== -->
+        <section class="slide" data-slide="21">
+            <div class="slide-content">
+                <h2 class="slide-heading">🚀 Proyecto Final: Tu Agente</h2>
+                <div class="exercise-time-badge">⏱ 3 minutos por persona</div>
+                <p class="slide-text">Cada uno presenta <strong>el agente que armó en el Ejercicio 1</strong>, mejorado con lo que vimos después.</p>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h4>📌 Consigna</h4>
+                        <ul>
+                            <li>Un agente para <strong>una tarea que repetís de verdad</strong></li>
+                            <li>Instrucciones con las <strong>5 partes</strong>: rol, objetivo, pasos, formato y límites</li>
+                            <li>Al menos <strong>1 archivo de referencia</strong></li>
+                            <li>Probado con <strong>3 casos reales</strong></li>
+                            <li><strong>Suma (opcional):</strong> un conector, una tarea programada, una automatización o su página web</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>🏅 Criterios</h4>
+                        <ul class="criteria-list">
+                            <li>Resuelve una tarea real tuya</li>
+                            <li>Cualquiera entiende qué hace leyendo sus instrucciones</li>
+                            <li>Tiene límites y puntos de control</li>
+                            <li>Lo probaste y lo corregiste</li>
+                            <li>Lo vas a seguir usando la semana que viene</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 23: FORMATO PRESENTACIÓN ==================== -->
         <section class="slide" data-slide="22">
             <div class="slide-content">
-                <h2 class="slide-heading">🏋️ Ejercicios Extra para Casa</h2>
-                <p class="slide-text">Para los que quieren seguir profundizando, acá van 4 desafíos extra:</p>
-                <div class="exercises-list">
-                    <div class="exercise-card">
-                        <span class="exercise-num">🤖</span>
-                        <div>
-                            <h4>Configurá tu Asistente Personal</h4>
-                            <p>Creá un documento de configuración usando el ejercicio 4 y probalo en 3 agentes distintos. Compará los resultados.</p>
-                        </div>
-                        <span class="difficulty easy">Fácil</span>
+                <h2 class="slide-heading">🎤 Cómo Presentarlo en 3 Minutos</h2>
+                <p class="slide-text">Misma estructura para todos, así nadie se pasa de tiempo y todos aprendemos de todos:</p>
+                <div class="timeline four">
+                    <div class="timeline-item">
+                        <span class="timeline-time">30 s</span>
+                        <span class="timeline-label"><strong>La tarea:</strong> qué repetías y cuánto tiempo te llevaba</span>
                     </div>
-                    <div class="exercise-card">
-                        <span class="exercise-num">📲</span>
-                        <div>
-                            <h4>Instalá OpenClaw</h4>
-                            <p>Seguí el tutorial oficial y poné OpenClaw en tu Telegram. Probá pedirle 5 cosas distintas durante una semana.</p>
-                        </div>
-                        <span class="difficulty hard">Avanzado</span>
+                    <div class="timeline-item">
+                        <span class="timeline-time">30 s</span>
+                        <span class="timeline-label"><strong>Cómo lo armaste:</strong> dónde, qué instrucciones y qué archivos</span>
                     </div>
-                    <div class="exercise-card">
-                        <span class="exercise-num">🌐</span>
-                        <div>
-                            <h4>Web con Claude Code</h4>
-                            <p>Pedile a Claude Code que te haga una página web personal. Iterá hasta que te guste y publicala (te ayuda con eso también).</p>
-                        </div>
-                        <span class="difficulty medium">Medio</span>
+                    <div class="timeline-item active-timeline">
+                        <span class="timeline-time">1:30</span>
+                        <span class="timeline-label"><strong>Demo en vivo:</strong> un caso real, en pantalla</span>
                     </div>
-                    <div class="exercise-card">
-                        <span class="exercise-num">🔌</span>
-                        <div>
-                            <h4>Probá un MCP</h4>
-                            <p>Buscá un MCP que te conecte tu Notion o tu Drive a Claude. Configuralo y pedile al agente que organice algo por vos.</p>
-                        </div>
-                        <span class="difficulty medium">Medio</span>
+                    <div class="timeline-item">
+                        <span class="timeline-time">30 s</span>
+                        <span class="timeline-label"><strong>Qué aprendiste</strong> y qué le mejorarías</span>
+                    </div>
+                </div>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <span class="tip-icon">🧪</span>
+                        <h4>Caso listo</h4>
+                        <p>Tené el pedido de prueba copiado antes de pasar.</p>
+                    </div>
+                    <div class="tip-card">
+                        <span class="tip-icon">🤷</span>
+                        <h4>Si falla, contalo</h4>
+                        <p>Un error en vivo también enseña: explicá qué corregirías.</p>
+                    </div>
+                    <div class="tip-card">
+                        <span class="tip-icon">💬</span>
+                        <h4>Una idea del grupo</h4>
+                        <p>Después de cada uno, el grupo le regala una idea para mejorarlo.</p>
                     </div>
                 </div>
             </div>
@@ -894,37 +893,37 @@ conversación nueva."</code></pre>
         <section class="slide" data-slide="23">
             <div class="slide-content">
                 <h2 class="slide-heading">🔮 ¿Qué Viene en el Futuro?</h2>
-                <p class="slide-text">Los agentes están evolucionando rapidísimo. Lo que viene en los próximos años va a cambiar todo otra vez:</p>
+                <p class="slide-text">Los agentes cambian rapidísimo. Algunas de estas cosas ya empezaron y otras llegan en los próximos años:</p>
                 <div class="features-grid">
                     <div class="feature-card">
                         <span class="feature-icon">👥</span>
                         <h4>Equipos de agentes</h4>
-                        <p>No un agente, sino <strong>10 agentes especializados</strong> trabajando juntos en tu proyecto.</p>
+                        <p>No uno, sino <strong>varios agentes especializados</strong> trabajando juntos en tu proyecto.</p>
                     </div>
                     <div class="feature-card">
-                        <span class="feature-icon">🌍</span>
+                        <span class="feature-icon">🌙</span>
                         <h4>Agentes 24/7</h4>
-                        <p>Trabajando mientras dormís. Te despertás con resultados ya hechos.</p>
+                        <p>Trabajan mientras dormís. Ya empezó: las tareas programadas corren con la compu apagada.</p>
                     </div>
                     <div class="feature-card">
-                        <span class="feature-icon">🤝</span>
-                        <h4>Marketplaces</h4>
-                        <p>Tiendas donde comprás agentes especializados (como apps en App Store).</p>
+                        <span class="feature-icon">🛒</span>
+                        <h4>Tiendas de skills</h4>
+                        <p>Instalás habilidades armadas por otros, como apps en el celular.</p>
                     </div>
                     <div class="feature-card">
                         <span class="feature-icon">🧬</span>
                         <h4>Personalización total</h4>
-                        <p>Tu agente <strong>solo tuyo</strong>, entrenado en años de tu trabajo.</p>
+                        <p>Un agente <strong>solo tuyo</strong>, que aprende de años de tu trabajo.</p>
                     </div>
                     <div class="feature-card">
                         <span class="feature-icon">🏛️</span>
                         <h4>Regulación</h4>
-                        <p>Leyes nuevas sobre qué pueden y no pueden hacer los agentes en tu nombre.</p>
+                        <p>Leyes nuevas sobre qué pueden y qué no pueden hacer los agentes en tu nombre.</p>
                     </div>
                     <div class="feature-card">
                         <span class="feature-icon">🌐</span>
                         <h4>Internet de agentes</h4>
-                        <p>Agentes hablando con otros agentes para resolver tareas conjuntas.</p>
+                        <p>Tu agente hablando con el agente del negocio para reservar, comprar o reclamar.</p>
                     </div>
                 </div>
             </div>
@@ -934,117 +933,78 @@ conversación nueva."</code></pre>
         <section class="slide" data-slide="24">
             <div class="slide-content">
                 <h2 class="slide-heading">🎓 Repaso: Tu Camino en el Curso</h2>
-                <p class="slide-text">Mirá todo lo que aprendiste en estas 6 clases. <strong>De cero a operador de agentes</strong>:</p>
-                <div class="numbered-steps" style="grid-template-columns: repeat(3, 1fr);">
+                <p class="slide-text">Mirá todo lo que recorriste en estas 6 clases. <strong>De preguntarle cosas a la IA a armar tu propio agente</strong>:</p>
+                <div class="numbered-steps three">
                     <div class="num-step">
                         <span class="num-step-number">01</span>
-                        <h4>¿Qué es la IA?</h4>
-                        <p>Fundamentos, historia, ética y futuro</p>
+                        <h4>La IA hoy</h4>
+                        <p>Qué es, cuál usar, gratis vs pago, privacidad y ética</p>
                     </div>
                     <div class="num-step">
                         <span class="num-step-number">02</span>
-                        <h4>Prompts</h4>
-                        <p>Creatividad aumentada y A.I.D.A.</p>
+                        <h4>Hablar bien con la IA</h4>
+                        <p>Prompts, contexto, A.I.D.A., presentaciones y planillas</p>
                     </div>
                     <div class="num-step">
                         <span class="num-step-number">03</span>
-                        <h4>Diseño Visual</h4>
-                        <p>Imágenes, logos y avatares con IA</p>
+                        <h4>Diseño visual</h4>
+                        <p>Imágenes, logos, tus fotos, personajes y 3D</p>
                     </div>
                     <div class="num-step">
                         <span class="num-step-number">04</span>
-                        <h4>Videos y Voz</h4>
-                        <p>ElevenLabs, Veo3, Hedra y más</p>
+                        <h4>Videos y voz</h4>
+                        <p>Voces, videos desde fotos, avatares y deepfakes</p>
                     </div>
                     <div class="num-step">
                         <span class="num-step-number">05</span>
-                        <h4>Datos y Web</h4>
-                        <p>Análisis y páginas sin código</p>
+                        <h4>Agentes I</h4>
+                        <p>Agentes que navegan, conectores y permisos</p>
                     </div>
                     <div class="num-step">
                         <span class="num-step-number">06</span>
-                        <h4>Agentes</h4>
-                        <p>Empleados digitales que trabajan por vos</p>
+                        <h4>Agentes II</h4>
+                        <p>Tu agente, automatizaciones y tu web</p>
                     </div>
                 </div>
                 <div class="highlight-box">
-                    <p>🎯 <strong>Lo más importante:</strong> No se trata de saber todas las herramientas. Se trata de <strong>saber cómo pensar</strong> con IA: definir objetivos, pedir bien, iterar y combinar herramientas.</p>
+                    <p>🎯 <strong>Lo más importante:</strong> no se trata de saber todas las herramientas, sino de <strong>saber pensar con IA</strong>: definir el objetivo, pedir bien, revisar, iterar y combinar herramientas.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 26: PROYECTO FINAL ==================== -->
+        <!-- ==================== SLIDE 26: PRÓXIMOS PASOS ==================== -->
         <section class="slide" data-slide="25">
             <div class="slide-content">
-                <h2 class="slide-heading">🚀 Tu Proyecto Final</h2>
-                <p class="slide-text">El último desafío del curso: <strong>creá un proyecto personal completo</strong> usando todo lo aprendido. Acá van 4 ideas:</p>
-                <div class="options-grid">
-                    <div class="option-card">
-                        <span class="option-emoji">🎬</span>
-                        <span class="option-label">Proyecto A</span>
-                        <h4>Mini-Documental</h4>
-                        <p class="option-sub">Sobre un tema que te apasione</p>
-                        <p>Guion (clase 2) + imágenes (clase 3) + voz y video (clase 4) + página web para mostrarlo (clase 5) + agente que te ayude a investigar (clase 6).</p>
-                    </div>
-                    <div class="option-card">
-                        <span class="option-emoji">🎨</span>
-                        <span class="option-label">Proyecto B</span>
-                        <h4>Tu Marca Personal</h4>
-                        <p class="option-sub">Identidad visual completa</p>
-                        <p>Logo + paleta de colores + avatar + voz para presentarte + página web personal + agente que te ayude con tus redes.</p>
-                    </div>
-                    <div class="option-card">
-                        <span class="option-emoji">📚</span>
-                        <span class="option-label">Proyecto C</span>
-                        <h4>Sitio Educativo</h4>
-                        <p class="option-sub">Enseñá algo que sabés</p>
-                        <p>Tema + guiones + ilustraciones + videos explicativos + página con todo + agente que responda dudas a los estudiantes.</p>
-                    </div>
-                    <div class="option-card">
-                        <span class="option-emoji">🤖</span>
-                        <span class="option-label">Proyecto D</span>
-                        <h4>Sistema Personal</h4>
-                        <p class="option-sub">IA que maneje tu vida</p>
-                        <p>Configurá Claude Cowork + OpenClaw para que te organicen mails, calendarios, tareas, recordatorios y resúmenes diarios.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 27: TAREA Y CIERRE PARTE 1 ==================== -->
-        <section class="slide" data-slide="26">
-            <div class="slide-content">
-                <h2 class="slide-heading">📝 Desafío Final del Curso</h2>
+                <h2 class="slide-heading">📝 Desafío Final: Tus Próximos Pasos</h2>
                 <div class="homework-card">
-                    <h3>Tu Proyecto Personal con IA</h3>
-                    <p>Después de este curso, <strong>el siguiente paso es practicar</strong>. Estos son los desafíos:</p>
+                    <h3>Que la IA trabaje para vos de verdad</h3>
+                    <p>El curso termina hoy; la práctica empieza ahora:</p>
                     <ul>
-                        <li><strong>Esta semana:</strong> Probá al menos 2 agentes distintos del nivel 1</li>
-                        <li><strong>Este mes:</strong> Configurá tu manual personal y guardalo para usarlo siempre</li>
-                        <li><strong>Este trimestre:</strong> Elegí uno de los 4 proyectos y hacelo de principio a fin</li>
-                        <li><strong>Para el largo plazo:</strong> Mantenete actualizado siguiendo las novedades del ecosistema</li>
-                        <li><strong>Compartí:</strong> Mostrá tu proyecto a otros, enseñá lo que aprendiste, sumate a comunidades</li>
-                        <li><strong>Recordá:</strong> La IA cambia rápido. Lo que aprendiste hoy es la <strong>forma de pensar</strong>, no las herramientas puntuales.</li>
+                        <li><strong>Esta semana:</strong> usá tu agente al menos 5 veces en tareas reales y corregí sus instrucciones cada vez que falle.</li>
+                        <li><strong>Este mes:</strong> sumale una tarea programada o una automatización simple.</li>
+                        <li><strong>Después:</strong> armá un segundo agente para otra tarea que repetís.</li>
+                        <li><strong>Mantenete al día:</strong> seguí las noticias de IA de cada semana en <strong>@bytec.academy</strong>.</li>
+                        <li><strong>Compartí:</strong> enseñale a alguien de tu familia o tu trabajo lo que aprendiste.</li>
                     </ul>
                 </div>
                 <div class="highlight-box">
-                    <p>💡 <strong>Verdad incómoda:</strong> En 6 meses, varias de las herramientas que vimos van a ser distintas. Pero la <strong>mentalidad de "trabajo con IA"</strong> que ganaste te va a servir para siempre.</p>
+                    <p>💡 <strong>Verdad incómoda:</strong> mientras preparábamos este curso, los GPTs y los Gems desaparecieron. Las herramientas cambian; <strong>la forma de pensar que aprendiste te sirve para siempre</strong>.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 28: CIERRE FINAL ==================== -->
-        <section class="slide" data-slide="27">
+        <!-- ==================== SLIDE 27: CIERRE FINAL ==================== -->
+        <section class="slide" data-slide="26">
             <div class="slide-content slide-title-content">
                 <div class="pixel-badge">CURSO COMPLETADO</div>
-                <h1 class="title-main" style="font-size: 32px;">¡Felicitaciones!<br><span class="title-accent">Sos parte de la primera generación que entiende la IA</span></h1>
-                <p class="title-sub" style="margin-top: 30px;">6 clases · 90 minutos cada una · Cientos de ejercicios</p>
+                <h1 class="title-main" style="font-size: 32px;">¡Felicitaciones!<br><span class="title-accent">Ya sabés poner la IA a trabajar para vos</span></h1>
+                <p class="title-sub" style="margin-top: 30px;">6 clases · 90 minutos cada una · Un agente propio</p>
                 <div class="closing-message">
-                    <p>De observar la IA → a usarla → a colaborar con ella.<br>Ahora tenés las herramientas para que la IA <strong>trabaje por vos</strong>.</p>
+                    <p>De preguntarle a la IA → a usarla todos los días → a armar la tuya.<br>Ahora tenés las herramientas para que la IA <strong>trabaje por vos</strong>.</p>
                 </div>
                 <div class="title-meta">
                     <span class="meta-item">🎓 Curso completo</span>
-                    <span class="meta-item">🚀 Próximo nivel: Práctica</span>
+                    <span class="meta-item">🤖 Tu agente funcionando</span>
                     <span class="meta-item">💜 Gracias por venir</span>
                 </div>
                 <div class="title-logo">BYTEC<span class="blink">_</span></div>

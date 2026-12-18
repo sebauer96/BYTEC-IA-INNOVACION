@@ -1,5 +1,5 @@
 /* ================================================
-   BYTEC — Clase 2: Creatividad Aumentada Styles
+   BYTEC — Clase 2: Hablar bien con la IA y ponerla a trabajar
    Theme: Space + Pixel · Colors: #f75001, #04589d
    ================================================ */
 
@@ -613,104 +613,6 @@ code {
     border-color: var(--orange);
 }
 
-/* ==================== PERSONALITY GRID ==================== */
-
-.personality-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 14px;
-    margin: 20px 0;
-}
-
-.personality-card {
-    background: var(--dark-card);
-    border: 1px solid var(--dark-border);
-    border-radius: 8px;
-    padding: 20px;
-    text-align: center;
-    transition: all 0.3s;
-}
-
-.personality-card:hover {
-    border-color: var(--orange);
-    transform: translateY(-3px);
-}
-
-.personality-emoji {
-    font-size: 36px;
-    display: block;
-    margin-bottom: 10px;
-}
-
-.personality-card h4 {
-    font-family: 'Orbitron', sans-serif;
-    font-size: 13px;
-    color: var(--orange);
-    margin-bottom: 8px;
-}
-
-.personality-card p {
-    font-size: 12px;
-    line-height: 1.5;
-    color: var(--muted-text);
-}
-
-/* ==================== TEMPERATURE SCALE ==================== */
-
-.temperature-scale {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
-    margin: 20px 0;
-}
-
-.temp-item {
-    border-radius: 8px;
-    padding: 20px;
-    text-align: center;
-    border: 2px solid;
-}
-
-.temp-low {
-    background: rgba(4, 88, 157, 0.15);
-    border-color: var(--blue);
-}
-
-.temp-mid {
-    background: rgba(255, 171, 0, 0.1);
-    border-color: var(--warning);
-}
-
-.temp-high {
-    background: rgba(247, 80, 1, 0.1);
-    border-color: var(--orange);
-}
-
-.temp-value {
-    display: block;
-    font-family: 'Orbitron', sans-serif;
-    font-size: 20px;
-    font-weight: 900;
-    margin-bottom: 6px;
-}
-
-.temp-low .temp-value { color: var(--blue); }
-.temp-mid .temp-value { color: var(--warning); }
-.temp-high .temp-value { color: var(--orange); }
-
-.temp-label {
-    display: block;
-    font-size: 11px;
-    color: var(--muted-text);
-    margin-bottom: 10px;
-    letter-spacing: 1px;
-}
-
-.temp-item p {
-    font-size: 12px;
-    line-height: 1.5;
-}
-
 /* ==================== AIDA GRID ==================== */
 
 .aida-grid {
@@ -939,6 +841,430 @@ code {
     margin: 16px 0 30px;
 }
 
+/* ==================== EXERCISE TIME BADGE ==================== */
+
+.exercise-time-badge {
+    display: inline-block;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 10px;
+    background: rgba(247, 80, 1, 0.15);
+    color: var(--orange);
+    padding: 6px 14px;
+    border: 1px solid var(--orange);
+    border-radius: 4px;
+    margin-bottom: 16px;
+    animation: pulse-badge 2s ease-in-out infinite;
+}
+
+@keyframes pulse-badge {
+    0%, 100% { box-shadow: 0 0 8px rgba(247, 80, 1, 0.2); }
+    50% { box-shadow: 0 0 16px rgba(247, 80, 1, 0.5); }
+}
+
+/* ==================== FEATURE CARDS ==================== */
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin: 20px 0;
+}
+
+.feature-card {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: 8px;
+    padding: 18px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.feature-card:hover {
+    border-color: var(--orange);
+    transform: translateY(-3px);
+}
+
+.feature-icon {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.feature-card h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    color: white;
+    margin-bottom: 6px;
+}
+
+.feature-card p {
+    font-size: 12px;
+    color: var(--muted-text);
+    line-height: 1.5;
+}
+
+/* ==================== TIPS GRID ==================== */
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.tip-card {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: 8px;
+    padding: 16px;
+    transition: all 0.3s;
+}
+
+.tip-card:hover {
+    border-color: var(--orange);
+    transform: translateY(-2px);
+}
+
+.tip-icon {
+    font-size: 24px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.tip-card h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    color: white;
+    margin-bottom: 6px;
+}
+
+.tip-card p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--muted-text);
+}
+
+.tip-card p em {
+    color: var(--light-text);
+}
+
+/* ==================== TOOLS GRID ==================== */
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 16px;
+}
+
+.tool-card {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: 8px;
+    padding: 18px;
+    transition: all 0.3s;
+}
+
+.tool-card:hover {
+    border-color: var(--blue);
+    transform: translateY(-2px);
+}
+
+.tool-card.featured {
+    border-color: var(--orange);
+    background: linear-gradient(135deg, var(--dark-card), rgba(247, 80, 1, 0.04));
+}
+
+.tool-head {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.tool-emoji {
+    font-size: 26px;
+}
+
+.tool-card h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    color: white;
+}
+
+.tool-card p {
+    font-size: 12px;
+    line-height: 1.5;
+    color: var(--muted-text);
+}
+
+.tool-tags {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.tool-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 9px;
+    padding: 3px 8px;
+    border-radius: 3px;
+    letter-spacing: 0.5px;
+    background: rgba(4, 88, 157, 0.15);
+    color: #4ea3e6;
+    border: 1px solid rgba(4, 88, 157, 0.5);
+}
+
+.tool-tag.pro {
+    background: rgba(0, 230, 118, 0.1);
+    color: var(--success);
+    border-color: rgba(0, 230, 118, 0.3);
+}
+
+/* ==================== NUMBERED STEPS ==================== */
+
+.numbered-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.num-step {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-top: 3px solid var(--blue);
+    border-radius: 6px;
+    padding: 16px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+.num-step:hover {
+    border-top-color: var(--orange);
+    transform: translateY(-2px);
+}
+
+.num-step-number {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 20px;
+    color: var(--blue);
+    display: block;
+    margin-bottom: 8px;
+}
+
+.num-step h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    color: white;
+    margin-bottom: 6px;
+}
+
+.num-step p {
+    font-size: 12px;
+    color: var(--muted-text);
+    line-height: 1.45;
+}
+
+/* ==================== DATA TABLE ==================== */
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+    font-size: 12px;
+}
+
+.data-table th {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    color: var(--orange);
+    background: var(--dark-surface);
+    padding: 8px 10px;
+    text-align: left;
+    border-bottom: 2px solid var(--orange);
+}
+
+.data-table td {
+    padding: 7px 10px;
+    border-bottom: 1px solid var(--dark-border);
+    color: var(--light-text);
+}
+
+.data-table td.num,
+.data-table th.num {
+    text-align: right;
+}
+
+.data-table tr:hover td {
+    background: rgba(247, 80, 1, 0.05);
+}
+
+.data-table .highlight-cell {
+    color: var(--orange);
+    font-weight: bold;
+}
+
+/* ==================== MINI BAR CHART ==================== */
+
+.chart-demo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: stretch;
+    margin: 16px 0;
+}
+
+.chart-panel {
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.chart-panel-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 11px;
+    color: var(--muted-text);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.bar-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.bar-row {
+    display: grid;
+    grid-template-columns: 110px 1fr 54px;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.bar-track {
+    background: var(--dark-surface);
+    height: 16px;
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.bar-fill {
+    display: block;
+    height: 100%;
+    background: var(--blue);
+}
+
+.bar-fill.top {
+    background: var(--orange);
+}
+
+.bar-value {
+    text-align: right;
+    color: var(--muted-text);
+    font-size: 11px;
+}
+
+/* ==================== WARNING BOX ==================== */
+
+.warning-box {
+    background: rgba(255, 171, 0, 0.08);
+    border: 1px solid var(--warning);
+    border-radius: 6px;
+    padding: 14px 20px;
+    margin-top: 16px;
+}
+
+.warning-box p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* ==================== PART DIVIDER ==================== */
+
+.part-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.part-card {
+    background: var(--dark-card);
+    border: 2px solid var(--dark-border);
+    border-radius: 8px;
+    padding: 22px;
+    transition: all 0.3s;
+}
+
+.part-card:hover {
+    border-color: var(--orange);
+    transform: translateY(-3px);
+}
+
+.part-card .feature-icon {
+    font-size: 36px;
+}
+
+.part-card h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    color: var(--orange);
+    margin-bottom: 8px;
+}
+
+.part-card p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.part-card .part-time {
+    display: block;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 9px;
+    color: var(--muted-text);
+    margin-top: 12px;
+}
+
+/* ==================== NEXT CLASS ==================== */
+
+.next-class {
+    max-width: 700px;
+    margin: 20px auto 0;
+    background: rgba(4, 88, 157, 0.15);
+    border: 1px solid var(--blue);
+    border-radius: 8px;
+    padding: 18px 22px;
+    text-align: left;
+}
+
+.next-class-label {
+    display: block;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 9px;
+    color: var(--muted-text);
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.next-class h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 6px;
+}
+
+.next-class p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--light-text);
+}
+
 /* ==================== KEYBOARD HINT ==================== */
 
 .keyboard-hint {
@@ -1098,9 +1424,11 @@ kbd {
     .comparison-box { flex-direction: column; }
     .comparison-arrow { transform: rotate(90deg); }
 
-    .info-cards, .two-col, .temperature-scale { grid-template-columns: 1fr; }
-    .step-cards { grid-template-columns: 1fr 1fr; }
-    .personality-grid { grid-template-columns: 1fr 1fr; }
+    .info-cards, .two-col, .tools-grid, .chart-demo, .part-cards { grid-template-columns: 1fr; }
+    .step-cards, .features-grid, .tips-grid, .numbered-steps { grid-template-columns: 1fr 1fr; }
+    .data-table { font-size: 11px; }
+    .data-table th, .data-table td { padding: 6px 8px; }
+    .bar-row { grid-template-columns: 90px 1fr 48px; }
 
     .metaphor-box { flex-direction: column; }
     .metaphor-plus, .metaphor-equals { transform: rotate(90deg); }
@@ -1117,8 +1445,7 @@ kbd {
 @media (max-width: 480px) {
     .title-main { font-size: 20px; }
     .title-accent { font-size: 14px; }
-    .step-cards { grid-template-columns: 1fr; }
-    .personality-grid { grid-template-columns: 1fr; }
+    .step-cards, .features-grid, .tips-grid, .numbered-steps { grid-template-columns: 1fr; }
     .timeline { grid-template-columns: 1fr; }
 
     .slide-heading { font-size: 18px; }

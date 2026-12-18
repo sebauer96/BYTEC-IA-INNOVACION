@@ -1,5 +1,5 @@
 /* ================================================
-   BYTEC — Clase 1: ¿Qué es la IA? Styles
+   BYTEC — Clase 1: La IA hoy · Qué es y cuál usar · Styles
    Theme: Space + Pixel · Colors: #f75001, #04589d
    ================================================ */
 
@@ -954,6 +954,204 @@ kbd {
     transform: scale(1.05);
 }
 
+/* ==================== CODE BLOCKS ==================== */
+
+.code-block {
+    background: var(--code-bg);
+    border: 1px solid var(--dark-border);
+    border-left: 4px solid var(--orange);
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin: 14px 0;
+    overflow-x: auto;
+}
+
+.code-block pre { margin: 0; }
+
+.code-block code {
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #c8d6e5;
+    white-space: pre-wrap;
+}
+
+.code-block code strong { color: var(--orange); font-weight: bold; }
+
+/* ==================== EXERCISE TIME BADGE ==================== */
+
+.exercise-time-badge {
+    display: inline-block;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 10px;
+    background: rgba(247, 80, 1, 0.15);
+    color: var(--orange);
+    padding: 6px 14px;
+    border: 1px solid var(--orange);
+    border-radius: 4px;
+    margin-bottom: 14px;
+    animation: pulse-badge 2s ease-in-out infinite;
+}
+
+@keyframes pulse-badge {
+    0%, 100% { box-shadow: 0 0 8px rgba(247, 80, 1, 0.2); }
+    50% { box-shadow: 0 0 16px rgba(247, 80, 1, 0.5); }
+}
+
+/* ==================== GRID MODIFIERS ==================== */
+
+.step-cards.cols-3,
+.tools-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+
+.step-card h4 {
+    color: var(--orange);
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.table-row.cols-4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+.table-row.cols-2 { grid-template-columns: 1fr 1.6fr; }
+.table-row.cols-3b { grid-template-columns: 0.8fr 1.4fr 1.4fr; }
+
+.table-row strong { color: white; }
+.table-row .span-2 { grid-column: span 2; }
+
+.compare-table.compact .table-row { padding: 10px 18px; font-size: 12px; }
+
+/* ==================== NEXT-WORD PREDICTION DEMO ==================== */
+
+.predict-demo {
+    background: var(--code-bg);
+    border: 1px solid var(--dark-border);
+    border-left: 4px solid var(--orange);
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin: 16px 0;
+}
+
+.predict-sentence {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 14px;
+}
+
+.predict-blank {
+    display: inline-block;
+    min-width: 90px;
+    border-bottom: 3px solid var(--orange);
+    color: var(--orange);
+    text-align: center;
+    animation: blink-cursor 1s step-end infinite;
+}
+
+.predict-row {
+    display: grid;
+    grid-template-columns: 110px 1fr 48px;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+    margin-bottom: 6px;
+}
+
+.predict-bar {
+    height: 14px;
+    background: var(--dark-card);
+    border: 1px solid var(--dark-border);
+    border-radius: 2px;
+    overflow: hidden;
+}
+
+.predict-bar span {
+    display: block;
+    height: 100%;
+    background: var(--blue);
+}
+
+.predict-row.top .predict-bar span { background: var(--orange); }
+.predict-row.top { color: var(--orange); font-weight: 700; }
+
+.predict-pct { text-align: right; color: var(--muted-text); }
+
+/* ==================== MODEL CHIPS & NOTES ==================== */
+
+.chip {
+    display: inline-block;
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    color: var(--light-text);
+    background: rgba(4, 88, 157, 0.25);
+    border: 1px solid var(--blue);
+    border-radius: 3px;
+    padding: 1px 7px;
+    margin: 2px 2px 2px 0;
+    white-space: nowrap;
+}
+
+.chip.hot { background: rgba(247, 80, 1, 0.15); border-color: var(--orange); }
+
+.tool-card .tool-tagline {
+    font-size: 12px;
+    color: var(--light-text);
+    margin-bottom: 8px;
+}
+
+.tool-card ul { list-style: none; padding: 0; margin-top: 8px; }
+
+.tool-card li {
+    font-size: 12px;
+    line-height: 1.5;
+    padding: 3px 0 3px 16px;
+    position: relative;
+    color: var(--muted-text);
+}
+
+.tool-card li::before { content: '▸'; position: absolute; left: 0; color: var(--orange); }
+
+.source-note {
+    font-size: 11px;
+    color: var(--muted-text);
+    margin-top: 12px;
+    line-height: 1.5;
+}
+
+/* ==================== NEVER-SHARE GRID ==================== */
+
+.never-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 16px 0;
+}
+
+.never-card {
+    background: rgba(255, 107, 107, 0.06);
+    border: 1px solid var(--danger);
+    border-radius: 8px;
+    padding: 14px 16px;
+}
+
+.never-card h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    color: var(--danger);
+    margin-bottom: 6px;
+}
+
+.never-card p { font-size: 12px; line-height: 1.5; }
+
+/* ==================== PLAN LADDER ==================== */
+
+.era-card h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    color: white;
+    margin-bottom: 6px;
+}
+
+.era-card .era-plans { font-size: 11px; color: var(--muted-text); margin-top: 8px; }
+
 /* ==================== RESPONSIVE ==================== */
 
 @media (max-width: 768px) {
@@ -1004,6 +1202,25 @@ kbd {
 
     .slide-heading { font-size: 18px; }
     .nav-logo { font-size: 11px; }
+}
+
+/* ==================== RESPONSIVE: NEW COMPONENTS ==================== */
+
+@media (max-width: 768px) {
+    .step-cards.cols-3 { grid-template-columns: 1fr 1fr; }
+    .tools-grid.cols-3 { grid-template-columns: 1fr; }
+    .never-grid { grid-template-columns: 1fr 1fr; }
+    .table-row.cols-4,
+    .table-row.cols-2,
+    .table-row.cols-3b { grid-template-columns: 1fr; }
+    .table-row .span-2 { grid-column: auto; }
+    .predict-sentence { font-size: 15px; }
+    .predict-row { grid-template-columns: 90px 1fr 40px; font-size: 12px; }
+}
+
+@media (max-width: 480px) {
+    .step-cards.cols-3,
+    .never-grid { grid-template-columns: 1fr; }
 }
 
 /* ==================== PDF BUTTON & PRINT STYLES ==================== */

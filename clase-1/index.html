@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BYTEC | Clase 1: ¿Qué es la Inteligencia Artificial?</title>
+    <title>BYTEC | Clase 1: La IA hoy</title>
     <link rel="icon" type="image/png" href="../assets/favicon-96x96.png" sizes="96x96">
     <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
     <link rel="shortcut icon" href="../assets/favicon.ico">
@@ -17,7 +17,7 @@
 
     <nav class="nav-bar">
         <a href="../index.html" class="nav-logo">▸ BYTEC</a>
-        <span class="nav-progress" id="navProgress">1 / 30</span>
+        <span class="nav-progress" id="navProgress">1 / 25</span>
         <div class="nav-controls">
             <button class="nav-btn pdf-btn" onclick="downloadPDF()" title="Descargar como PDF" aria-label="Descargar PDF">PDF</button>
             <button class="nav-btn" id="prevBtn" onclick="changeSlide(-1)">◂</button>
@@ -31,11 +31,11 @@
         <section class="slide active" data-slide="0">
             <div class="slide-content slide-title-content">
                 <div class="pixel-badge">CLASE 01</div>
-                <h1 class="title-main">¿Qué es la<br><span class="title-accent">Inteligencia Artificial?</span></h1>
-                <p class="title-sub">Inteligencia · Historia · Ética · Herramientas · Futuro Laboral</p>
+                <h1 class="title-main">La IA hoy<br><span class="title-accent">Qué es y cuál usar</span></h1>
+                <p class="title-sub">Cómo funciona · Cuál elegir · Gratis vs pago · Privacidad · Ética</p>
                 <div class="title-meta">
                     <span class="meta-item">⏱ 90 minutos</span>
-                    <span class="meta-item">🧠 Conceptual + Debate</span>
+                    <span class="meta-item">🧠 Conceptos + práctica</span>
                     <span class="meta-item">🚀 Nivel: Desde cero</span>
                 </div>
                 <div class="title-logo">BYTEC<span class="blink">_</span></div>
@@ -47,702 +47,814 @@
             <div class="slide-content">
                 <h2 class="slide-heading">🎯 Objetivo de Hoy</h2>
                 <div class="objective-card">
-                    <p class="objective-text">Entender <strong>qué es la inteligencia artificial</strong>, cómo llegamos hasta acá, cuáles son sus riesgos éticos, conocer las herramientas más importantes y comprender <strong>cómo impacta en el futuro del trabajo</strong>.</p>
+                    <p class="objective-text">Entender <strong>cómo funciona la IA que usás todos los días</strong>, saber <strong>cuál conviene para cada cosa</strong>, qué cambia si pagás, y salir de la clase con <strong>tu privacidad configurada</strong>.</p>
                 </div>
                 <div class="timeline">
                     <div class="timeline-item">
-                        <span class="timeline-time">15 min</span>
-                        <span class="timeline-label">Inteligencia vs Conciencia</span>
+                        <span class="timeline-time">10 min</span>
+                        <span class="timeline-label">Qué es la IA y de dónde viene</span>
                     </div>
                     <div class="timeline-item">
                         <span class="timeline-time">15 min</span>
-                        <span class="timeline-label">Historia de la IA</span>
+                        <span class="timeline-label">Cómo funciona un modelo</span>
                     </div>
                     <div class="timeline-item active-timeline">
                         <span class="timeline-time">20 min</span>
-                        <span class="timeline-label">Ética, datos y sesgos</span>
+                        <span class="timeline-label">Tantos modelos: cuál usar + ejercicio</span>
                     </div>
                     <div class="timeline-item">
-                        <span class="timeline-time">15 min</span>
-                        <span class="timeline-label">IA Analítica vs Generativa</span>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="timeline-time">15 min</span>
-                        <span class="timeline-label">Herramientas actuales</span>
+                        <span class="timeline-time">10 min</span>
+                        <span class="timeline-label">Gratis vs pago</span>
                     </div>
                     <div class="timeline-item active-timeline">
-                        <span class="timeline-time">10 min</span>
-                        <span class="timeline-label">Futuro laboral + Cierre</span>
+                        <span class="timeline-time">20 min</span>
+                        <span class="timeline-label">Privacidad práctica + ejercicio</span>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="timeline-time">15 min</span>
+                        <span class="timeline-label">Ética, sesgos, trabajo y cierre</span>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 3: ¿QUÉ ES LA INTELIGENCIA? ==================== -->
+        <!-- ==================== SLIDE 3: QUÉ ES LA IA ==================== -->
         <section class="slide" data-slide="2">
             <div class="slide-content">
-                <h2 class="slide-heading">🧠 ¿Qué es la Inteligencia?</h2>
-                <p class="slide-text">Antes de hablar de inteligencia <em>artificial</em>, entendamos qué es la inteligencia. <strong>No es solo acumular datos o tener buena memoria.</strong></p>
-                <div class="step-cards">
-                    <div class="step-card">
-                        <span class="step-num">📚</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">APRENDER</h4>
-                        <p>Capacidad de aprender <strong>de la experiencia</strong>, no solo de memorizar.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">🔄</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">ADAPTARSE</h4>
-                        <p>Adaptarse a <strong>situaciones nuevas</strong> y desconocidas que nunca viste antes.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">🧩</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">RESOLVER</h4>
-                        <p>Usar la <strong>lógica</strong> para resolver problemas complejos paso a paso.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">💡</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">CREAR</h4>
-                        <p>Generar <strong>ideas originales</strong> combinando conocimientos previos.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>💡 <strong>Pregunta clave:</strong> Si una máquina puede aprender, adaptarse y resolver problemas... ¿es inteligente? Esta pregunta lleva 70 años sin respuesta definitiva.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 4: ¿Y LA CONCIENCIA? ==================== -->
-        <section class="slide" data-slide="3">
-            <div class="slide-content">
-                <h2 class="slide-heading">🪞 Inteligencia ≠ Conciencia</h2>
-                <p class="slide-text">Un concepto clave que mucha gente confunde. <strong>La inteligencia y la conciencia son cosas distintas:</strong></p>
+                <h2 class="slide-heading">🧠 ¿Qué es la IA?</h2>
+                <p class="slide-text">Un programa que <strong>aprende de ejemplos</strong> en lugar de seguir reglas que alguien escribió una por una.</p>
                 <div class="comparison-box">
                     <div class="comparison-side">
-                        <h3 class="comparison-title new">Inteligencia</h3>
-                        <div class="comparison-visual">🧠</div>
-                        <p style="margin-top: 12px; font-size: 13px;">Resolver problemas, aprender, adaptarse. Es un <strong>proceso medible</strong>. Las neuronas procesan información.</p>
+                        <h3 class="comparison-title old">Programa clásico</h3>
+                        <div class="comparison-visual">📏</div>
+                        <p style="margin-top: 12px; font-size: 13px;">Una persona escribe las reglas: <em>"si el mail dice GANASTE, es spam"</em>. Lo que no está previsto, falla.</p>
                     </div>
-                    <div class="comparison-arrow">≠</div>
+                    <div class="comparison-arrow">→</div>
                     <div class="comparison-side">
-                        <h3 class="comparison-title old">Conciencia</h3>
-                        <div class="comparison-visual">✨</div>
-                        <p style="margin-top: 12px; font-size: 13px;">La experiencia <strong>subjetiva</strong> de ser uno mismo. Sentir emociones, tener intenciones y libre albedrío.</p>
+                        <h3 class="comparison-title new">Inteligencia artificial</h3>
+                        <div class="comparison-visual">📚</div>
+                        <p style="margin-top: 12px; font-size: 13px;">Le mostrás <strong>millones de mails</strong> ya marcados y encuentra sola los patrones. Sirve también para casos nuevos.</p>
                     </div>
                 </div>
                 <div class="info-cards">
                     <div class="info-card">
-                        <h4>El "Problema Duro" de la ciencia</h4>
-                        <p>Sabemos que la conciencia ocurre en el cerebro, pero <strong>no sabemos cómo ni por qué</strong>. Es el mayor misterio sin resolver de la neurociencia.</p>
+                        <h4>Analítica vs generativa</h4>
+                        <p>La <strong>analítica</strong> clasifica y predice (<em>"esto es spam"</em>). La <strong>generativa</strong> crea algo nuevo (<em>"escribime un mail de disculpas"</em>). Hoy hablamos sobre todo de la generativa.</p>
                     </div>
                     <div class="info-card">
-                        <h4>¿Qué simula la IA?</h4>
-                        <p>La IA simula la <strong>herramienta</strong> (inteligencia), no al <strong>artesano</strong> (conciencia). Un sistema no necesita "entender" para generar respuestas correctas.</p>
+                        <h4>Inteligencia ≠ conciencia</h4>
+                        <p>La IA resuelve problemas, pero <strong>no siente ni tiene intenciones</strong>. Imita muy bien cómo escribimos; eso no quiere decir que entienda como vos.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 5: TURING Y DARTMOUTH ==================== -->
+        <!-- ==================== SLIDE 4: 70 AÑOS EN UNA DIAPOSITIVA ==================== -->
+        <section class="slide" data-slide="3">
+            <div class="slide-content">
+                <h2 class="slide-heading">⏳ 70 Años en una Diapositiva</h2>
+                <div class="era-timeline">
+                    <div class="era-card">
+                        <span class="era-year">1950-56</span>
+                        <p><strong>Turing</strong> pregunta si las máquinas pueden pensar. En <strong>Dartmouth</strong> nace el nombre "inteligencia artificial".</p>
+                    </div>
+                    <div class="era-card">
+                        <span class="era-year">1960-90</span>
+                        <p>La era de las <strong>reglas</strong>. Promesas que no se cumplen y dos <strong>"inviernos"</strong>: se corta la plata y la IA casi desaparece.</p>
+                    </div>
+                    <div class="era-card">
+                        <span class="era-year">2000-20</span>
+                        <p>Internet trae <strong>datos</strong> y las placas de video, <strong>potencia</strong>. La IA se mete sin hacer ruido: spam, Netflix, GPS, desbloqueo facial.</p>
+                    </div>
+                    <div class="era-card highlight-era">
+                        <span class="era-year">2022-26</span>
+                        <p>Llega <strong>ChatGPT</strong> y todos conversan con una IA. Después: imágenes, video, voz, modelos que <strong>razonan</strong> y <strong>agentes</strong> que hacen tareas.</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>🔑 <strong>El cambio clave:</strong> se pasó de <em>"programar reglas"</em> a <em>"darle muchísimos ejemplos y que aprenda sola"</em>. Eso fue posible recién cuando hubo datos (internet) y chips suficientes.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 5: QUÉ ES UN MODELO ==================== -->
         <section class="slide" data-slide="4">
             <div class="slide-content">
-                <h2 class="slide-heading">🏛️ El Origen: Turing & Dartmouth</h2>
-                <p class="slide-text">Todo empezó con una pregunta simple y revolucionaria: <strong>"¿Pueden las máquinas pensar?"</strong></p>
-                <div class="history-timeline">
-                    <div class="history-card">
-                        <span class="history-year">1950</span>
-                        <h4>Alan Turing</h4>
-                        <p>Planteó el <strong>Test de Turing</strong>: si no podés distinguir a una máquina de un humano en una conversación, esa máquina es "inteligente".</p>
-                    </div>
-                    <div class="history-connector">→</div>
-                    <div class="history-card">
-                        <span class="history-year">1956</span>
-                        <h4>Conferencia de Dartmouth</h4>
-                        <p>Se acuñó oficialmente el término <strong>"Inteligencia Artificial"</strong>. Los investigadores creían que la resolverían en pocos años.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🤔 <strong>Spoiler:</strong> No la resolvieron en pocos años. Llevó casi 70 años llegar al ChatGPT. Pero la pregunta de Turing sigue vigente: ¿las máquinas de hoy "piensan" o simplemente <em>imitan</em> muy bien?</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 6: ERA DE LAS REGLAS ==================== -->
-        <section class="slide" data-slide="5">
-            <div class="slide-content">
-                <h2 class="slide-heading">📏 La Era de las Reglas (1956–1980s)</h2>
-                <p class="slide-text">La primera IA funcionaba con <strong>lógica y reglas estrictas</strong> programadas por humanos. Era básicamente un árbol gigante de "si pasa X, hacé Y".</p>
-                <div class="two-col">
-                    <div class="col">
-                        <h3>✅ Funcionaba para...</h3>
-                        <ul class="styled-list">
-                            <li>Problemas con reglas claras (ajedrez)</li>
-                            <li>Cálculos matemáticos</li>
-                            <li>Sistemas de diagnóstico médico simples</li>
-                            <li>Entornos cerrados y predecibles</li>
-                        </ul>
-                    </div>
-                    <div class="col">
-                        <h3>❌ Fallaba con...</h3>
-                        <ul class="styled-list">
-                            <li>El mundo real (demasiadas excepciones)</li>
-                            <li>Entender lenguaje natural</li>
-                            <li>Reconocer imágenes</li>
-                            <li>Cualquier cosa no prevista por el programador</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🎯 <strong>Analogía:</strong> Era como intentar enseñarle a alguien un idioma dándole un diccionario de 10 millones de páginas con todas las frases posibles. Funciona a veces, pero no entiende nada.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 7: INVIERNO DE LA IA ==================== -->
-        <section class="slide" data-slide="6">
-            <div class="slide-content">
-                <h2 class="slide-heading">❄️ El Invierno de la IA (1980s–1990s)</h2>
-                <p class="slide-text">Las promesas no se cumplieron. La desilusión fue tan grande que <strong>cortaron la financiación</strong> y la IA casi desaparece:</p>
+                <h2 class="slide-heading">📦 ¿Qué es un Modelo?</h2>
+                <p class="slide-text">Cuando usás ChatGPT, Gemini o Claude, <strong>la app es la cara</strong> y <strong>el modelo es el cerebro</strong> que está detrás y te responde. Por dentro, el modelo es un archivo enorme con <strong>miles de millones de números</strong> que guardan lo que aprendió.</p>
                 <div class="metaphor-box">
                     <div class="metaphor-item">
-                        <div class="metaphor-icon">💔</div>
-                        <h3>Promesas Incumplidas</h3>
-                        <p>Se prometieron autos que manejan solos para los 80s. <strong>No pasó.</strong></p>
+                        <div class="metaphor-icon">📚</div>
+                        <h3>Datos</h3>
+                        <p>Muchísimo texto, imágenes y código: libros, webs, foros.</p>
                     </div>
                     <div class="metaphor-plus">+</div>
                     <div class="metaphor-item">
-                        <div class="metaphor-icon">🖥️</div>
-                        <h3>Poca Potencia</h3>
-                        <p>Las computadoras no tenían <strong>poder de cómputo</strong> suficiente.</p>
+                        <div class="metaphor-icon">⚡</div>
+                        <h3>Chips</h3>
+                        <p>Miles de procesadores trabajando <strong>semanas o meses</strong> en centros de datos.</p>
                     </div>
                     <div class="metaphor-plus">+</div>
                     <div class="metaphor-item">
-                        <div class="metaphor-icon">📂</div>
-                        <h3>Pocos Datos</h3>
-                        <p>No existía internet masivo. <strong>No había datos digitales</strong> para enseñarle.</p>
+                        <div class="metaphor-icon">👩‍🔬</div>
+                        <h3>Gente</h3>
+                        <p>Equipos que lo diseñan, lo corrigen y lo prueban.</p>
                     </div>
                 </div>
                 <div class="highlight-box">
-                    <p>🧊 <strong>Se llama "invierno"</strong> porque la IA quedó congelada. Los gobiernos dejaron de invertir, las universidades cambiaron de tema, y los investigadores se fueron a otras áreas. Duró casi 15 años.</p>
+                    <p>💡 <strong>Por eso hay apps y modelos con nombres distintos:</strong> ChatGPT es la app, y adentro corren modelos como <em>GPT-6.3 Astra</em>. En Gemini corre <em>Gemini 4</em>; en Claude, <em>Opus</em>, <em>Sonnet</em> o <em>Fable</em>.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 8: EL DESPERTAR ==================== -->
+        <!-- ==================== SLIDE 6: CÓMO APRENDE ==================== -->
+        <section class="slide" data-slide="5">
+            <div class="slide-content">
+                <h2 class="slide-heading">🔮 Cómo Aprende: Adivinar lo que Sigue</h2>
+                <p class="slide-text">El entrenamiento es simple de contar: le tapan una parte del texto y <strong>tiene que adivinar qué viene</strong>. Si se equivoca, se ajusta un poquito. Y eso se repite con <strong>billones de palabras</strong>.</p>
+                <div class="predict-demo">
+                    <div class="predict-sentence">"El mate se toma con <span class="predict-blank">___</span>"</div>
+                    <div class="predict-row top"><span>bombilla</span><div class="predict-bar"><span style="width: 72%"></span></div><span class="predict-pct">72%</span></div>
+                    <div class="predict-row"><span>azúcar</span><div class="predict-bar"><span style="width: 14%"></span></div><span class="predict-pct">14%</span></div>
+                    <div class="predict-row"><span>amigos</span><div class="predict-bar"><span style="width: 9%"></span></div><span class="predict-pct">9%</span></div>
+                    <div class="predict-row"><span>cuchara</span><div class="predict-bar"><span style="width: 1%"></span></div><span class="predict-pct">1%</span></div>
+                </div>
+                <div class="step-cards cols-3">
+                    <div class="step-card">
+                        <span class="step-num">1</span>
+                        <h4>ENTRENAR</h4>
+                        <p>Lee una cantidad gigante de texto prediciendo la palabra siguiente. Así aprende idioma, datos y estilos.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">2</span>
+                        <h4>AFINAR</h4>
+                        <p>Personas le enseñan a <strong>responder bien</strong>: seguir instrucciones, ser claro y rechazar pedidos peligrosos.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">3</span>
+                        <h4>PROBAR</h4>
+                        <p>Antes de lanzarlo lo evalúan para ver que sea <strong>útil y seguro</strong>. Recién ahí llega a la app.</p>
+                    </div>
+                </div>
+                <p class="source-note">Los porcentajes son un ejemplo para entender la idea, no salen de un modelo real.</p>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 7: POR QUÉ INVENTA ==================== -->
+        <section class="slide" data-slide="6">
+            <div class="slide-content">
+                <h2 class="slide-heading">🤥 ¿Por Qué a Veces Inventa?</h2>
+                <p class="slide-text">El modelo escribe <strong>lo que suena más probable</strong>, no lo que verificó. Cuando no sabe algo, no se queda callado: completa con algo que <em>parece</em> correcto. A eso se le dice <strong>"alucinar"</strong>.</p>
+                <div class="info-cards">
+                    <div class="info-card">
+                        <h4>Dónde inventa más</h4>
+                        <ul>
+                            <li>Citas, libros y links que no existen</li>
+                            <li>Leyes, números y fechas exactas</li>
+                            <li>Datos de personas poco conocidas</li>
+                            <li>Noticias posteriores a su entrenamiento</li>
+                        </ul>
+                    </div>
+                    <div class="info-card">
+                        <h4>Cómo cuidarte</h4>
+                        <ul>
+                            <li>Pedile que <strong>busque en la web</strong> y te muestre las fuentes</li>
+                            <li>Abrí los links: que existan y digan eso</li>
+                            <li>Chequeá todo lo de <strong>salud, plata y leyes</strong></li>
+                            <li>Decile: <em>"si no estás seguro, decímelo"</em></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>🧭 <strong>Regla práctica:</strong> tratá a la IA como a un compañero muy rápido y muy seguro de sí mismo, pero que a veces se equivoca. <em>Vos seguís siendo el responsable de lo que usás.</em> En la clase 2 vemos cómo chequear lo que responde.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 8: LA IA DE HOY ==================== -->
         <section class="slide" data-slide="7">
             <div class="slide-content">
-                <h2 class="slide-heading">🌅 El Despertar de la IA (2000s)</h2>
-                <p class="slide-text">Tres factores convergieron para <strong>derretir el invierno</strong> y despertar a la IA de su letargo:</p>
-                <div class="step-cards" style="grid-template-columns: repeat(3, 1fr);">
-                    <div class="step-card">
-                        <span class="step-num">📊</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">BIG DATA</h4>
-                        <p>Internet generó <strong>océanos de datos</strong>: fotos, textos, videos, búsquedas. Ahora había con qué enseñarle.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">⚡</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">GPUs</h4>
-                        <p>Las placas de video para gaming resultaron <strong>perfectas para los cálculos</strong> de redes neuronales.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">🧬</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">REDES NEURONALES</h4>
-                        <p>Se perfeccionaron las <strong>redes neuronales artificiales</strong>: las máquinas aprenden solas encontrando patrones.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🔑 <strong>Cambio fundamental:</strong> Se pasó de <em>"programar reglas"</em> a <em>"darle datos y que aprenda sola"</em>. En vez de decirle "un gato tiene orejas puntiagudas", le mostrás 10 millones de fotos de gatos y ella sola entiende qué es un gato.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 9: LA ERA SILENCIOSA ==================== -->
-        <section class="slide" data-slide="8">
-            <div class="slide-content">
-                <h2 class="slide-heading">🤫 La Era Silenciosa (2000–2020)</h2>
-                <p class="slide-text">La IA ya estaba en tu vida <strong>sin que lo supieras</strong>. Estos son algunos ejemplos que usás todos los días:</p>
+                <h2 class="slide-heading">🛠️ Lo que Hacen los Asistentes Hoy</h2>
+                <p class="slide-text">Ya no son solo "chats que escriben". A fines de 2026, los asistentes principales también:</p>
                 <div class="silent-grid">
                     <div class="silent-card">
-                        <span class="silent-icon">📧</span>
-                        <h4>Filtro Antispam</h4>
-                        <p>Tu email decide qué es spam y qué no. <strong>Eso es Machine Learning.</strong></p>
+                        <span class="silent-icon">🤔</span>
+                        <h4>Razonan</h4>
+                        <p>"Piensan" antes de responder. Tardan más, pero se equivocan menos en problemas difíciles.</p>
                     </div>
                     <div class="silent-card">
-                        <span class="silent-icon">🎵</span>
-                        <h4>Recomendaciones</h4>
-                        <p>Spotify, Netflix, YouTube: los algoritmos <strong>eligen qué te muestran</strong>.</p>
+                        <span class="silent-icon">🌐</span>
+                        <h4>Buscan en la web</h4>
+                        <p>Traen información actual y te muestran <strong>de dónde la sacaron</strong>.</p>
                     </div>
                     <div class="silent-card">
-                        <span class="silent-icon">🗺️</span>
-                        <h4>GPS Inteligente</h4>
-                        <p>Waze y Google Maps <strong>predicen el tráfico</strong> en tiempo real.</p>
+                        <span class="silent-icon">👁️</span>
+                        <h4>Ven y escuchan</h4>
+                        <p>Les mandás una foto, un PDF, un audio o un video y lo entienden.</p>
+                    </div>
+                    <div class="silent-card">
+                        <span class="silent-icon">🎨</span>
+                        <h4>Crean imágenes y video</h4>
+                        <p>Desde la misma app. Lo vemos en las <strong>clases 3 y 4</strong>.</p>
                     </div>
                     <div class="silent-card">
                         <span class="silent-icon">🗣️</span>
-                        <h4>Asistentes de Voz</h4>
-                        <p>Siri, Alexa, Google: entienden tu voz <strong>gracias a redes neuronales</strong>.</p>
+                        <h4>Hablan con vos</h4>
+                        <p>Modo voz: conversás en voz alta, como por teléfono.</p>
                     </div>
                     <div class="silent-card">
-                        <span class="silent-icon">📱</span>
-                        <h4>Redes Sociales</h4>
-                        <p>El algoritmo de Instagram/TikTok <strong>cura tu feed</strong> según tu comportamiento.</p>
-                    </div>
-                    <div class="silent-card">
-                        <span class="silent-icon">📸</span>
-                        <h4>Desbloqueo Facial</h4>
-                        <p>Tu teléfono te <strong>reconoce la cara</strong>. Eso es reconocimiento facial con IA.</p>
+                        <span class="silent-icon">🤖</span>
+                        <h4>Hacen tareas</h4>
+                        <p>Los <strong>agentes</strong> navegan, completan formularios y trabajan solos. Clases 5 y 6.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 10: EL ESTALLIDO GENERATIVO ==================== -->
+        <!-- ==================== SLIDE 9: POR QUÉ TANTOS MODELOS ==================== -->
+        <section class="slide" data-slide="8">
+            <div class="slide-content">
+                <h2 class="slide-heading">🌊 ¿Por Qué Salen Tantos Modelos?</h2>
+                <p class="slide-text">Entre noviembre de 2025 y noviembre de 2026 hubo <strong>342 lanzamientos importantes</strong>: casi uno por día. Solo en octubre de 2026, 55. ¿Por qué tantos?</p>
+                <div class="silent-grid">
+                    <div class="silent-card">
+                        <span class="silent-icon">👨‍👩‍👧</span>
+                        <h4>1 · Familias</h4>
+                        <p>Cada empresa saca uno grande, uno mediano y uno chico.</p>
+                    </div>
+                    <div class="silent-card">
+                        <span class="silent-icon">🎯</span>
+                        <h4>2 · Especialistas</h4>
+                        <p>Modelos que solo hacen imágenes, voz, código o que solo deciden "sí o no".</p>
+                    </div>
+                    <div class="silent-card">
+                        <span class="silent-icon">🏁</span>
+                        <h4>3 · La carrera</h4>
+                        <p>Nadie quiere quedar segundo en los rankings. El primer puesto cambia cada pocas semanas.</p>
+                    </div>
+                    <div class="silent-card">
+                        <span class="silent-icon">🪜</span>
+                        <h4>4 · Mejoras chicas</h4>
+                        <p>No esperan un gran salto: de GPT-6 a GPT-6.2 pasaron 75 días.</p>
+                    </div>
+                    <div class="silent-card">
+                        <span class="silent-icon">🔓</span>
+                        <h4>5 · Abiertos</h4>
+                        <p>Casi la mitad se pueden descargar y modificar. Muchos vienen de China.</p>
+                    </div>
+                    <div class="silent-card">
+                        <span class="silent-icon">💸</span>
+                        <h4>6 · La plata</h4>
+                        <p>Cada lanzamiento muestra a clientes e inversores que no se quedaron atrás.</p>
+                    </div>
+                </div>
+                <p class="source-note">Fuente del conteo: BenchLM (12 meses al 18/11/2026). Otros sitios cuentan distinto.</p>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 10: FAMILIAS ==================== -->
         <section class="slide" data-slide="9">
             <div class="slide-content">
-                <h2 class="slide-heading">💥 El Estallido Generativo (2020–Hoy)</h2>
-                <p class="slide-text">El momento en que la IA pasó de ser <strong>invisible</strong> a estar en la boca de todos:</p>
-                <div class="era-timeline">
-                    <div class="era-card">
-                        <span class="era-year">2020</span>
-                        <p>Modelos gigantes aprenden a <strong>escribir como humanos</strong> (GPT-3).</p>
+                <h2 class="slide-heading">🚚 Familias: Grande, Mediano y Chico</h2>
+                <p class="slide-text">No necesitás un camión para ir a comprar pan. Los modelos <strong>grandes</strong> son mejores para lo difícil; los <strong>chicos</strong> son rápidos y baratos para el día a día.</p>
+                <div class="compare-table">
+                    <div class="table-row cols-4 table-header">
+                        <span>Empresa</span>
+                        <span>🚚 Grande (lo difícil)</span>
+                        <span>🚗 Mediano</span>
+                        <span>🚲 Rápido (día a día)</span>
                     </div>
-                    <div class="era-card highlight-era">
-                        <span class="era-year">2022</span>
-                        <p>El <strong>"Momento ChatGPT"</strong>: millones de personas conversan con una IA por primera vez.</p>
+                    <div class="table-row cols-4">
+                        <span><strong>OpenAI</strong> · ChatGPT</span>
+                        <span>GPT-6.3 Astra</span>
+                        <span>Sol</span>
+                        <span>Luna</span>
                     </div>
-                    <div class="era-card">
-                        <span class="era-year">2023-24</span>
-                        <p>La IA es <strong>multimodal</strong>: genera texto, imagen, video y audio. Open Source explota.</p>
+                    <div class="table-row cols-4">
+                        <span><strong>Google</strong> · Gemini</span>
+                        <span>Gemini 4 Carbon</span>
+                        <span>Neon</span>
+                        <span>Hydrogen</span>
                     </div>
-                    <div class="era-card">
-                        <span class="era-year">2025-26</span>
-                        <p><strong>Agentes de IA</strong> ejecutan tareas complejas. IA local corre en tu propia computadora.</p>
+                    <div class="table-row cols-4">
+                        <span><strong>Anthropic</strong> · Claude</span>
+                        <span>Fable 5.2 · Opus 5.5</span>
+                        <span>Sonnet 5.5</span>
+                        <span>Haiku 5.5</span>
                     </div>
                 </div>
                 <div class="highlight-box">
-                    <p>📈 <strong>Para dimensionar:</strong> ChatGPT alcanzó 100 millones de usuarios en <em>2 meses</em>. A Instagram le tomó 2.5 años. A Facebook, 4.5 años. Es la tecnología de adopción más rápida de la historia.</p>
+                    <p>🧩 <strong>No te aprendas los nombres:</strong> cambian cada pocos meses. Lo que importa es la idea. En la app suele haber un selector o un modo <em>"rápido"</em> y otro <em>"pensar más"</em>: usá el rápido para lo simple y el potente cuando la respuesta tiene que ser buena de verdad.</p>
                 </div>
+                <p class="source-note">Nombres a diciembre de 2026, según OpenAI, Google y Anthropic.</p>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 11: EL PRECIO DEL GRATIS ==================== -->
+        <!-- ==================== SLIDE 11: LA CARRERA Y LOS ABIERTOS ==================== -->
         <section class="slide" data-slide="10">
             <div class="slide-content">
-                <h2 class="slide-heading">💰 El Precio del "Gratis"</h2>
-                <p class="slide-text">Si el producto es gratis, <strong>la mercancía sos vos</strong>. Cada clic, cada búsqueda, cada segundo en pantalla alimenta a la IA:</p>
-                <div class="step-cards">
-                    <div class="step-card">
-                        <span class="step-num">👁️</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">TUS CLICS</h4>
-                        <p>Cada like, cada scroll, cada pausa en un post es <strong>un dato</strong> que se registra.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">📍</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">TU UBICACIÓN</h4>
-                        <p>Tu teléfono sabe dónde estás, <strong>dónde fuiste</strong> y a qué hora llegaste.</p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">⏱️</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">TU TIEMPO</h4>
-                        <p>Cuánto tiempo mirás cada video, cada foto, cada publicación. <strong>Todo se mide.</strong></p>
-                    </div>
-                    <div class="step-card">
-                        <span class="step-num">🧬</span>
-                        <h4 style="color: var(--orange); font-family: 'Orbitron', sans-serif; font-size: 12px; margin-bottom: 6px;">TU PERFIL</h4>
-                        <p>Con esos datos se crea un <strong>perfil psicológico</strong> para predecir tu comportamiento.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🔍 <strong>Tu huella digital</strong> incluye clics, ubicaciones, tiempo en pantalla, búsquedas, compras y contactos. Nuestro comportamiento es el <em>combustible gratuito</em> de la tecnología.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 12: CAMBRIDGE ANALYTICA ==================== -->
-        <section class="slide" data-slide="11">
-            <div class="slide-content">
-                <h2 class="slide-heading">🕵️ Caso: Cambridge Analytica</h2>
-                <p class="slide-text">Uno de los escándalos más grandes de la era digital. <strong>Cuando los datos se convierten en un arma:</strong></p>
-                <div class="case-flow">
-                    <div class="case-step">
-                        <span class="case-num">1</span>
-                        <p>Millones de perfiles de Facebook fueron <strong>expuestos sin consentimiento</strong> a través de un quiz inocente.</p>
-                    </div>
-                    <div class="case-step">
-                        <span class="case-num">2</span>
-                        <p>Con esos datos se crearon <strong>perfiles psicológicos</strong> detallados de cada persona.</p>
-                    </div>
-                    <div class="case-step">
-                        <span class="case-num">3</span>
-                        <p>Se usó <strong>microsegmentación</strong> para mostrar propaganda política personalizada a cada perfil.</p>
-                    </div>
-                    <div class="case-step">
-                        <span class="case-num">4</span>
-                        <p>Resultado: <strong>influencia directa en elecciones</strong> de EEUU y el Brexit. Polarización a escala masiva.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>⚠️ <strong>La lección:</strong> Tus datos "inocentes" (likes, posts, fotos) pueden revelar tu personalidad, tus miedos y tus debilidades. Y eso puede usarse para <em>manipularte</em>.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 13: CASO TARGET ==================== -->
-        <section class="slide" data-slide="12">
-            <div class="slide-content">
-                <h2 class="slide-heading">🛒 Caso: Target (2012)</h2>
-                <p class="slide-text">Un algoritmo de supermercado <strong>predijo un embarazo adolescente</strong> antes que la propia familia lo supiera:</p>
-                <div class="case-flow">
-                    <div class="case-step">
-                        <span class="case-num">1</span>
-                        <p>Target analizó <strong>cambios sutiles</strong> en los patrones de compra de sus clientes.</p>
-                    </div>
-                    <div class="case-step">
-                        <span class="case-num">2</span>
-                        <p>Creó un <strong>"puntaje de predicción de embarazo"</strong> basado en 25 productos clave.</p>
-                    </div>
-                    <div class="case-step">
-                        <span class="case-num">3</span>
-                        <p>Le envió <strong>cupones de productos de bebé</strong> a una adolescente. El padre se quejó furioso.</p>
-                    </div>
-                    <div class="case-step">
-                        <span class="case-num">4</span>
-                        <p>Días después, el padre pidió disculpas. Su hija <strong>efectivamente estaba embarazada</strong>.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🔬 <strong>La lección:</strong> Los datos transaccionales (lo que comprás) pueden exponer tus <em>secretos más íntimos</em>. Y eso fue en 2012. Hoy los algoritmos son infinitamente más potentes.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 14: STRAVA Y CLEARVIEW ==================== -->
-        <section class="slide" data-slide="13">
-            <div class="slide-content">
-                <h2 class="slide-heading">📡 Más Casos: Strava & Clearview AI</h2>
+                <h2 class="slide-heading">🏁 La Carrera y los Modelos Abiertos</h2>
                 <div class="two-col">
                     <div class="col">
-                        <h3>🗺️ Strava: Rutas Secretas</h3>
-                        <p class="slide-text">La app de fitness publicó un mapa de calor "anónimo" con las rutas de todos sus usuarios. Sin querer, <strong>reveló las rutas de patrullaje de bases militares secretas</strong>.</p>
-                        <div class="highlight-box">
-                            <p>La agregación de millones de datos "anónimos" puede revelar <strong>secretos profundos</strong>.</p>
-                        </div>
+                        <h3>🏆 El podio cambia de dueño</h3>
+                        <ul class="styled-list">
+                            <li><strong>28/10:</strong> Google pasa al frente con Gemini 4 Carbon</li>
+                            <li><strong>9/11:</strong> Anthropic lanza Claude Fable 5.2 y queda primero</li>
+                            <li><strong>17/11:</strong> OpenAI responde con GPT-6.2 Astra</li>
+                            <li><strong>18/11:</strong> Google saca Gemini 4 Neon</li>
+                            <li><strong>11/12:</strong> OpenAI lanza GPT-6.3 Astra</li>
+                        </ul>
+                        <p class="source-note">Según el índice de Artificial Analysis. A mediados de diciembre, Fable 5.2 sigue arriba, con los demás muy cerca.</p>
                     </div>
                     <div class="col">
-                        <h3>📸 Clearview AI: Tu Cara</h3>
-                        <p class="slide-text">Aspiró <strong>miles de millones de fotos públicas</strong> de internet sin permiso y creó el motor de reconocimiento facial más potente del mundo, usado por policías.</p>
-                        <div class="highlight-box">
-                            <p>Tus fotos públicas pueden usarse en <strong>bases de datos policiales</strong> sin tu consentimiento.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 15: SESGO ALGORÍTMICO ==================== -->
-        <section class="slide" data-slide="14">
-            <div class="slide-content">
-                <h2 class="slide-heading">⚖️ Sesgo Algorítmico: El Espejo Oscuro</h2>
-                <p class="slide-text">La IA <strong>no es neutral</strong>. Es un espejo de los datos con los que fue entrenada. Si la sociedad tiene prejuicios, la IA los amplifica:</p>
-                <div class="case-flow">
-                    <div class="case-step">
-                        <span class="case-num">🏢</span>
-                        <p><strong>Amazon</strong> creó una IA para filtrar CVs de programadores.</p>
-                    </div>
-                    <div class="case-step">
-                        <span class="case-num">📊</span>
-                        <p>La entrenaron con CVs recibidos durante <strong>10 años</strong> (mayormente de hombres).</p>
-                    </div>
-                    <div class="case-step">
-                        <span class="case-num">❌</span>
-                        <p>El sistema <strong>penalizaba automáticamente</strong> los CVs que incluían la palabra "mujer".</p>
-                    </div>
-                    <div class="case-step">
-                        <span class="case-num">🗑️</span>
-                        <p>Amazon tuvo que <strong>descartar el sistema</strong> completamente.</p>
-                    </div>
-                </div>
-                <div class="info-cards">
-                    <div class="info-card">
-                        <h4>El problema de la "Caja Negra"</h4>
-                        <p>Muchos modelos de IA toman decisiones que <strong>ni sus propios creadores pueden explicar</strong>. ¿Cómo confiás en algo que no puede justificar sus decisiones?</p>
-                    </div>
-                    <div class="info-card">
-                        <h4>Datos sesgados = IA sesgada</h4>
-                        <p>Si entrenás una IA con datos que reflejan prejuicios históricos, la IA <strong>no corrige esos prejuicios, los acelera</strong>.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 16: DILEMAS ACTUALES ==================== -->
-        <section class="slide" data-slide="15">
-            <div class="slide-content">
-                <h2 class="slide-heading">🔥 Dilemas de la IA Hoy</h2>
-                <p class="slide-text">Estos son los problemas éticos que <strong>están pasando ahora mismo</strong>, no en el futuro:</p>
-                <div class="dilemma-grid">
-                    <div class="dilemma-card">
-                        <span class="dilemma-icon">🎭</span>
-                        <h4>Deepfakes</h4>
-                        <p>Clonar voces y rostros es cada vez más fácil. ¿Cómo sabés si un video es real?</p>
-                    </div>
-                    <div class="dilemma-card">
-                        <span class="dilemma-icon">©️</span>
-                        <h4>Derechos de Autor</h4>
-                        <p>Los modelos de IA fueron entrenados con contenido de artistas y escritores sin pagarles ni un centavo.</p>
-                    </div>
-                    <div class="dilemma-card">
-                        <span class="dilemma-icon">🔒</span>
-                        <h4>Ciberseguridad</h4>
-                        <p>La IA genera nuevas formas de ataque: phishing hiper personalizado, malware inteligente.</p>
-                    </div>
-                    <div class="dilemma-card">
-                        <span class="dilemma-icon">❓</span>
-                        <h4>¿Qué es Real?</h4>
-                        <p>Es cada vez más difícil distinguir qué fue creado por un humano y qué por una IA.</p>
+                        <h3>🔓 Modelos abiertos</h3>
+                        <ul class="styled-list">
+                            <li>Se pueden <strong>descargar, modificar</strong> y hasta correr en tu propia compu</li>
+                            <li>Fueron casi la <strong>mitad</strong> de los lanzamientos del año</li>
+                            <li>Ejemplos: <strong>Qwen</strong> (Alibaba), <strong>DeepSeek</strong>, <strong>Ergo</strong> (Amazon)</li>
+                            <li>En Hugging Face, el sitio donde se comparten, hay <strong>más de 3 millones</strong></li>
+                        </ul>
                     </div>
                 </div>
                 <div class="highlight-box">
-                    <p>🧠 <strong>Reflexión:</strong> La tecnología no es buena ni mala. Es una herramienta. Pero como toda herramienta poderosa, puede usarse para construir o para destruir. <em>Lo que importa es quién la usa y para qué.</em></p>
+                    <p>🎯 <strong>¿Y vos qué hacés con todo esto?</strong> No hace falta probarlos todos. Elegí <strong>uno potente para lo difícil</strong> y <strong>uno rápido para el día a día</strong>, y cada dos o tres meses fijate si salió algo mejor.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 17: EL GRAN SALTO ==================== -->
-        <section class="slide" data-slide="16">
+        <!-- ==================== SLIDE 12: LOS TRES GRANDES ==================== -->
+        <section class="slide" data-slide="11">
             <div class="slide-content">
-                <h2 class="slide-heading">🚀 El Gran Salto: Analítica vs Generativa</h2>
-                <p class="slide-text">Hay dos tipos fundamentales de IA, y la diferencia es clave para entender el mundo actual:</p>
-                <div class="comparison-box">
-                    <div class="comparison-side">
-                        <h3 class="comparison-title old">IA Analítica</h3>
-                        <div class="comparison-visual">🔍</div>
-                        <p style="margin-top: 12px; font-size: 13px;"><strong>El Observador.</strong> Clasifica, categoriza y predice usando datos existentes. Entra mucho → Sale poco.</p>
-                    </div>
-                    <div class="comparison-arrow">vs</div>
-                    <div class="comparison-side">
-                        <h3 class="comparison-title new">IA Generativa</h3>
-                        <div class="comparison-visual">🎨</div>
-                        <p style="margin-top: 12px; font-size: 13px;"><strong>El Creador.</strong> Produce contenido nuevo e inédito: texto, imagen, código, música. Entra poco → Sale mucho.</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>💡 <strong>Ejemplo simple:</strong> IA Analítica mira tu email y dice <em>"esto es spam"</em>. IA Generativa recibe <em>"escribime un email de disculpa"</em> y lo redacta desde cero.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 18: TABLA COMPARATIVA ==================== -->
-        <section class="slide" data-slide="17">
-            <div class="slide-content">
-                <h2 class="slide-heading">📊 Analítica vs Generativa: Comparación</h2>
-                <div class="compare-table">
-                    <div class="table-row table-header">
-                        <span>Característica</span>
-                        <span>IA Analítica</span>
-                        <span>IA Generativa</span>
-                    </div>
-                    <div class="table-row">
-                        <span>Función principal</span>
-                        <span>Analizar, clasificar, predecir</span>
-                        <span>Crear, sintetizar, inventar</span>
-                    </div>
-                    <div class="table-row">
-                        <span>Tipo de salida</span>
-                        <span>Etiquetas, números, decisiones</span>
-                        <span>Textos, imágenes, código, música</span>
-                    </div>
-                    <div class="table-row">
-                        <span>Flujo de datos</span>
-                        <span>Entra mucho → Sale poco</span>
-                        <span>Entra poco → Sale mucho</span>
-                    </div>
-                    <div class="table-row">
-                        <span>Enfoque humano</span>
-                        <span>Optimización de procesos</span>
-                        <span>Ampliación de la creatividad</span>
-                    </div>
-                    <div class="table-row">
-                        <span>Ejemplo</span>
-                        <span>"Esto es spam" / "Hay 70% de lluvia"</span>
-                        <span>"Acá tenés el artículo que pediste"</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 19: CEREBROS TODO TERRENO ==================== -->
-        <section class="slide" data-slide="18">
-            <div class="slide-content">
-                <h2 class="slide-heading">🧠 Los Cerebros Todo Terreno (Texto y Razonamiento)</h2>
-                <p class="slide-text">Las herramientas más populares de IA generativa para <strong>texto, conversación y razonamiento</strong>:</p>
-                <div class="tools-grid">
+                <h2 class="slide-heading">⭐ Los Tres Grandes (Diciembre 2026)</h2>
+                <div class="tools-grid cols-3">
                     <div class="tool-card featured">
                         <span class="tool-emoji">💬</span>
-                        <h4>ChatGPT (OpenAI)</h4>
-                        <p>El pionero y el más popular. Excelente para tareas generales, razonamiento lógico y generación de imágenes integrada.</p>
-                    </div>
-                    <div class="tool-card featured">
-                        <span class="tool-emoji">📝</span>
-                        <h4>Claude (Anthropic)</h4>
-                        <p>El rey de la redacción natural y el análisis de documentos gigantes (PDFs, libros enteros). El mejor para programar.</p>
+                        <h4>ChatGPT · OpenAI</h4>
+                        <p class="tool-tagline">El más usado. Todo terreno.</p>
+                        <span class="chip">GPT-6</span> <span class="chip hot">GPT-6.3 Astra</span>
+                        <ul>
+                            <li>Muy completo: texto, imágenes, voz, búsqueda</li>
+                            <li>Ideal para empezar y para uso general</li>
+                            <li>Ojo: en el plan gratis ya muestra <strong>publicidad</strong></li>
+                        </ul>
                     </div>
                     <div class="tool-card featured">
                         <span class="tool-emoji">🔍</span>
-                        <h4>Gemini (Google)</h4>
-                        <p>Integrado en Google Docs, Drive y Gmail. Pionero en multimodalidad nativa. Acceso gratuito generoso.</p>
+                        <h4>Gemini · Google</h4>
+                        <p class="tool-tagline">El que vive en tu cuenta de Google.</p>
+                        <span class="chip">Hydrogen</span> <span class="chip hot">Carbon · Neon</span>
+                        <ul>
+                            <li>Conectado a Gmail, Drive, Docs y Android</li>
+                            <li>Plan gratis generoso</li>
+                            <li>Fuerte en imágenes, video y en el buscador</li>
+                        </ul>
                     </div>
-                    <div class="tool-card">
-                        <span class="tool-emoji">🔓</span>
-                        <h4>Llama 3 / DeepSeek (Open Source)</h4>
-                        <p>Modelos potentísimos y gratuitos. Privacidad total: tus datos no van a la nube. Corren en tu propia PC con Ollama.</p>
+                    <div class="tool-card featured">
+                        <span class="tool-emoji">📝</span>
+                        <h4>Claude · Anthropic</h4>
+                        <p class="tool-tagline">El de los textos y los documentos.</p>
+                        <span class="chip">Sonnet 5.5</span> <span class="chip hot">Opus 5.5 · Fable 5.2</span>
+                        <ul>
+                            <li>Redacción natural y documentos largos</li>
+                            <li>Muy bueno para programar y para agentes</li>
+                            <li>El plan gratis no incluye los modelos más potentes</li>
+                        </ul>
                     </div>
+                </div>
+                <div class="highlight-box">
+                    <p>⚖️ <strong>Los tres son buenos para casi todo.</strong> La diferencia está en los detalles, en las funciones extra y en con qué otras apps se conectan. En chip naranja, los modelos más potentes (en general, solo en planes pagos).</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 20: ARTISTAS VISUALES ==================== -->
-        <section class="slide" data-slide="19">
+        <!-- ==================== SLIDE 13: CUÁL USAR PARA CADA COSA ==================== -->
+        <section class="slide" data-slide="12">
             <div class="slide-content">
-                <h2 class="slide-heading">🎨 Los Artistas Visuales (Imagen)</h2>
-                <p class="slide-text">Herramientas de IA que <strong>generan imágenes</strong> a partir de texto:</p>
-                <div class="tools-grid">
-                    <div class="tool-card">
-                        <span class="tool-emoji">🖼️</span>
-                        <h4>Midjourney</h4>
-                        <p>El estándar de oro para calidad fotorrealista y artística. Funciona vía Discord o Web.</p>
+                <h2 class="slide-heading">🧭 ¿Cuál Usar para Cada Cosa?</h2>
+                <div class="compare-table compact">
+                    <div class="table-row cols-3b table-header">
+                        <span>Si querés...</span>
+                        <span>Probá con</span>
+                        <span>Por qué</span>
                     </div>
-                    <div class="tool-card">
-                        <span class="tool-emoji">🤖</span>
-                        <h4>DALL-E (en ChatGPT)</h4>
-                        <p>El más fácil de usar: integrado directamente en ChatGPT. Ideal para iterar conversando.</p>
+                    <div class="table-row cols-3b">
+                        <span>Consultas del día a día</span>
+                        <span><strong>ChatGPT</strong> o <strong>Gemini</strong></span>
+                        <span>Rápidos, completos y con buen plan gratis</span>
                     </div>
-                    <div class="tool-card">
-                        <span class="tool-emoji">🍌</span>
-                        <h4>Nano Banana (Gemini)</h4>
-                        <p>Fácil de usar, integrado con Gemini de Google. Gratis y rápido para probar ideas.</p>
+                    <div class="table-row cols-3b">
+                        <span>Trabajar con tu Gmail, Drive o Android</span>
+                        <span><strong>Gemini</strong></span>
+                        <span>Ya está adentro de las apps de Google</span>
                     </div>
-                    <div class="tool-card">
-                        <span class="tool-emoji">🔧</span>
-                        <h4>Stable Diffusion</h4>
-                        <p>Rey del código abierto. Control absoluto pero requiere conocimientos técnicos. Corre localmente.</p>
+                    <div class="table-row cols-3b">
+                        <span>Word, Excel, Outlook o Windows</span>
+                        <span><strong>Copilot</strong> (Microsoft)</span>
+                        <span>Viene integrado en Microsoft 365 y Windows</span>
                     </div>
+                    <div class="table-row cols-3b">
+                        <span>Escribir bien o analizar un PDF largo</span>
+                        <span><strong>Claude</strong></span>
+                        <span>Redacción natural y lee documentos enteros</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span>Buscar info actual con fuentes</span>
+                        <span><strong>Perplexity</strong>, o la búsqueda de ChatGPT / Gemini</span>
+                        <span>Cada dato viene con su link para chequear</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span>Crear imágenes</span>
+                        <span><strong>ChatGPT</strong> o <strong>Gemini</strong></span>
+                        <span>Generadores integrados. Clase 3</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span>Algo rápido desde WhatsApp</span>
+                        <span><strong>Meta AI</strong></span>
+                        <span>Ya está en WhatsApp e Instagram. No le pases datos personales</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span>Datos que no querés subir a la nube</span>
+                        <span><strong>Modelo abierto</strong> en tu compu</span>
+                        <span>No sale de tu máquina. Necesita una PC potente</span>
+                    </div>
+                </div>
+                <p class="source-note">⚠️ Apps de empresas chinas como DeepSeek guardan los datos en servidores en China, según su propia política de privacidad. Para temas sensibles, preferí otras.</p>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 14: EJERCICIO 1 ==================== -->
+        <section class="slide" data-slide="13">
+            <div class="slide-content">
+                <h2 class="slide-heading">💻 Ejercicio en Clase: Misma Pregunta, Dos Asistentes</h2>
+                <div class="exercise-time-badge">⏱ 15 minutos</div>
+                <p class="slide-text">Vamos a hacerles <strong>exactamente la misma pregunta</strong> a dos asistentes distintos (por ejemplo ChatGPT y Gemini, o Gemini y Claude) y comparar.</p>
+                <div class="code-block">
+<pre><code><strong>Prompt (copiá y pegá en los dos):</strong>
+"Quiero salir a caminar 30 minutos por día y no sé cómo empezar.
+Tengo 50 años y trabajo en una oficina. Armame un plan para las
+primeras 4 semanas y decime de dónde sacaste las recomendaciones."</code></pre>
+                </div>
+                <div class="step-cards">
+                    <div class="step-card">
+                        <span class="step-num">1</span>
+                        <p>Abrí <strong>dos asistentes</strong> en pestañas distintas (o uno en el celu y otro en la compu).</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">2</span>
+                        <p>Pegá el prompt en los dos <strong>sin cambiar nada</strong>.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">3</span>
+                        <p><strong>Compará:</strong> ¿cuál fue más claro? ¿Cuál dio fuentes reales? ¿Alguno inventó algo?</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">4</span>
+                        <p><strong>Extra:</strong> repetilo en uno con el modo <em>"rápido"</em> y con <em>"pensar más"</em>. ¿Cambió?</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>💡 <strong>Para comentar entre todos:</strong> ¿cuál te gustó más y por qué? No hay uno que gane siempre: depende de la tarea y de cómo te gusta que te respondan.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 21: COPILOTOS Y FRONTERA ==================== -->
-        <section class="slide" data-slide="20">
+        <!-- ==================== SLIDE 15: GRATIS VS PAGO ==================== -->
+        <section class="slide" data-slide="14">
             <div class="slide-content">
-                <h2 class="slide-heading">⚡ Código, Audio y Video</h2>
+                <h2 class="slide-heading">💳 Gratis vs Pago: ¿Qué Cambia?</h2>
+                <div class="compare-table compact">
+                    <div class="table-row cols-3b table-header">
+                        <span></span>
+                        <span>🆓 Gratis</span>
+                        <span>💎 Pago</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span>Modelo</span>
+                        <span>El rápido o mediano. A veces la app elige sola.</span>
+                        <span>Acceso a los <strong>más potentes</strong> (Astra, Carbon, Fable) y a elegir cuál usar.</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span>Límites</span>
+                        <span>Después de un rato te frena o te pasa a un modelo menor. Se renueva cada algunas horas.</span>
+                        <span><strong>Varias veces más uso</strong>. Los planes más caros, muchísimo más.</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span>Funciones</span>
+                        <span>Chat, fotos, búsqueda y algo de imágenes.</span>
+                        <span>Investigación profunda, video, agentes, archivos más largos y más memoria.</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span>Publicidad</span>
+                        <span>ChatGPT muestra anuncios en los planes Gratis y Go (en Argentina, desde octubre de 2026).</span>
+                        <span>Sin anuncios en los planes más altos (Plus, Pro).</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span>Privacidad</span>
+                        <span class="span-2">Igual en los dos: depende de <strong>tu configuración</strong>, no de si pagás. Los planes para empresas no entrenan con tus datos por defecto.</span>
+                    </div>
+                </div>
+                <p class="source-note">Los límites exactos cambian seguido y cada empresa los mide distinto. Revisalos en la página de planes de cada app.</p>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 16: ¿ME CONVIENE PAGAR? ==================== -->
+        <section class="slide" data-slide="15">
+            <div class="slide-content">
+                <h2 class="slide-heading">🪜 ¿Me Conviene Pagar?</h2>
+                <p class="slide-text">Los planes son una escalera. La mayoría de la gente <strong>no necesita pasar del segundo escalón</strong>.</p>
+                <div class="era-timeline">
+                    <div class="era-card highlight-era">
+                        <span class="era-year">1</span>
+                        <h4>Gratis</h4>
+                        <p>Alcanza para aprender y para uso de todos los días.</p>
+                        <p class="era-plans">Todos los asistentes</p>
+                    </div>
+                    <div class="era-card">
+                        <span class="era-year">2</span>
+                        <h4>Económico</h4>
+                        <p>Más uso y sin tanto corte, sin las funciones top.</p>
+                        <p class="era-plans">ChatGPT Go · Google AI Plus</p>
+                    </div>
+                    <div class="era-card">
+                        <span class="era-year">3</span>
+                        <h4>Estándar</h4>
+                        <p>Los modelos potentes y casi todas las funciones.</p>
+                        <p class="era-plans">ChatGPT Plus · Google AI Pro · Claude Pro</p>
+                    </div>
+                    <div class="era-card">
+                        <span class="era-year">4</span>
+                        <h4>Intensivo</h4>
+                        <p>Para quien trabaja con IA muchas horas por día.</p>
+                        <p class="era-plans">ChatGPT Pro · Google AI Ultra · Claude Max</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>🧠 <strong>Nuestro consejo:</strong> empezá gratis con dos asistentes. Si <strong>te topás con el límite seguido</strong> o necesitás una función paga, pagá <em>uno solo</em> por un mes y fijate si lo aprovechás. Algunos planes suman otras cosas: Google AI Pro, por ejemplo, incluye espacio extra en Drive.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 17: QUÉ PASA CON LO QUE ESCRIBÍS ==================== -->
+        <section class="slide" data-slide="16">
+            <div class="slide-content">
+                <h2 class="slide-heading">🔐 ¿Qué Pasa con lo que le Escribís?</h2>
+                <p class="slide-text">Cada chat es un dato. Antes de contarle algo a una IA, pensá que <strong>puede pasar cualquiera de estas cosas</strong>:</p>
+                <div class="step-cards">
+                    <div class="step-card">
+                        <span class="step-num">💾</span>
+                        <h4>SE GUARDA</h4>
+                        <p>Queda en tu historial y en los servidores de la empresa, a veces por meses o años.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">🧪</span>
+                        <h4>PUEDE ENTRENAR</h4>
+                        <p>Si no lo apagás, tus chats pueden usarse para <strong>entrenar los próximos modelos</strong>.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">👀</span>
+                        <h4>LO PUEDEN LEER</h4>
+                        <p>Revisores de la empresa pueden ver chats para controlar la calidad o la seguridad.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">🔗</span>
+                        <h4>SE PUEDE FILTRAR</h4>
+                        <p>Por un hackeo, o porque compartiste un link del chat y quedó visible.</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>💰 <strong>El precio del "gratis":</strong> si no pagás con plata, muchas veces pagás con tus datos. Y ahora también con publicidad: ChatGPT ya muestra anuncios en su plan gratis.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 18: DOS CASOS ==================== -->
+        <section class="slide" data-slide="17">
+            <div class="slide-content">
+                <h2 class="slide-heading">🕵️ Dos Casos para No Olvidar</h2>
                 <div class="two-col">
                     <div class="col">
-                        <h3>💻 Copilotos Técnicos (Código)</h3>
-                        <ul class="styled-list">
-                            <li><strong>Copilot / Cursor / Claude Code:</strong> entornos que escriben código por vos</li>
-                            <li>No hace falta ser programador para crear sitios web o automatizaciones</li>
-                            <li>Pedís en lenguaje natural y te arma el código</li>
-                        </ul>
+                        <h3>Cambridge Analytica (2018)</h3>
+                        <p class="slide-text">Un test "inocente" de Facebook recolectó datos de <strong>hasta 87 millones de personas</strong>, la mayoría sin saberlo. Con eso armaron perfiles psicológicos para mostrar propaganda política a medida.</p>
+                        <div class="highlight-box">
+                            <p>Tus likes y publicaciones dicen <strong>mucho más de vos</strong> de lo que pensás. Y eso se puede usar para manipularte.</p>
+                        </div>
                     </div>
                     <div class="col">
-                        <h3>🎬 La Frontera Final (Audio/Video)</h3>
-                        <ul class="styled-list">
-                            <li><strong>Sora / Veo / Runway:</strong> videos fotorrealistas desde texto</li>
-                            <li><strong>ElevenLabs:</strong> clonación de voz hiperrealista</li>
-                            <li><strong>Suno / Udio:</strong> canciones completas con letra, voz e instrumentos en segundos</li>
-                        </ul>
+                        <h3>Samsung y ChatGPT (2023)</h3>
+                        <p class="slide-text">Empleados pegaron en ChatGPT <strong>código secreto y notas de reuniones internas</strong> para que los ayudara. La información salió de la empresa y Samsung prohibió estas herramientas por un tiempo.</p>
+                        <div class="highlight-box">
+                            <p>Lo que pegás en un chat <strong>sale de tu compu</strong>. Si no es tuyo o es confidencial, no lo pegues.</p>
+                        </div>
                     </div>
-                </div>
-                <div class="highlight-box">
-                    <p>🌍 <strong>Panorama completo:</strong> La IA ya puede generar texto, imágenes, código, audio, video y música. En 2 años pasamos de "chatear con un bot" a tener <em>un estudio creativo completo</em> en la pantalla.</p>
                 </div>
             </div>
         </section>
 
-        <!-- ==================== SLIDE 22: ¿NOS DESPLAZA? ==================== -->
+        <!-- ==================== SLIDE 19: CÓMO CONFIGURARLO ==================== -->
+        <section class="slide" data-slide="18">
+            <div class="slide-content">
+                <h2 class="slide-heading">⚙️ Cómo Configurarlo Hoy</h2>
+                <div class="compare-table compact">
+                    <div class="table-row cols-3b table-header">
+                        <span>Asistente</span>
+                        <span>Que no entrene con tus chats</span>
+                        <span>Chat que no queda guardado</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span><strong>ChatGPT</strong></span>
+                        <span>Configuración → Controles de datos → apagá <em>"Mejorar el modelo para todos"</em>.</span>
+                        <span><strong>Chat temporal</strong>: no queda en el historial ni en la memoria y no entrena. Lo guardan hasta 30 días por seguridad.</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span><strong>Gemini</strong></span>
+                        <span>Desde noviembre, el historial y el entrenamiento son <strong>dos ajustes separados</strong>. Apagá el de entrenar los modelos con tus chats.</span>
+                        <span>Ojo: aunque apagues el <strong>historial</strong>, Google guarda tus chats <strong>unos dos meses</strong> (antes eran 72 horas).</span>
+                    </div>
+                    <div class="table-row cols-3b">
+                        <span><strong>Claude</strong></span>
+                        <span>Configuración → Privacidad → apagá la opción de <em>ayudar a mejorar</em> los modelos.</span>
+                        <span><strong>Chat incógnito</strong> (ícono del fantasma): no queda en el historial y no entrena. Lo guardan 30 días.</span>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>⚠️ <strong>Dos trampas:</strong> si le das 👍 o 👎 a una respuesta, esa conversación puede usarse igual para mejorar el modelo. Y apagar el entrenamiento <strong>no borra</strong> lo que ya escribiste: eso se borra aparte, desde el historial.</p>
+                </div>
+                <p class="source-note">Datos de las páginas de ayuda de OpenAI, Google y Anthropic a diciembre de 2026. Los nombres de los menús pueden variar según el idioma y la versión de la app.</p>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 20: NUNCA COMPARTAS ==================== -->
+        <section class="slide" data-slide="19">
+            <div class="slide-content">
+                <h2 class="slide-heading">🚫 Lo que Nunca Tenés que Compartir</h2>
+                <div class="never-grid">
+                    <div class="never-card">
+                        <h4>🔑 Contraseñas y códigos</h4>
+                        <p>Ni claves, ni códigos de verificación, ni el PIN de nada.</p>
+                    </div>
+                    <div class="never-card">
+                        <h4>💳 Datos bancarios</h4>
+                        <p>Números de tarjeta, CBU, resúmenes completos.</p>
+                    </div>
+                    <div class="never-card">
+                        <h4>🪪 Documentos</h4>
+                        <p>Fotos del DNI, pasaporte o CUIL, tuyos o de otros.</p>
+                    </div>
+                    <div class="never-card">
+                        <h4>🩺 Datos de salud</h4>
+                        <p>Historias clínicas o estudios con tu nombre o el de otra persona.</p>
+                    </div>
+                    <div class="never-card">
+                        <h4>👥 Datos de clientes</h4>
+                        <p>Listas con nombres, teléfonos, mails o direcciones de otras personas.</p>
+                    </div>
+                    <div class="never-card">
+                        <h4>🏢 Secretos del trabajo</h4>
+                        <p>Contratos, precios internos, planes o información confidencial.</p>
+                    </div>
+                </div>
+                <div class="highlight-box">
+                    <p>✂️ <strong>Truco:</strong> si necesitás ayuda con algo así, <strong>sacá los datos que identifican</strong> antes de pegarlo. En vez de <em>"Juan Pérez, DNI 30.123.456, tiene diabetes"</em>, escribí <em>"un paciente de 60 años con diabetes"</em>. La IA te ayuda igual.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 21: EJERCICIO 2 ==================== -->
+        <section class="slide" data-slide="20">
+            <div class="slide-content">
+                <h2 class="slide-heading">💻 Ejercicio en Clase: Revisá tu Privacidad</h2>
+                <div class="exercise-time-badge">⏱ 10 minutos</div>
+                <p class="slide-text">Agarrá el celu o la compu y configurá <strong>el asistente que más usás</strong>. Si terminás, seguí con otro.</p>
+                <div class="step-cards cols-3">
+                    <div class="step-card">
+                        <span class="step-num">1</span>
+                        <h4>ENCONTRÁ EL MENÚ</h4>
+                        <p>Entrá a <strong>Configuración</strong> y buscá la sección de <em>datos</em> o <em>privacidad</em> (mirá la tabla de hace dos diapositivas).</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">2</span>
+                        <h4>APAGÁ EL ENTRENAMIENTO</h4>
+                        <p>Desactivá que usen tus chats para <strong>entrenar</strong> sus modelos.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">3</span>
+                        <h4>REVISÁ EL HISTORIAL</h4>
+                        <p>Fijate cuánto tiempo lo guarda y <strong>borrá</strong> algún chat viejo con datos personales.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">4</span>
+                        <h4>MIRÁ LA MEMORIA</h4>
+                        <p>Si tiene <strong>memoria</strong>, leé qué recuerda de vos y borrá lo que no quieras.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">5</span>
+                        <h4>PROBÁ EL CHAT TEMPORAL</h4>
+                        <p>Abrí un <strong>chat temporal o incógnito</strong> y comprobá que no aparece en el historial.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">6</span>
+                        <h4>LINKS COMPARTIDOS</h4>
+                        <p>Revisá si compartiste algún chat con un link y <strong>eliminá</strong> los que no necesites.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 22: SESGO ALGORÍTMICO ==================== -->
         <section class="slide" data-slide="21">
             <div class="slide-content">
-                <h2 class="slide-heading">🏭 ¿La IA nos Desplaza?</h2>
-                <p class="slide-text">El elefante en la sala. Los datos del <strong>Foro Económico Mundial</strong> y el <strong>FMI</strong>:</p>
-                <div class="stats-grid">
-                    <div class="stat-card danger">
-                        <span class="stat-big">40%</span>
-                        <p>del empleo mundial está <strong>expuesto</strong> a la IA según el FMI</p>
+                <h2 class="slide-heading">⚖️ Sesgo Algorítmico: el Espejo</h2>
+                <p class="slide-text">La IA <strong>no es neutral</strong>: aprende de datos que escribimos las personas, con nuestros prejuicios incluidos. Y puede repetirlos a gran escala.</p>
+                <div class="case-flow">
+                    <div class="case-step">
+                        <span class="case-num">🏢</span>
+                        <p><strong>Amazon</strong> armó una IA para elegir CV de programadores.</p>
                     </div>
-                    <div class="stat-card danger">
-                        <span class="stat-big">92M</span>
-                        <p>empleos tradicionales se <strong>desplazarán</strong> para 2030</p>
+                    <div class="case-step">
+                        <span class="case-num">📊</span>
+                        <p>La entrenó con CV de <strong>10 años</strong>, casi todos de hombres.</p>
                     </div>
-                    <div class="stat-card success">
-                        <span class="stat-big">170M</span>
-                        <p>empleos <strong>nuevos</strong> se proyecta crear con IA</p>
+                    <div class="case-step">
+                        <span class="case-num">❌</span>
+                        <p>Empezó a <strong>bajarles el puntaje</strong> a los CV que decían "de mujeres".</p>
                     </div>
-                    <div class="stat-card success">
-                        <span class="stat-big">+78M</span>
-                        <p><strong>saldo positivo</strong> neto de puestos de trabajo</p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>📊 <strong>El patrón histórico:</strong> Cada revolución tecnológica destruyó empleos Y creó nuevos. La imprenta, la electricidad, internet. La IA sigue el mismo patrón de <em>"destrucción creativa"</em>.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 23: ROLES DEL FUTURO ==================== -->
-        <section class="slide" data-slide="22">
-            <div class="slide-content">
-                <h2 class="slide-heading">🔮 Roles del Futuro</h2>
-                <p class="slide-text">Los nuevos trabajos que <strong>no existían hace 2 años</strong> y hoy tienen alta demanda:</p>
-                <div class="future-roles">
-                    <div class="role-card">
-                        <span class="role-icon">🎯</span>
-                        <h4>Orquestador de IA</h4>
-                        <p>Conecta herramientas de IA a <strong>problemas reales</strong> de negocio. No programa: entiende qué herramienta usar para cada caso.</p>
-                    </div>
-                    <div class="role-card">
-                        <span class="role-icon">🔍</span>
-                        <h4>Curador de Datos</h4>
-                        <p>Asegura que la información sea <strong>real, precisa y sin sesgos</strong>. El guardián de la calidad del combustible de la IA.</p>
-                    </div>
-                    <div class="role-card">
-                        <span class="role-icon">✍️</span>
-                        <h4>Prompt Engineer</h4>
-                        <p>Especialista en escribir <strong>instrucciones efectivas</strong> para que la IA produzca exactamente lo que se necesita.</p>
-                    </div>
-                    <div class="role-card">
-                        <span class="role-icon">🤝</span>
-                        <h4>Habilidades Humanas</h4>
-                        <p>Empatía, liderazgo, negociación, pensamiento crítico. <strong>Lo que la IA no puede replicar.</strong></p>
-                    </div>
-                </div>
-                <div class="highlight-box">
-                    <p>📈 <strong>Dato:</strong> La demanda de alfabetización en IA aumentó un <strong>70%</strong> en 2024. Aprender a usar IA no es opcional: es la nueva alfabetización digital.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- ==================== SLIDE 24: LA REGLA DE ORO ==================== -->
-        <section class="slide" data-slide="23">
-            <div class="slide-content">
-                <h2 class="slide-heading">👑 La Regla de Oro</h2>
-                <div class="golden-rule">
-                    <div class="rule-main">
-                        <p class="rule-quote">"La IA por sí sola no te va a reemplazar en tu trabajo.</p>
-                        <p class="rule-quote accent">Una persona usando IA sí te va a reemplazar."</p>
+                    <div class="case-step">
+                        <span class="case-num">🗑️</span>
+                        <p>Amazon <strong>abandonó el sistema</strong> (lo contó Reuters en 2018).</p>
                     </div>
                 </div>
                 <div class="info-cards">
                     <div class="info-card">
-                        <h4>El dato económico</h4>
-                        <p>Las habilidades en IA pueden <strong>aumentar tu salario promedio en un 23%</strong> según el Global AI Jobs Barometer (2024).</p>
+                        <h4>Probalo vos</h4>
+                        <p>Pedile a un generador <em>"una foto de una persona que dirige una empresa"</em> y después <em>"de una persona que limpia"</em>. Mirá quiénes aparecen en cada una.</p>
                     </div>
                     <div class="info-card">
-                        <h4>La ventaja competitiva</h4>
-                        <p>Dominar la herramienta te permite ser <strong>más rápido, más creativo y más eficiente</strong>. No compitiendo con la IA, sino usándola.</p>
+                        <h4>La "caja negra"</h4>
+                        <p>Muchas veces ni sus creadores pueden explicar <strong>por qué</strong> un modelo decidió algo. Por eso una persona tiene que revisar las decisiones importantes.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 23: DILEMAS ==================== -->
+        <section class="slide" data-slide="22">
+            <div class="slide-content">
+                <h2 class="slide-heading">🔥 Dilemas de la IA Hoy</h2>
+                <div class="dilemma-grid">
+                    <div class="dilemma-card">
+                        <span class="dilemma-icon">🎭</span>
+                        <h4>Deepfakes y estafas</h4>
+                        <p>Clonar una voz o una cara es cada vez más fácil. Lo vemos a fondo en la clase 4.</p>
+                    </div>
+                    <div class="dilemma-card">
+                        <span class="dilemma-icon">©️</span>
+                        <h4>Derechos de autor</h4>
+                        <p>Los modelos aprendieron de obras de artistas y escritores, muchas veces sin permiso ni pago.</p>
+                    </div>
+                    <div class="dilemma-card">
+                        <span class="dilemma-icon">⚡</span>
+                        <h4>Energía</h4>
+                        <p>Entrenar y usar modelos gasta muchísima electricidad y agua en los centros de datos.</p>
+                    </div>
+                    <div class="dilemma-card">
+                        <span class="dilemma-icon">🛑</span>
+                        <h4>¿Hasta dónde?</h4>
+                        <p>Las propias empresas ya piden <strong>límites</strong> a la IA que se mejora sola. ¿Quién decide el freno?</p>
                     </div>
                 </div>
                 <div class="highlight-box">
-                    <p>📚 <strong>Fuentes:</strong> "Gen-AI: Artificial Intelligence and the Future of Work" (FMI, 2024) · "The Future of Jobs Report" (WEF, 2020/2023) · "Global AI Jobs Barometer" (PwC, 2024).</p>
+                    <p>🧠 <strong>Para debatir (5 min):</strong> si una IA se equivoca y alguien sale perjudicado, ¿de quién es la culpa: de la empresa que la hizo, de quien la usó o de nadie? <em>La tecnología no es buena ni mala: importa quién la usa y para qué.</em></p>
                 </div>
+            </div>
+        </section>
+
+        <!-- ==================== SLIDE 24: TRABAJO ==================== -->
+        <section class="slide" data-slide="23">
+            <div class="slide-content">
+                <h2 class="slide-heading">🏭 ¿Y el Trabajo?</h2>
+                <div class="stats-grid">
+                    <div class="stat-card danger">
+                        <span class="stat-big">40%</span>
+                        <p>del empleo mundial está <strong>expuesto</strong> a la IA (FMI, 2024)</p>
+                    </div>
+                    <div class="stat-card danger">
+                        <span class="stat-big">92M</span>
+                        <p>puestos que <strong>desaparecerían</strong> para 2030 (WEF, 2025)</p>
+                    </div>
+                    <div class="stat-card success">
+                        <span class="stat-big">170M</span>
+                        <p>puestos <strong>nuevos</strong> para 2030 (WEF, 2025)</p>
+                    </div>
+                    <div class="stat-card success">
+                        <span class="stat-big">+78M</span>
+                        <p>de <strong>saldo neto</strong>, si se cumple la proyección</p>
+                    </div>
+                </div>
+                <div class="golden-rule">
+                    <p class="rule-quote">"La IA sola no te va a reemplazar.</p>
+                    <p class="rule-quote accent">Una persona que sabe usar IA, sí."</p>
+                </div>
+                <p class="source-note">Fuentes: FMI, "Gen-AI: Artificial Intelligence and the Future of Work" (2024) · Foro Económico Mundial, "Future of Jobs Report 2025". Son proyecciones, no certezas.</p>
             </div>
         </section>
 
@@ -750,22 +862,21 @@
         <section class="slide" data-slide="24">
             <div class="slide-content slide-title-content">
                 <h2 class="slide-heading">📝 Resumen & Próxima Clase</h2>
-                <div class="homework-card">
+                <div class="homework-card" style="margin: 12px auto; padding: 22px 30px;">
                     <h3>Lo que vimos hoy</h3>
                     <ul>
-                        <li><strong>Inteligencia ≠ Conciencia:</strong> la IA simula la herramienta, no al artesano</li>
-                        <li><strong>Historia:</strong> de Turing (1950) al estallido generativo (2022)</li>
-                        <li><strong>Ética:</strong> datos como arma, sesgos, deepfakes y privacidad</li>
-                        <li><strong>Analítica vs Generativa:</strong> clasificar datos vs crear desde cero</li>
-                        <li><strong>Herramientas:</strong> ChatGPT, Claude, Gemini, Midjourney y más</li>
-                        <li><strong>Futuro laboral:</strong> destrucción creativa, +78M empleos netos</li>
-                        <li><strong>Regla de oro:</strong> no te reemplaza la IA, te reemplaza alguien usándola</li>
+                        <li><strong>Un modelo</strong> aprende de ejemplos y predice lo que sigue: por eso a veces inventa</li>
+                        <li><strong>Tantos modelos:</strong> familias, especialistas, la carrera y los abiertos</li>
+                        <li><strong>Cuál usar:</strong> uno potente para lo difícil y uno rápido para el día a día</li>
+                        <li><strong>Gratis vs pago:</strong> pagar da modelos mejores y más uso; empezá gratis</li>
+                        <li><strong>Privacidad:</strong> apagá el entrenamiento, usá el chat temporal y no compartas datos sensibles</li>
+                        <li><strong>Ética:</strong> la IA repite nuestros sesgos; una persona revisa lo importante</li>
+                        <li><strong>📌 Tarea:</strong> usá dos asistentes para algo real y revisá la privacidad de todas tus apps de IA</li>
                     </ul>
                 </div>
-                <div class="closing-message">
-                    <div class="pixel-badge">CLASE 01 COMPLETADA</div>
-                    <p>Ahora sabés qué es la IA. En la próxima clase, aprendés a usarla como un profesional.</p>
-                    <div class="title-logo">BYTEC<span class="blink">_</span></div>
+                <div class="closing-message" style="margin-top: 20px;">
+                    <div class="pixel-badge" style="margin-bottom: 0;">PRÓXIMA: CLASE 02</div>
+                    <p style="margin: 12px 0 0;">Hablar bien con la IA y ponerla a trabajar</p>
                 </div>
             </div>
         </section>

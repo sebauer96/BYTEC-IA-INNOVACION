@@ -1,5 +1,5 @@
 /* ================================================
-   BYTEC — Clase 6: Agentes de IA Styles
+   BYTEC — Clase 6: Agentes II, armá el tuyo
    Theme: Space + Pixel · Colors: #f75001, #04589d
    ================================================ */
 
@@ -350,6 +350,40 @@ kbd { display: inline-block; background: var(--dark-card); border: 1px solid var
     .step-cards, .features-grid, .tips-grid, .timeline, .numbered-steps { grid-template-columns: 1fr; }
     .slide-heading { font-size: 18px; }
     .nav-logo { font-size: 11px; }
+}
+
+/* ==================== WARNING BOX ==================== */
+
+.warning-box { background: rgba(255, 171, 0, 0.08); border: 1px solid var(--warning); border-radius: 6px; padding: 16px 20px; margin: 16px 0; }
+.warning-box p { font-size: 14px; line-height: 1.6; }
+
+/* ==================== GRID MODIFIERS ==================== */
+
+.numbered-steps.five { grid-template-columns: repeat(5, 1fr); }
+.features-grid.two { grid-template-columns: repeat(2, 1fr); }
+.numbered-steps.three { grid-template-columns: repeat(3, 1fr); }
+.step-cards.three { grid-template-columns: repeat(3, 1fr); }
+.tools-grid.three { grid-template-columns: repeat(3, 1fr); }
+.timeline.four { grid-template-columns: repeat(4, 1fr); }
+.two-col .code-block { margin-top: 0; }
+
+/* ==================== FLOW (trigger -> steps) ==================== */
+
+.flow-step-label { display: block; font-family: 'Press Start 2P', cursive; font-size: 8px; color: var(--orange); letter-spacing: 1px; margin-bottom: 6px; }
+
+/* ==================== CRITERIA LIST ==================== */
+
+.criteria-list { list-style: none; padding: 0; }
+.criteria-list li { font-size: 13px; padding: 5px 0 5px 22px; position: relative; line-height: 1.5; }
+.criteria-list li::before { content: '✓'; position: absolute; left: 2px; color: var(--success); font-weight: bold; }
+
+@media (max-width: 768px) {
+    .numbered-steps.five, .numbered-steps.three, .step-cards.three, .timeline.four { grid-template-columns: 1fr 1fr; }
+    .tools-grid.three { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+    .numbered-steps.five, .numbered-steps.three, .step-cards.three, .timeline.four, .features-grid.two { grid-template-columns: 1fr; }
 }
 
 /* ==================== PDF BUTTON & PRINT STYLES ==================== */

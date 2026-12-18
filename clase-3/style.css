@@ -910,6 +910,10 @@ code {
     margin-top: 16px;
 }
 
+.tips-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+}
+
 .tip-card {
     background: var(--dark-card);
     border: 1px solid var(--dark-border);
@@ -1090,6 +1094,62 @@ code {
     font-size: 16px;
     color: var(--muted-text);
     margin: 16px 0 30px;
+}
+
+/* ==================== NEXT CLASS ==================== */
+
+.next-class {
+    max-width: 700px;
+    margin: 20px auto 0;
+    background: rgba(4, 88, 157, 0.15);
+    border: 1px solid var(--blue);
+    border-radius: 8px;
+    padding: 18px 22px;
+    text-align: left;
+}
+
+.next-class-label {
+    display: block;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 9px;
+    color: var(--muted-text);
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.next-class h3 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 6px;
+}
+
+.next-class p {
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--light-text);
+}
+
+/* ==================== ETHICS / WARNING BOX ==================== */
+
+.ethics-box {
+    background: rgba(255, 107, 107, 0.06);
+    border: 2px solid #ff6b6b;
+    border-radius: 8px;
+    padding: 16px 22px;
+    margin: 16px 0;
+}
+
+.ethics-box h4 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 14px;
+    color: #ff6b6b;
+    margin-bottom: 8px;
+}
+
+.ethics-box p, .ethics-box li {
+    font-size: 13px;
+    line-height: 1.6;
 }
 
 /* ==================== KEYBOARD HINT ==================== */
